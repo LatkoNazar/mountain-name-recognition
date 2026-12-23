@@ -4,9 +4,9 @@
 
 Find peaks and mountain ranges in English text. The model returns each mention and its exact character offsets, so you can highlight a name without changing the original sentence.
 
-[Try your own text](https://latkonazar.github.io/mountain-name-recognition/) · [Demo notebook](notebooks/demo.ipynb) · [Evaluation and next experiments (PDF)](docs/report.pdf) · [Weights](models/mountain.crfsuite)
+[Watch the demo (15 s, MP4)](demo/mountain-name-recognition.mp4) · [Demo notebook](notebooks/demo.ipynb) · [Evaluation and next experiments (PDF)](docs/report.pdf) · [Weights](models/mountain.crfsuite)
 
-[![We climbed Mount Everest and Mont Blanc. Predicted intervals are 11–24 and 29–39, excluding each end.](docs/example.svg)](https://latkonazar.github.io/mountain-name-recognition/)
+[![Four mountain names highlighted in the text with character offsets](demo/mountain-poster.png)](demo/mountain-name-recognition.mp4)
 
 ## How well does it generalize?
 
@@ -45,4 +45,4 @@ streamlit run app.py
 4. Run `python export_demo.py` after retraining. Open [web/index.html](web/index.html) locally. The browser uses exported weights and performs inference on your device. With Node installed, run `python verify_browser.py` to compare predicted names on all 396 token-normalized test sentences.
 5. The original multilingual BERT experiments remain in [NER](NER/) and [notebooks](notebooks/). Use `requirements-bert.txt` separately. Historical scores are not comparable to this exact-span evaluation. The old external checkpoint was unavailable, so the demo uses the included CRF.
 
-The static site is a copy of the web directory on the gh-pages branch. The Python implementation is the reference for Unicode handling.
+The Python implementation is the reference for Unicode handling.

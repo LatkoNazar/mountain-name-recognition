@@ -2,11 +2,11 @@
 
 # Розпізнавання назв гір у тексті
 
-Модель знаходить вершини й гірські хребти в англомовних реченнях. Для кожної згадки повертає назву та індекси символів. У [демо](https://latkonazar.github.io/mountain-name-recognition/) текст обробляється у браузері.
+Модель знаходить вершини й гірські хребти в англомовних реченнях. Для кожної згадки повертає назву та індекси символів.
 
-[![Модель виділяє Mount Everest і Mont Blanc](docs/example.svg)](https://latkonazar.github.io/mountain-name-recognition/)
+[![Чотири назви гір і гірських систем із позиціями в тексті](demo/mountain-poster.png)](demo/mountain-name-recognition.mp4)
 
-[Підготовка даних](notebooks/dataset.ipynb) · [Приклад прогнозу](notebooks/demo.ipynb) · [Ваги](models/mountain.crfsuite) · [Звіт PDF](docs/report.pdf)
+[Переглянути відео (15 с, MP4)](demo/mountain-name-recognition.mp4) · [Підготовка даних](notebooks/dataset.ipynb) · [Приклад прогнозу](notebooks/demo.ipynb) · [Ваги](models/mountain.crfsuite) · [Звіт PDF](docs/report.pdf)
 
 ## Що виміряли
 
