@@ -4,9 +4,11 @@
 
 Find peaks and mountain ranges in English text. The model returns each mention and its exact character offsets, so you can highlight a name without changing the original sentence.
 
-[Watch the demo (15 s, MP4)](demo/mountain-name-recognition.mp4) · [Demo notebook](notebooks/demo.ipynb) · [Evaluation and next experiments (PDF)](docs/report.pdf) · [Weights](models/mountain.crfsuite)
+[Demo notebook](notebooks/demo.ipynb) · [Evaluation and next experiments (PDF)](docs/report.pdf) · [Weights](models/mountain.crfsuite)
 
-[![Four mountain names highlighted in the text with character offsets](demo/mountain-poster.png)](demo/mountain-name-recognition.mp4)
+[Download MP4](https://raw.githubusercontent.com/LatkoNazar/mountain-name-recognition/master/demo/mountain-name-recognition.mp4) · 15 seconds · 1920 × 1080 · 30 FPS · silent
+
+https://github.com/user-attachments/assets/e83695ca-4827-4413-bda5-2424daf1665c
 
 ## How well does it generalize?
 

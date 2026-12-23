@@ -4,9 +4,11 @@
 
 Модель знаходить вершини й гірські хребти в англомовних реченнях. Для кожної згадки повертає назву та індекси символів.
 
-[![Чотири назви гір і гірських систем із позиціями в тексті](demo/mountain-poster.png)](demo/mountain-name-recognition.mp4)
+[Підготовка даних](notebooks/dataset.ipynb) · [Приклад прогнозу](notebooks/demo.ipynb) · [Ваги](models/mountain.crfsuite) · [Звіт PDF](docs/report.pdf)
 
-[Переглянути відео (15 с, MP4)](demo/mountain-name-recognition.mp4) · [Підготовка даних](notebooks/dataset.ipynb) · [Приклад прогнозу](notebooks/demo.ipynb) · [Ваги](models/mountain.crfsuite) · [Звіт PDF](docs/report.pdf)
+[Завантажити MP4](https://raw.githubusercontent.com/LatkoNazar/mountain-name-recognition/master/demo/mountain-name-recognition.mp4) · 15 с · 1920 × 1080 · 30 кадрів/с · без звуку
+
+https://github.com/user-attachments/assets/e83695ca-4827-4413-bda5-2424daf1665c
 
 ## Що виміряли
 
