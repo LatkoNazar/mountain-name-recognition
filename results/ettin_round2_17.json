@@ -1,0 +1,40 @@
+{
+  "seed": 17,
+  "source": "jhu-clsp/ettin-encoder-68m",
+  "revision": "ac19ae4bc51093b31c475665ac872a936d056cc2",
+  "train": 4520,
+  "batch": 32,
+  "epochs": 4,
+  "bf16": true,
+  "loss": [
+    0.24139581620693207,
+    0.0075982906855642796,
+    0.0020697356667369604,
+    0.00018118468869943172
+  ],
+  "steps": 568,
+  "parameters": 68408835,
+  "seconds": 43.09145802299827,
+  "peak_allocated_MiB": 1437.603515625,
+  "original": {
+    "sentences": 396,
+    "tp": 125,
+    "fp": 2,
+    "fn": 1,
+    "f1": 0.9881422924901185
+  },
+  "natural": {
+    "sentences": 27,
+    "tp": 22,
+    "fp": 10,
+    "fn": 10,
+    "f1": 0.6875
+  },
+  "articles": {
+    "sentences": 136,
+    "tp": 29,
+    "fp": 4,
+    "fn": 8,
+    "f1": 0.8285714285714286
+  }
+}

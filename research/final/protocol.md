@@ -1,0 +1,3 @@
+# Final deployment selection
+
+Use the same 198 development sentences for exact micro F1. S1 stays outside selection. No changes to labels, fitting, thresholds or tokenization. Compare the real, voice and dose64 runs at seeds 42, 17 and 73. These cover the unmodified scientific corpus, D1 baseline and smallest intervention. Evaluate individual models and equal-weight means of parameters or token logits over each family, real + voice, voice + dose64 and all nine. Select highest development F1, breaking ties by fewer forward passes, then higher recall and then first evaluated. Report all scores. After locking the artifact, report S1 once for that artifact. Earlier S1 results are known. This is a retrospective check.

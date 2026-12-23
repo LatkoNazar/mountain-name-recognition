@@ -1,0 +1,7 @@
+{
+  "crf_cpu": 9107.2,
+  "encoder_cuda_1": 103.0,
+  "encoder_cuda_16": 836.4,
+  "encoder_cuda_32": 845.0,
+  "encoder_cuda_64": 784.9
+}

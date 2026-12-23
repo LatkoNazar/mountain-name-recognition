@@ -1,0 +1,28 @@
+{
+  "best": {
+    "name": "single_voice-17",
+    "kind": "single",
+    "keys": [
+      "voice-17"
+    ],
+    "passes": 1,
+    "tp": 56,
+    "fp": 3,
+    "fn": 10,
+    "precision": 0.9491525423728814,
+    "recall": 0.8484848484848485,
+    "f1": 0.896
+  },
+  "inputs": {
+    "voice": "8e2618415faaf2069f98d811f999ad3f8caae76f2e9f9584d13c3d58e37aefc0",
+    "voice-17": "7b28bf6d8b743565c9cbf81181b5e8015cfe5436b467a96305fe03cb0081b894",
+    "voice-73": "18c427f99fcd32bc6543d6e8acf67c52dc9ca9291b187d8f3f282f474e9630ac",
+    "real": "766710abf9ad38a37993c0b776cacc44df643e985a187986307ca94e3e634d53",
+    "real-17": "634a5060f4a92c9ea954a64f81310b2d1a3a7bf81c9f86ed422016457a1a57da",
+    "real-73": "0fc489be01816c05dbf0d2ceefb59079ead87aeba5bb4f7568ffccc93a2cf90a",
+    "dose64": "ee1fd6b7c4498becd12170cb142b3367ea16fc674182a0d8a9274b9c9cabfe20",
+    "dose64-17": "d8ae2c90cf2496f2e83bb0f172e91c344747b6b17bf321743a75f1bffab3f168",
+    "dose64-73": "1e937a98a4c673bca2557b1340c85f322459425f3750585c6199928aff046872"
+  },
+  "protocol": "2036b5afdcdd10f38f4d8c90264d1a4fd368a4060cc2bd9083572d56a3fa9d2f"
+}

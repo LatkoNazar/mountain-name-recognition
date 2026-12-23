@@ -2,15 +2,31 @@
 
 # Mountain name recognition
 
-Find peaks and mountain ranges in English text. The model returns each mention and its exact character offsets, so you can highlight a name without changing the original sentence.
+Ettin 68M extracts peaks and mountain ranges from English sentences. Each result includes the original text and character offsets. The selected checkpoint scored **89.60% exact-span F1** on 198 development sentences and **78.82%** on 180 scientific excerpts. The latter had 31 extra predictions and 12 missed mentions. People and geographic modifiers remain difficult.
 
-[Demo notebook](notebooks/demo.ipynb) · [Evaluation and next experiments (PDF)](docs/report.pdf) · [Weights](models/mountain.crfsuite)
+[Paper](research/dose_v1/paper.md) · [Dataset](https://huggingface.co/datasets/LatkoNazar/mountain-name-recognition) · [Reproduction](research/final/README.md)
+
+## Train and run
+
+Use Python 3.12. Training downloads the pinned Ettin base encoder and builds 10,000 sentences from the repository. Epochs 1 and 3 replace 827 sentences with variants. Weights are written to `models/ettin-voice-17/`. The video below shows the earlier CRF.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-encoder.txt
+python train_encoder.py --voice --seed 17
+python mountain.py "We climbed Mount Everest and Mont Blanc."
+```
+
+## Earlier CRF baseline and video
+
+[Notebook](notebooks/demo.ipynb) · [CRF](models/mountain.crfsuite)
 
 [Download MP4](https://raw.githubusercontent.com/LatkoNazar/mountain-name-recognition/master/demo/mountain-name-recognition.mp4?v=dark1) · 15 seconds · 1920 × 1080 · 30 FPS · silent
 
 https://github.com/user-attachments/assets/68978d39-560e-40e2-9f77-a069df444e53
 
-## How well does it generalize?
+### How well does it generalize?
 
 On 396 held-out sentences, **115 of 126** annotated mentions matched both boundaries. There were four extra predictions. The harder subset contains 34 mentions whose exact name never appeared as a labeled training span. The model found **26 of 34**.
 
@@ -20,7 +36,7 @@ On 396 held-out sentences, **115 of 126** annotated mentions matched both bounda
 
 Inspect the [counts](results/metrics.json) and [every sentence with an error](results/errors.json). For example, the model missed *Etna* in “The Etna volcano erupted again.” Generated sentences can share templates across folds. Expect lower recall on unfamiliar names, informal text and different languages.
 
-## Run on CPU
+### Run on CPU
 
 Python 3.12. The CLI only needs python-crfsuite and the included weights. No external model download or API key is required.
 
@@ -35,11 +51,13 @@ Each JSON object contains text, start, end and label. Python slicing with `text[
 
 ```bash
 python -m pip install -r requirements.txt
+python -m pip install -r requirements-encoder.txt
+python train.py --augmented
 python -m pytest -q
 streamlit run app.py
 ```
 
-## Reproduce the experiment
+### Reproduce the experiment
 
 1. Follow the [dataset notebook](notebooks/dataset.ipynb). The [source CSV](data/raw/mountain_dataset_with_markup.csv) contains character annotations. Its [BIO conversion](data/processed/converted_train.txt) contributes 1,584 sequences. Another 449 come from [generated examples](data/raw/generated.txt). Original CSV licensing and authorship were not recorded. Check rights before redistribution.
 2. Run `python train.py` to regenerate the weights, metrics and errors. We split punctuation, case-fold token sequences and keep the first occurrence of each. Three duplicates were removed. SHA-256 of the normalized sentence modulo five reserves bucket zero for testing and leaves 1,634 training sentences. Names can recur across splits.

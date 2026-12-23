@@ -1,0 +1,17 @@
+{
+  "natural_sentences": 198,
+  "gold_spans": 66,
+  "unique_gold_spellings": 51,
+  "gold_negative": 140,
+  "common_spellings": 42,
+  "source_overlap": {
+    "source": [],
+    "pmcid": [],
+    "revision": []
+  },
+  "train_unique": 10000,
+  "union_unique": 11374,
+  "exact_natural_overlap": [],
+  "exact_original_overlap": [],
+  "eight_token_overlap_natural_indices": []
+}

@@ -1,0 +1,12 @@
+# D1 · Paired dose sweep
+
+Fixed locally before the intermediate runs. This is an exploratory study. Prior results for doses 0 and 448, including all benchmarks, are known. No fresh blind test is claimed.
+
+Question: Can fewer homonym examples improve exact recognition of ambiguous mentions without materially reducing accuracy on unchanged natural text?
+
+- Reuse the frozen voice (0) and homonym (448) reports. Fit 64, 128 and 256 at seeds 42, 17 and 73. Each run starts from the pinned Ettin 68M base. Use the same optimizer, four epochs, batch size 32, 10,000 rows per epoch, 1,252 steps, and final checkpoint. No early stopping or best-seed selection.
+- Each nested block contains all eight training contexts of eight names, two per template family (index modulo four). Include one multiword name per block for the intermediate arms. Preserve the mapping between each synthetic row and the old training slot used at 448. Replace only in epochs 1 and 3. Thus dose also varies the number of distinct strings and displaced older examples. The training schedule does not fix token counts or batch membership.
+- Co-primary measures are micro exact-span F1 on 198 natural sentences (136 articles, 62 travel, 66 gold mentions) and whole-sentence accuracy on 192 mixed-role cases. Report averages across seeds, SD, and paired differences. Secondary diagnostics include both orders correct, invented names, overlapping person predictions, same-role controls, independent cue swaps, older probes, losses and timing.
+- For a provisional candidate, keep mean natural F1 within 1.0 percentage point of voice or better, then maximize mean mixed accuracy among eligible doses including zero. Resolve ties toward fewer substitutions. This tolerance is an engineering choice, not a statistical equivalence margin. No model will be promoted automatically.
+- Show paired sentence bootstrap intervals for natural F1 differences and paired name-cluster intervals for mixed accuracy differences, averaging seed results within each draw. Use 10,000 draws and random seed 41651. Condition on the observed seeds, keep article and travel counts fixed and preserve landmark/novel counts. These descriptive intervals omit training uncertainty, selection and multiple-comparison corrections. Treat all previously examined benchmarks as development data.
+- Record failed or incomplete attempts and deviations. Keep the inputs, predictions, environment and scripts local. Only a new externally annotated test could confirm generalization.

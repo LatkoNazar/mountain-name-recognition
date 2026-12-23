@@ -1,0 +1,122 @@
+# When the same name refers to a person and a mountain
+
+*An exploratory study of English mountain-name recognition with Ettin 68M*
+
+## Abstract
+
+In “Everest studied the glaciers of Everest,” only the second occurrence names a mountain. A tagger can identify that occurrence either by interpreting the sentence or by exploiting regularities in familiar names and sentence patterns. We tested how the predictions change when the same spelling has different roles within a sentence. We replaced 0, 64, 128, 256 or 448 training sentences during two of four epochs, keeping the number of parameter updates fixed. Across three seeds, the full intervention increased exact accuracy on 192 synthetic mixed-role sentences from 52.78% to 71.70%. It reduced missed mountain mentions by 19.10 percentage points but reduced false hits on people by only 0.35 points. Exact-span F1 on 198 natural sentences fell from 87.16% to 84.47%. {{abstract}} With 64 replacements, natural F1 fell by 1.36 points. On a separate set of 180 scientific excerpts the corresponding difference was −0.46 points (95% paired bootstrap interval −1.87 to +0.88). We retain the baseline for natural text.
+
+## 1. Research question
+
+We ask whether repeated-name training improves the decision at each occurrence while retaining accuracy on ordinary text. The annotation target is the complete name of a peak, volcano or range. People, parks, institutions and other non-target entities receive the same outside label as the rest of the sentence. We do not apply a list of prohibited surnames.
+
+[Dai and Adel (2020)](https://aclanthology.org/2020.coling-main.343/) evaluated simple augmentation methods for named entity recognition. [Lin et al. (2020)](https://aclanthology.org/2020.emnlp-main.592/) examined how name regularity, mention coverage and context diversity influence generalization. We hold the spelling fixed within each diagnostic sentence and score two occurrences separately. This allows a model to fail even when it knows the spelling of every target.
+
+Consider two held-out examples. Brackets show the reference spans. They were absent from the input.
+
+> Velsaro studied the glaciers of [Velsaro].
+> The glaciers of [Velsaro] were studied by Velsaro.
+
+The first sentence labels only the second occurrence. The second reverses the order. A model that always marks the first occurrence can achieve 50% sentence accuracy on balanced mixed cases and 0% success on both orders together.
+
+## 2. Data and training
+
+### 2.1 From synthetic examples to scientific text
+
+The shared training set contains 10,000 sentences. The first 5,000 comprise 1,634 legacy training records, 1,792 synthetic additions, 398 article excerpts, 285 first-round mining examples, 171 second-round hard cases, 240 synthetic contexts with additional peak names and 480 role examples. The other 5,000 are English sentences sampled from separate scientific papers indexed by [Europe PMC](https://europepmc.org/RestfulWebService). The latter comprise 2,500 positives and 2,500 screened negatives, with 2,615 labeled mentions and 240 distinct strings.
+
+The scientific labels are silver annotations. Rules, candidate names, predictions from earlier models and selective review guided selection. Medical and institutional uses such as *Mount Fuji sign* illustrate why a string match alone can produce an incorrect label. The balanced training distribution does not estimate prevalence. Source identifiers, author credits, licenses and character intervals are retained in the accompanying records.
+
+The following results motivated the study. Each F1 is computed from pooled mention counts within a seed, then averaged across seeds. Each row uses three runs. Early stages have different training budgets, so differences between rows cannot isolate the effect of adding a particular data source.
+
+{{history}}
+
+The addition of 5,000 scientific sentences coincided with an 8.41-point gain in natural F1. It also nearly doubled the number of optimization steps. We checked whether this gain extended to mention spellings that remained absent from the labels.
+
+{{coverage}}
+
+The three groups contain the same 66 natural mentions throughout. Matching uses case-folded token sequences. The 24 unmatched mentions span 24 distinct strings. The aggregate gain concentrated in mentions with labeled spellings. The small unmatched group provides little evidence for improved recall on unfamiliar spellings. Exposure during pretraining is unknown.
+
+### 2.2 Intervention
+
+The baseline already changes the actor or grammatical voice of 827 scientific sentences during epochs 1 and 3, drawing on 926 variants. Every experimental arm preserves these changes. We additionally replace a subset of the 480 older role examples in the same two epochs. In epochs 2 and 4 all original sentences return.
+
+Each new spelling appears in three pairs with opposite person and mountain order, a sentence with two person mentions and a sentence with two mountain mentions. A placeholder marks each target occurrence before tokenization. For multiword targets the first word receives B-MOUNTAIN and subsequent words receive I-MOUNTAIN.
+
+{{exposure}}
+
+The subsets are nested. Each added block of eight names balances four template families. A row retained across conditions always replaces the same older row. The intervention therefore varies the number of spellings, the displaced examples and the mixture of token labels together. The 448 condition has 173 more B tags and 117 fewer all-O sentences than the baseline in epoch 1. It changes 2.24% of the 40,000 sentence presentations.
+
+### 2.3 Model and optimization
+
+All runs start from [jhu-clsp/ettin-encoder-68m](https://huggingface.co/jhu-clsp/ettin-encoder-68m), revision `ac19ae4bc51093b31c475665ac872a936d056cc2`. The token classifier has 68,408,835 parameters including the classification head. We split words and punctuation with the Unicode pattern `\w+|[^\w\s]`. Only the first subpiece of each token contributes to cross-entropy. The decoder treats an isolated I as the start of a mention. Character spans use zero-based half-open offsets.
+
+We use AdamW with learning rate 0.00005, weight decay 0.01, 125 linear warmup steps followed by linear decay, gradient clipping at 1.0, BF16 autocast, batches of 32 and four epochs. All models finish 1,252 updates. We evaluate the final checkpoint. We match training seeds 42, 17 and 73 across conditions. The batch sampler groups by sequence length and shuffles batches, so equal seeds do not imply identical batch membership. The new fits ran on an NVIDIA GeForce RTX 3050 Laptop GPU.
+
+## 3. Evaluation design
+
+**Natural development set.** We combine 136 article sentences and 62 travel sentences, with 37 and 29 reference spans respectively. Of the 198 sentences, 140 have no target. An exact hit requires both boundaries. Micro F1 equals `2 TP / (2 TP + FP + FN)`. No normalized sentence or contiguous eight-token sequence in this set matched the reconstructed training mixture. We also checked supplied source identifiers and revisions. The older 27-item pilot was excluded because two URLs resolved to the same Wikivoyage revision. The 396-sentence legacy test is retained only as a regression check.
+
+**Controlled diagnostic.** The primary subset contains 192 sentences with two occurrences in different roles, grouped into 96 order-reversal pairs. Exact accuracy requires the entire predicted set to equal the reference set. The test uses eight familiar mountain names and 16 invented spellings checked against local fine-tuning data. None of the 24 strings occurs in the new substitution list. A further 48 person-only repetitions, 48 mountain-only repetitions and 96 single mentions test shortcuts. A separate diagnostic exchanges role nouns while retaining name positions across 96 more pairs. Templates and names repeat across cases.
+
+**Decision rule.** We knew the endpoint results before this sweep. Before running the three intermediate conditions, we recorded a local rule to maximize mixed-role accuracy among models no more than 1.00 percentage point below the baseline on mean natural F1. Ties favor fewer replacements. This is an exploratory engineering tolerance. The 198 sentences had already informed earlier modeling decisions.
+
+**Uncertainty.** We report sample SD across seeds. For paired differences we use 10,000 percentile bootstrap replicates with random seed 41651. Natural sentences are resampled within genre. For the mixed diagnostic we resample whole names within the familiar and invented groups, retaining every associated sentence. The same resample is used for both models and all seeds. We recompute the metric within each seed and average before differencing. The intervals condition on these three fits and the template inventory. They do not adjust for selection or multiple comparisons.
+
+## 4. Results
+
+### 4.1 Natural text and repeated spellings
+
+{{main}}
+
+Values are percentages. SD is in percentage points. Brackets give descriptive 95% intervals for paired differences from baseline in percentage points. The sampled unit is a sentence for natural F1 and a name for mixed-role accuracy.
+
+{{decision}}
+
+{{seeds}}
+
+### 4.2 Which errors changed?
+
+{{errors}}
+
+A **person hit** is any predicted span overlapping the human occurrence. A **peak miss** is the absence of the exact mountain span. A sentence may contribute to both. The control columns require the correct full set of spans. The cue test counts a pair only when both swapped sentences are exact.
+
+{{interpret}}
+
+{{examples}}
+
+### 4.3 Additional papers assessed after selection
+
+We added this check after viewing the first intermediate run. We used seven Europe PMC queries and removed previously retained DOI and PMCID identifiers, including those in the cached earlier retrievals. Candidates were ordered by a deterministic hash within three lexical strata. We took 60 excerpts per stratum and at most one per paper. The resulting 180 papers belong to the same broad scientific domain as much of the training set. Their text was excluded from model fitting and from the decision rule.
+
+The assistant read each excerpt and assigned 92 spans across 88 positive sentences. Before computing predictions we froze the text, spans and 37 flags covering ambiguous references, uncertain boundaries and extraction artifacts. We kept every sentence in the primary analysis. These labels have no independent human adjudication.
+
+{{secondary}}
+
+{{secondary_comment}}
+
+## 5. Limitations and next experiment
+
+The clearest change is a lower rate of missed peaks in constructed sentences. A repeated spelling alone is not a sufficient reason to label a mountain, and success on these templates cannot establish that a model has acquired general semantic role knowledge. The natural data contain few target mentions, evaluation has been repeated, and earlier models helped select some of the training labels. The supplemental check samples cue-rich scientific sentences and includes difficult geographical modifiers. Its distribution differs from a random stream of text.
+
+A follow-up should independently randomize which names enter each dose and which older examples they displace. Keeping the number of distinct names constant while varying repetition frequency would separate two mechanisms that vary together here. Before the next model comparison, two annotators should independently mark a fresh set of complete documents, resolve disagreements about geographic modifiers and institutional names, and freeze an evaluation split by document. Report span agreement before adjudication.
+
+## Reproducibility
+
+This is a working research record. The accompanying archive contains the local protocol, split and replacement manifests, epoch-level logs, per-seed predictions, input hashes, analysis scripts and data attribution. The two endpoints reuse earlier runs. Nine intermediate runs were newly trained. No checkpoint was selected on the supplemental set.
+
+{{losses}}
+
+Loss is the arithmetic mean of batch cross-entropies in each epoch. Timing covers the training loop. No validation loss curve was recorded. Losses across different mixtures are not directly comparable measures of generalization.
+
+## Appendix A. Selecting one checkpoint for local inference
+
+After the three-seed study we compared 21 deployment candidates on the same 198 development sentences. We included the scientific corpus without voice augmentation (R), the voice baseline (V) and voice with 64 replacements (H). For each family we scored seeds 42, 17 and 73 individually. For each group below we also averaged corresponding weights or averaged raw token logits before decoding. All members had equal weight. The checkpoint choice maximized exact micro F1, with fewer forward passes and then higher recall as tie breakers. We used no S1 score in this calculation. S1 results were already known.
+
+{{release_table}}
+
+V at seed 17 won with 56 correct predictions, 3 extras and 10 misses (94.92% precision, 84.85% recall). The six-model V + H ensemble found one fewer mention with the same number of extras. Averaging parameters underperformed averaging logits in every group. Selecting the best seed makes 89.60% an optimistic development score. The three-seed estimate for V remains 87.16%.
+
+On S1 the selected checkpoint returned 80 correct spans, 31 extras and 12 misses (72.07% precision, 86.96% recall, 78.82% F1). It produced false alarms in 23 of 92 sentences without a labeled mountain. The main difference between the two samples was precision. Label uncertainty and the different sampling schemes prevent attributing this gap to a single cause.
+
+The exported weights match the original checkpoint byte for byte. CPU inference reproduced all 378 saved lists of offsets. In a separate smoke test the checkpoint marked “Nazar” in “Nazar arrived in Paris.” as a mountain. This example illustrates a remaining failure mode and is excluded from both scores.

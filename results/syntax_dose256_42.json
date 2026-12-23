@@ -1,0 +1,2802 @@
+[
+ {
+  "frame": 0,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team sampled 375 plants along an elevation gradient on Gongga Mountain.",
+  "gold": [
+   [
+    65,
+    80
+   ]
+  ],
+  "source": "https://doi.org/10.3390/plants15162433",
+  "original": "This study focused on 375 plant individuals sampled along an 1143-4361 m elevational gradient on Gongga Mountain.",
+  "pred": [
+   [
+    65,
+    80
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "375 plants were sampled by the field team along an elevation gradient on Gongga Mountain.",
+  "gold": [
+   [
+    73,
+    88
+   ]
+  ],
+  "source": "https://doi.org/10.3390/plants15162433",
+  "original": "This study focused on 375 plant individuals sampled along an 1143-4361 m elevational gradient on Gongga Mountain.",
+  "pred": [
+   [
+    73,
+    88
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "kind": "person",
+  "voice": "active",
+  "text": "Marta Reyes sampled 375 plants along an elevation gradient on Gongga Mountain.",
+  "gold": [
+   [
+    62,
+    77
+   ]
+  ],
+  "source": "https://doi.org/10.3390/plants15162433",
+  "original": "This study focused on 375 plant individuals sampled along an 1143-4361 m elevational gradient on Gongga Mountain.",
+  "pred": [
+   [
+    62,
+    77
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "kind": "person",
+  "voice": "passive",
+  "text": "375 plants were sampled by Marta Reyes along an elevation gradient on Gongga Mountain.",
+  "gold": [
+   [
+    70,
+    85
+   ]
+  ],
+  "source": "https://doi.org/10.3390/plants15162433",
+  "original": "This study focused on 375 plant individuals sampled along an 1143-4361 m elevational gradient on Gongga Mountain.",
+  "pred": [
+   [
+    70,
+    85
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Dr. Everest sampled 375 plants along an elevation gradient on Gongga Mountain.",
+  "gold": [
+   [
+    62,
+    77
+   ]
+  ],
+  "source": "https://doi.org/10.3390/plants15162433",
+  "original": "This study focused on 375 plant individuals sampled along an 1143-4361 m elevational gradient on Gongga Mountain.",
+  "pred": [
+   [
+    62,
+    77
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "375 plants were sampled by Dr. Everest along an elevation gradient on Gongga Mountain.",
+  "gold": [
+   [
+    70,
+    85
+   ]
+  ],
+  "source": "https://doi.org/10.3390/plants15162433",
+  "original": "This study focused on 375 plant individuals sampled along an 1143-4361 m elevational gradient on Gongga Mountain.",
+  "pred": [
+   [
+    70,
+    85
+   ]
+  ]
+ },
+ {
+  "frame": 1,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team isolated strain SED1 T from glacial samples collected on Mount Deception.",
+  "gold": [
+   [
+    72,
+    87
+   ]
+  ],
+  "source": "https://doi.org/10.1128/mra.00125-24",
+  "original": "Strain SED1 T was isolated from glacial samples collected on Mount Deception, Washington, USA.",
+  "pred": [
+   [
+    72,
+    87
+   ]
+  ]
+ },
+ {
+  "frame": 1,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "Strain SED1 T was isolated by the field team from glacial samples collected on Mount Deception.",
+  "gold": [
+   [
+    79,
+    94
+   ]
+  ],
+  "source": "https://doi.org/10.1128/mra.00125-24",
+  "original": "Strain SED1 T was isolated from glacial samples collected on Mount Deception, Washington, USA.",
+  "pred": [
+   [
+    79,
+    94
+   ]
+  ]
+ },
+ {
+  "frame": 1,
+  "kind": "person",
+  "voice": "active",
+  "text": "Jonas Reed isolated strain SED1 T from glacial samples collected on Mount Deception.",
+  "gold": [
+   [
+    68,
+    83
+   ]
+  ],
+  "source": "https://doi.org/10.1128/mra.00125-24",
+  "original": "Strain SED1 T was isolated from glacial samples collected on Mount Deception, Washington, USA.",
+  "pred": [
+   [
+    68,
+    83
+   ]
+  ]
+ },
+ {
+  "frame": 1,
+  "kind": "person",
+  "voice": "passive",
+  "text": "Strain SED1 T was isolated by Jonas Reed from glacial samples collected on Mount Deception.",
+  "gold": [
+   [
+    75,
+    90
+   ]
+  ],
+  "source": "https://doi.org/10.1128/mra.00125-24",
+  "original": "Strain SED1 T was isolated from glacial samples collected on Mount Deception, Washington, USA.",
+  "pred": [
+   [
+    75,
+    90
+   ]
+  ]
+ },
+ {
+  "frame": 1,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Ada Baker isolated strain SED1 T from glacial samples collected on Mount Deception.",
+  "gold": [
+   [
+    67,
+    82
+   ]
+  ],
+  "source": "https://doi.org/10.1128/mra.00125-24",
+  "original": "Strain SED1 T was isolated from glacial samples collected on Mount Deception, Washington, USA.",
+  "pred": [
+   [
+    67,
+    82
+   ]
+  ]
+ },
+ {
+  "frame": 1,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "Strain SED1 T was isolated by Ada Baker from glacial samples collected on Mount Deception.",
+  "gold": [
+   [
+    74,
+    89
+   ]
+  ],
+  "source": "https://doi.org/10.1128/mra.00125-24",
+  "original": "Strain SED1 T was isolated from glacial samples collected on Mount Deception, Washington, USA.",
+  "pred": [
+   [
+    74,
+    89
+   ]
+  ]
+ },
+ {
+  "frame": 2,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team reconstructed the eruptive history of Kohala from volcanic deposits.",
+  "gold": [
+   [
+    53,
+    59
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Kīlauea",
+  "original": "Hawaii island's oldest volcano, Kohala, experienced almost 900,000 years of activity before going extinct.",
+  "pred": []
+ },
+ {
+  "frame": 2,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The eruptive history of Kohala was reconstructed by the field team from volcanic deposits.",
+  "gold": [
+   [
+    24,
+    30
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Kīlauea",
+  "original": "Hawaii island's oldest volcano, Kohala, experienced almost 900,000 years of activity before going extinct.",
+  "pred": []
+ },
+ {
+  "frame": 2,
+  "kind": "person",
+  "voice": "active",
+  "text": "Lin Wen reconstructed the eruptive history of Kohala from volcanic deposits.",
+  "gold": [
+   [
+    46,
+    52
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Kīlauea",
+  "original": "Hawaii island's oldest volcano, Kohala, experienced almost 900,000 years of activity before going extinct.",
+  "pred": [
+   [
+    46,
+    52
+   ]
+  ]
+ },
+ {
+  "frame": 2,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The eruptive history of Kohala was reconstructed by Lin Wen from volcanic deposits.",
+  "gold": [
+   [
+    24,
+    30
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Kīlauea",
+  "original": "Hawaii island's oldest volcano, Kohala, experienced almost 900,000 years of activity before going extinct.",
+  "pred": [
+   [
+    24,
+    30
+   ]
+  ]
+ },
+ {
+  "frame": 2,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Prof. Fuji reconstructed the eruptive history of Kohala from volcanic deposits.",
+  "gold": [
+   [
+    49,
+    55
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Kīlauea",
+  "original": "Hawaii island's oldest volcano, Kohala, experienced almost 900,000 years of activity before going extinct.",
+  "pred": []
+ },
+ {
+  "frame": 2,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The eruptive history of Kohala was reconstructed by Prof. Fuji from volcanic deposits.",
+  "gold": [
+   [
+    24,
+    30
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Kīlauea",
+  "original": "Hawaii island's oldest volcano, Kohala, experienced almost 900,000 years of activity before going extinct.",
+  "pred": []
+ },
+ {
+  "frame": 3,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team marked Baxter Peak as the northern end of the Appalachian Trail.",
+  "gold": [
+   [
+    22,
+    33
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Katahdin",
+  "original": "Baxter Peak is the tallest, and is the official northern terminus of the Appalachian Trail.",
+  "pred": [
+   [
+    22,
+    33
+   ]
+  ]
+ },
+ {
+  "frame": 3,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "Baxter Peak was marked as the northern end of the Appalachian Trail by the field team.",
+  "gold": [
+   [
+    0,
+    11
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Katahdin",
+  "original": "Baxter Peak is the tallest, and is the official northern terminus of the Appalachian Trail.",
+  "pred": [
+   [
+    0,
+    11
+   ]
+  ]
+ },
+ {
+  "frame": 3,
+  "kind": "person",
+  "voice": "active",
+  "text": "Noah Laurent marked Baxter Peak as the northern end of the Appalachian Trail.",
+  "gold": [
+   [
+    20,
+    31
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Katahdin",
+  "original": "Baxter Peak is the tallest, and is the official northern terminus of the Appalachian Trail.",
+  "pred": [
+   [
+    20,
+    31
+   ]
+  ]
+ },
+ {
+  "frame": 3,
+  "kind": "person",
+  "voice": "passive",
+  "text": "Baxter Peak was marked as the northern end of the Appalachian Trail by Noah Laurent.",
+  "gold": [
+   [
+    0,
+    11
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Katahdin",
+  "original": "Baxter Peak is the tallest, and is the official northern terminus of the Appalachian Trail.",
+  "pred": [
+   [
+    0,
+    11
+   ]
+  ]
+ },
+ {
+  "frame": 3,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "George Townsend marked Baxter Peak as the northern end of the Appalachian Trail.",
+  "gold": [
+   [
+    23,
+    34
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Katahdin",
+  "original": "Baxter Peak is the tallest, and is the official northern terminus of the Appalachian Trail.",
+  "pred": [
+   [
+    23,
+    34
+   ]
+  ]
+ },
+ {
+  "frame": 3,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "Baxter Peak was marked as the northern end of the Appalachian Trail by George Townsend.",
+  "gold": [
+   [
+    0,
+    11
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Katahdin",
+  "original": "Baxter Peak is the tallest, and is the official northern terminus of the Appalachian Trail.",
+  "pred": [
+   [
+    0,
+    11
+   ]
+  ]
+ },
+ {
+  "frame": 4,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team photographed Pumori and Everest during a ski trip.",
+  "gold": [
+   [
+    28,
+    34
+   ],
+   [
+    39,
+    46
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pumori",
+  "original": "In 1982 a group climbing to Pumori also did a ski-hike around Everest.",
+  "pred": [
+   [
+    28,
+    34
+   ],
+   [
+    39,
+    46
+   ]
+  ]
+ },
+ {
+  "frame": 4,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "Pumori and Everest were photographed by the field team during a ski trip.",
+  "gold": [
+   [
+    0,
+    6
+   ],
+   [
+    11,
+    18
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pumori",
+  "original": "In 1982 a group climbing to Pumori also did a ski-hike around Everest.",
+  "pred": [
+   [
+    0,
+    6
+   ],
+   [
+    11,
+    18
+   ]
+  ]
+ },
+ {
+  "frame": 4,
+  "kind": "person",
+  "voice": "active",
+  "text": "Marta Reyes photographed Pumori and Everest during a ski trip.",
+  "gold": [
+   [
+    25,
+    31
+   ],
+   [
+    36,
+    43
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pumori",
+  "original": "In 1982 a group climbing to Pumori also did a ski-hike around Everest.",
+  "pred": [
+   [
+    25,
+    31
+   ],
+   [
+    36,
+    43
+   ]
+  ]
+ },
+ {
+  "frame": 4,
+  "kind": "person",
+  "voice": "passive",
+  "text": "Pumori and Everest were photographed by Marta Reyes during a ski trip.",
+  "gold": [
+   [
+    0,
+    6
+   ],
+   [
+    11,
+    18
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pumori",
+  "original": "In 1982 a group climbing to Pumori also did a ski-hike around Everest.",
+  "pred": [
+   [
+    0,
+    6
+   ],
+   [
+    11,
+    18
+   ]
+  ]
+ },
+ {
+  "frame": 4,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Dr. Everest photographed Pumori and Everest during a ski trip.",
+  "gold": [
+   [
+    25,
+    31
+   ],
+   [
+    36,
+    43
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pumori",
+  "original": "In 1982 a group climbing to Pumori also did a ski-hike around Everest.",
+  "pred": [
+   [
+    25,
+    31
+   ],
+   [
+    36,
+    43
+   ]
+  ]
+ },
+ {
+  "frame": 4,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "Pumori and Everest were photographed by Dr. Everest during a ski trip.",
+  "gold": [
+   [
+    0,
+    6
+   ],
+   [
+    11,
+    18
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pumori",
+  "original": "In 1982 a group climbing to Pumori also did a ski-hike around Everest.",
+  "pred": [
+   [
+    0,
+    6
+   ],
+   [
+    11,
+    18
+   ]
+  ]
+ },
+ {
+  "frame": 5,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team named the peak Mount Townsend.",
+  "gold": [
+   [
+    30,
+    44
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Kosciuszko",
+  "original": "He named it Mount Townsend to honour the surveyor who in 1846 traversed the peak.",
+  "pred": [
+   [
+    30,
+    44
+   ]
+  ]
+ },
+ {
+  "frame": 5,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The peak was named Mount Townsend by the field team.",
+  "gold": [
+   [
+    19,
+    33
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Kosciuszko",
+  "original": "He named it Mount Townsend to honour the surveyor who in 1846 traversed the peak.",
+  "pred": [
+   [
+    19,
+    33
+   ]
+  ]
+ },
+ {
+  "frame": 5,
+  "kind": "person",
+  "voice": "active",
+  "text": "Jonas Reed named the peak Mount Townsend.",
+  "gold": [
+   [
+    26,
+    40
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Kosciuszko",
+  "original": "He named it Mount Townsend to honour the surveyor who in 1846 traversed the peak.",
+  "pred": [
+   [
+    26,
+    40
+   ]
+  ]
+ },
+ {
+  "frame": 5,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The peak was named Mount Townsend by Jonas Reed.",
+  "gold": [
+   [
+    19,
+    33
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Kosciuszko",
+  "original": "He named it Mount Townsend to honour the surveyor who in 1846 traversed the peak.",
+  "pred": [
+   [
+    19,
+    33
+   ]
+  ]
+ },
+ {
+  "frame": 5,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Ada Baker named the peak Mount Townsend.",
+  "gold": [
+   [
+    25,
+    39
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Kosciuszko",
+  "original": "He named it Mount Townsend to honour the surveyor who in 1846 traversed the peak.",
+  "pred": [
+   [
+    25,
+    39
+   ]
+  ]
+ },
+ {
+  "frame": 5,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The peak was named Mount Townsend by Ada Baker.",
+  "gold": [
+   [
+    19,
+    33
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Kosciuszko",
+  "original": "He named it Mount Townsend to honour the surveyor who in 1846 traversed the peak.",
+  "pred": [
+   [
+    19,
+    33
+   ]
+  ]
+ },
+ {
+  "frame": 6,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team examined the volcanic rocks on Aconcagua under a microscope.",
+  "gold": [
+   [
+    46,
+    55
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Aconcagua",
+  "original": "The rocks on Aconcagua's flanks are all volcanic and consist of lavas, breccias and pyroclastics.",
+  "pred": [
+   [
+    46,
+    55
+   ]
+  ]
+ },
+ {
+  "frame": 6,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The volcanic rocks on Aconcagua were examined by the field team under a microscope.",
+  "gold": [
+   [
+    22,
+    31
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Aconcagua",
+  "original": "The rocks on Aconcagua's flanks are all volcanic and consist of lavas, breccias and pyroclastics.",
+  "pred": [
+   [
+    22,
+    31
+   ]
+  ]
+ },
+ {
+  "frame": 6,
+  "kind": "person",
+  "voice": "active",
+  "text": "Lin Wen examined the volcanic rocks on Aconcagua under a microscope.",
+  "gold": [
+   [
+    39,
+    48
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Aconcagua",
+  "original": "The rocks on Aconcagua's flanks are all volcanic and consist of lavas, breccias and pyroclastics.",
+  "pred": [
+   [
+    39,
+    48
+   ]
+  ]
+ },
+ {
+  "frame": 6,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The volcanic rocks on Aconcagua were examined by Lin Wen under a microscope.",
+  "gold": [
+   [
+    22,
+    31
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Aconcagua",
+  "original": "The rocks on Aconcagua's flanks are all volcanic and consist of lavas, breccias and pyroclastics.",
+  "pred": [
+   [
+    22,
+    31
+   ]
+  ]
+ },
+ {
+  "frame": 6,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Prof. Fuji examined the volcanic rocks on Aconcagua under a microscope.",
+  "gold": [
+   [
+    42,
+    51
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Aconcagua",
+  "original": "The rocks on Aconcagua's flanks are all volcanic and consist of lavas, breccias and pyroclastics.",
+  "pred": [
+   [
+    42,
+    51
+   ]
+  ]
+ },
+ {
+  "frame": 6,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The volcanic rocks on Aconcagua were examined by Prof. Fuji under a microscope.",
+  "gold": [
+   [
+    22,
+    31
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Aconcagua",
+  "original": "The rocks on Aconcagua's flanks are all volcanic and consist of lavas, breccias and pyroclastics.",
+  "pred": [
+   [
+    22,
+    31
+   ]
+  ]
+ },
+ {
+  "frame": 7,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team mapped the granite core of Huascarán in the Cordillera Blanca.",
+  "gold": [
+   [
+    42,
+    51
+   ],
+   [
+    59,
+    76
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Huascarán",
+  "original": "The core of Huascarán, like much of the Cordillera Blanca, consists of Cenozoic-age granite.",
+  "pred": [
+   [
+    42,
+    51
+   ]
+  ]
+ },
+ {
+  "frame": 7,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The granite core of Huascarán was mapped by the field team in the Cordillera Blanca.",
+  "gold": [
+   [
+    20,
+    29
+   ],
+   [
+    66,
+    83
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Huascarán",
+  "original": "The core of Huascarán, like much of the Cordillera Blanca, consists of Cenozoic-age granite.",
+  "pred": [
+   [
+    20,
+    29
+   ]
+  ]
+ },
+ {
+  "frame": 7,
+  "kind": "person",
+  "voice": "active",
+  "text": "Noah Laurent mapped the granite core of Huascarán in the Cordillera Blanca.",
+  "gold": [
+   [
+    40,
+    49
+   ],
+   [
+    57,
+    74
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Huascarán",
+  "original": "The core of Huascarán, like much of the Cordillera Blanca, consists of Cenozoic-age granite.",
+  "pred": [
+   [
+    40,
+    49
+   ]
+  ]
+ },
+ {
+  "frame": 7,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The granite core of Huascarán was mapped by Noah Laurent in the Cordillera Blanca.",
+  "gold": [
+   [
+    20,
+    29
+   ],
+   [
+    64,
+    81
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Huascarán",
+  "original": "The core of Huascarán, like much of the Cordillera Blanca, consists of Cenozoic-age granite.",
+  "pred": [
+   [
+    20,
+    29
+   ]
+  ]
+ },
+ {
+  "frame": 7,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "George Townsend mapped the granite core of Huascarán in the Cordillera Blanca.",
+  "gold": [
+   [
+    43,
+    52
+   ],
+   [
+    60,
+    77
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Huascarán",
+  "original": "The core of Huascarán, like much of the Cordillera Blanca, consists of Cenozoic-age granite.",
+  "pred": [
+   [
+    43,
+    52
+   ]
+  ]
+ },
+ {
+  "frame": 7,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The granite core of Huascarán was mapped by George Townsend in the Cordillera Blanca.",
+  "gold": [
+   [
+    20,
+    29
+   ],
+   [
+    67,
+    84
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Huascarán",
+  "original": "The core of Huascarán, like much of the Cordillera Blanca, consists of Cenozoic-age granite.",
+  "pred": [
+   [
+    20,
+    29
+   ]
+  ]
+ },
+ {
+  "frame": 8,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team renamed a summit in the Premier Range Mount Pierre Elliott Trudeau.",
+  "gold": [
+   [
+    39,
+    52
+   ],
+   [
+    53,
+    81
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Logan",
+  "original": "A mountain in the Premier Range of British Columbia was named Mount Pierre Elliott Trudeau instead.",
+  "pred": [
+   [
+    53,
+    58
+   ]
+  ]
+ },
+ {
+  "frame": 8,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "A summit in the Premier Range was renamed Mount Pierre Elliott Trudeau by the field team.",
+  "gold": [
+   [
+    16,
+    29
+   ],
+   [
+    42,
+    70
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Logan",
+  "original": "A mountain in the Premier Range of British Columbia was named Mount Pierre Elliott Trudeau instead.",
+  "pred": [
+   [
+    16,
+    29
+   ],
+   [
+    42,
+    62
+   ]
+  ]
+ },
+ {
+  "frame": 8,
+  "kind": "person",
+  "voice": "active",
+  "text": "Marta Reyes renamed a summit in the Premier Range Mount Pierre Elliott Trudeau.",
+  "gold": [
+   [
+    36,
+    49
+   ],
+   [
+    50,
+    78
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Logan",
+  "original": "A mountain in the Premier Range of British Columbia was named Mount Pierre Elliott Trudeau instead.",
+  "pred": [
+   [
+    50,
+    70
+   ]
+  ]
+ },
+ {
+  "frame": 8,
+  "kind": "person",
+  "voice": "passive",
+  "text": "A summit in the Premier Range was renamed Mount Pierre Elliott Trudeau by Marta Reyes.",
+  "gold": [
+   [
+    16,
+    29
+   ],
+   [
+    42,
+    70
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Logan",
+  "original": "A mountain in the Premier Range of British Columbia was named Mount Pierre Elliott Trudeau instead.",
+  "pred": [
+   [
+    16,
+    29
+   ],
+   [
+    42,
+    62
+   ]
+  ]
+ },
+ {
+  "frame": 8,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Dr. Everest renamed a summit in the Premier Range Mount Pierre Elliott Trudeau.",
+  "gold": [
+   [
+    36,
+    49
+   ],
+   [
+    50,
+    78
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Logan",
+  "original": "A mountain in the Premier Range of British Columbia was named Mount Pierre Elliott Trudeau instead.",
+  "pred": [
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    11
+   ],
+   [
+    50,
+    55
+   ]
+  ]
+ },
+ {
+  "frame": 8,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "A summit in the Premier Range was renamed Mount Pierre Elliott Trudeau by Dr. Everest.",
+  "gold": [
+   [
+    16,
+    29
+   ],
+   [
+    42,
+    70
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mount_Logan",
+  "original": "A mountain in the Premier Range of British Columbia was named Mount Pierre Elliott Trudeau instead.",
+  "pred": [
+   [
+    16,
+    29
+   ],
+   [
+    42,
+    70
+   ]
+  ]
+ },
+ {
+  "frame": 9,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team measured the increase in precipitation intensity in the western Qilian Mountains.",
+  "gold": [
+   [
+    79,
+    95
+   ]
+  ],
+  "source": "https://doi.org/10.3390/ijerph20064961",
+  "original": "The largest increase in precipitation intensity will be observed in the western Qilian Mountains.",
+  "pred": [
+   [
+    79,
+    95
+   ]
+  ]
+ },
+ {
+  "frame": 9,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The increase in precipitation intensity was measured by the field team in the western Qilian Mountains.",
+  "gold": [
+   [
+    86,
+    102
+   ]
+  ],
+  "source": "https://doi.org/10.3390/ijerph20064961",
+  "original": "The largest increase in precipitation intensity will be observed in the western Qilian Mountains.",
+  "pred": [
+   [
+    86,
+    102
+   ]
+  ]
+ },
+ {
+  "frame": 9,
+  "kind": "person",
+  "voice": "active",
+  "text": "Jonas Reed measured the increase in precipitation intensity in the western Qilian Mountains.",
+  "gold": [
+   [
+    75,
+    91
+   ]
+  ],
+  "source": "https://doi.org/10.3390/ijerph20064961",
+  "original": "The largest increase in precipitation intensity will be observed in the western Qilian Mountains.",
+  "pred": [
+   [
+    75,
+    91
+   ]
+  ]
+ },
+ {
+  "frame": 9,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The increase in precipitation intensity was measured by Jonas Reed in the western Qilian Mountains.",
+  "gold": [
+   [
+    82,
+    98
+   ]
+  ],
+  "source": "https://doi.org/10.3390/ijerph20064961",
+  "original": "The largest increase in precipitation intensity will be observed in the western Qilian Mountains.",
+  "pred": [
+   [
+    82,
+    98
+   ]
+  ]
+ },
+ {
+  "frame": 9,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Ada Baker measured the increase in precipitation intensity in the western Qilian Mountains.",
+  "gold": [
+   [
+    74,
+    90
+   ]
+  ],
+  "source": "https://doi.org/10.3390/ijerph20064961",
+  "original": "The largest increase in precipitation intensity will be observed in the western Qilian Mountains.",
+  "pred": [
+   [
+    74,
+    90
+   ]
+  ]
+ },
+ {
+  "frame": 9,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The increase in precipitation intensity was measured by Ada Baker in the western Qilian Mountains.",
+  "gold": [
+   [
+    81,
+    97
+   ]
+  ],
+  "source": "https://doi.org/10.3390/ijerph20064961",
+  "original": "The largest increase in precipitation intensity will be observed in the western Qilian Mountains.",
+  "pred": [
+   [
+    81,
+    97
+   ]
+  ]
+ },
+ {
+  "frame": 10,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team recorded the highest temperature on Mount Le Conte.",
+  "gold": [
+   [
+    51,
+    65
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Great_Smoky_Mountains_National_Park",
+  "original": "On Mount Le Conte (6,593 feet/2,010 meters elevation), no temperature above 80 °F (27 °C) has ever been recorded.",
+  "pred": [
+   [
+    51,
+    65
+   ]
+  ]
+ },
+ {
+  "frame": 10,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The highest temperature was recorded by the field team on Mount Le Conte.",
+  "gold": [
+   [
+    58,
+    72
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Great_Smoky_Mountains_National_Park",
+  "original": "On Mount Le Conte (6,593 feet/2,010 meters elevation), no temperature above 80 °F (27 °C) has ever been recorded.",
+  "pred": [
+   [
+    58,
+    72
+   ]
+  ]
+ },
+ {
+  "frame": 10,
+  "kind": "person",
+  "voice": "active",
+  "text": "Lin Wen recorded the highest temperature on Mount Le Conte.",
+  "gold": [
+   [
+    44,
+    58
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Great_Smoky_Mountains_National_Park",
+  "original": "On Mount Le Conte (6,593 feet/2,010 meters elevation), no temperature above 80 °F (27 °C) has ever been recorded.",
+  "pred": [
+   [
+    44,
+    58
+   ]
+  ]
+ },
+ {
+  "frame": 10,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The highest temperature was recorded by Lin Wen on Mount Le Conte.",
+  "gold": [
+   [
+    51,
+    65
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Great_Smoky_Mountains_National_Park",
+  "original": "On Mount Le Conte (6,593 feet/2,010 meters elevation), no temperature above 80 °F (27 °C) has ever been recorded.",
+  "pred": [
+   [
+    51,
+    65
+   ]
+  ]
+ },
+ {
+  "frame": 10,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Prof. Fuji recorded the highest temperature on Mount Le Conte.",
+  "gold": [
+   [
+    47,
+    61
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Great_Smoky_Mountains_National_Park",
+  "original": "On Mount Le Conte (6,593 feet/2,010 meters elevation), no temperature above 80 °F (27 °C) has ever been recorded.",
+  "pred": [
+   [
+    47,
+    61
+   ]
+  ]
+ },
+ {
+  "frame": 10,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The highest temperature was recorded by Prof. Fuji on Mount Le Conte.",
+  "gold": [
+   [
+    54,
+    68
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Great_Smoky_Mountains_National_Park",
+  "original": "On Mount Le Conte (6,593 feet/2,010 meters elevation), no temperature above 80 °F (27 °C) has ever been recorded.",
+  "pred": [
+   [
+    54,
+    68
+   ]
+  ]
+ },
+ {
+  "frame": 11,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team surveyed the southwest side of Whistler Mountain from a gondola.",
+  "gold": [
+   [
+    46,
+    63
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Whistler",
+  "original": "Whistler Creekside has a gondola that accesses the southwest side of Whistler Mountain.",
+  "pred": [
+   [
+    46,
+    63
+   ]
+  ]
+ },
+ {
+  "frame": 11,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The southwest side of Whistler Mountain was surveyed by the field team from a gondola.",
+  "gold": [
+   [
+    22,
+    39
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Whistler",
+  "original": "Whistler Creekside has a gondola that accesses the southwest side of Whistler Mountain.",
+  "pred": [
+   [
+    22,
+    39
+   ]
+  ]
+ },
+ {
+  "frame": 11,
+  "kind": "person",
+  "voice": "active",
+  "text": "Noah Laurent surveyed the southwest side of Whistler Mountain from a gondola.",
+  "gold": [
+   [
+    44,
+    61
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Whistler",
+  "original": "Whistler Creekside has a gondola that accesses the southwest side of Whistler Mountain.",
+  "pred": [
+   [
+    44,
+    61
+   ]
+  ]
+ },
+ {
+  "frame": 11,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The southwest side of Whistler Mountain was surveyed by Noah Laurent from a gondola.",
+  "gold": [
+   [
+    22,
+    39
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Whistler",
+  "original": "Whistler Creekside has a gondola that accesses the southwest side of Whistler Mountain.",
+  "pred": [
+   [
+    22,
+    39
+   ]
+  ]
+ },
+ {
+  "frame": 11,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "George Townsend surveyed the southwest side of Whistler Mountain from a gondola.",
+  "gold": [
+   [
+    47,
+    64
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Whistler",
+  "original": "Whistler Creekside has a gondola that accesses the southwest side of Whistler Mountain.",
+  "pred": [
+   [
+    47,
+    64
+   ]
+  ]
+ },
+ {
+  "frame": 11,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The southwest side of Whistler Mountain was surveyed by George Townsend from a gondola.",
+  "gold": [
+   [
+    22,
+    39
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Whistler",
+  "original": "Whistler Creekside has a gondola that accesses the southwest side of Whistler Mountain.",
+  "pred": [
+   [
+    22,
+    39
+   ]
+  ]
+ },
+ {
+  "frame": 12,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team photographed the Black Mountains from Sugar Loaf.",
+  "gold": [
+   [
+    32,
+    47
+   ],
+   [
+    53,
+    63
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Brecon_Beacons_National_Park",
+  "original": "Sugar Loaf rises above the Usk Valley and Abergavenny, 596 metres above sea level with panoramic views across the Black Mountains.",
+  "pred": [
+   [
+    32,
+    47
+   ]
+  ]
+ },
+ {
+  "frame": 12,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The Black Mountains were photographed by the field team from Sugar Loaf.",
+  "gold": [
+   [
+    4,
+    19
+   ],
+   [
+    61,
+    71
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Brecon_Beacons_National_Park",
+  "original": "Sugar Loaf rises above the Usk Valley and Abergavenny, 596 metres above sea level with panoramic views across the Black Mountains.",
+  "pred": [
+   [
+    4,
+    19
+   ]
+  ]
+ },
+ {
+  "frame": 12,
+  "kind": "person",
+  "voice": "active",
+  "text": "Marta Reyes photographed the Black Mountains from Sugar Loaf.",
+  "gold": [
+   [
+    29,
+    44
+   ],
+   [
+    50,
+    60
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Brecon_Beacons_National_Park",
+  "original": "Sugar Loaf rises above the Usk Valley and Abergavenny, 596 metres above sea level with panoramic views across the Black Mountains.",
+  "pred": [
+   [
+    29,
+    44
+   ]
+  ]
+ },
+ {
+  "frame": 12,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The Black Mountains were photographed by Marta Reyes from Sugar Loaf.",
+  "gold": [
+   [
+    4,
+    19
+   ],
+   [
+    58,
+    68
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Brecon_Beacons_National_Park",
+  "original": "Sugar Loaf rises above the Usk Valley and Abergavenny, 596 metres above sea level with panoramic views across the Black Mountains.",
+  "pred": [
+   [
+    4,
+    19
+   ]
+  ]
+ },
+ {
+  "frame": 12,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Dr. Everest photographed the Black Mountains from Sugar Loaf.",
+  "gold": [
+   [
+    29,
+    44
+   ],
+   [
+    50,
+    60
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Brecon_Beacons_National_Park",
+  "original": "Sugar Loaf rises above the Usk Valley and Abergavenny, 596 metres above sea level with panoramic views across the Black Mountains.",
+  "pred": [
+   [
+    29,
+    44
+   ]
+  ]
+ },
+ {
+  "frame": 12,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The Black Mountains were photographed by Dr. Everest from Sugar Loaf.",
+  "gold": [
+   [
+    4,
+    19
+   ],
+   [
+    58,
+    68
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Brecon_Beacons_National_Park",
+  "original": "Sugar Loaf rises above the Usk Valley and Abergavenny, 596 metres above sea level with panoramic views across the Black Mountains.",
+  "pred": [
+   [
+    4,
+    19
+   ]
+  ]
+ },
+ {
+  "frame": 13,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team crossed the Pyrenees on the way to Spain.",
+  "gold": [
+   [
+    27,
+    35
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Pyrenees",
+  "original": "The Pyrenees are a European mountain range on the border between France and Spain.",
+  "pred": [
+   [
+    27,
+    35
+   ]
+  ]
+ },
+ {
+  "frame": 13,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The Pyrenees were crossed by the field team on the way to Spain.",
+  "gold": [
+   [
+    4,
+    12
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Pyrenees",
+  "original": "The Pyrenees are a European mountain range on the border between France and Spain.",
+  "pred": [
+   [
+    4,
+    12
+   ]
+  ]
+ },
+ {
+  "frame": 13,
+  "kind": "person",
+  "voice": "active",
+  "text": "Jonas Reed crossed the Pyrenees on the way to Spain.",
+  "gold": [
+   [
+    23,
+    31
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Pyrenees",
+  "original": "The Pyrenees are a European mountain range on the border between France and Spain.",
+  "pred": [
+   [
+    23,
+    31
+   ]
+  ]
+ },
+ {
+  "frame": 13,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The Pyrenees were crossed by Jonas Reed on the way to Spain.",
+  "gold": [
+   [
+    4,
+    12
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Pyrenees",
+  "original": "The Pyrenees are a European mountain range on the border between France and Spain.",
+  "pred": [
+   [
+    4,
+    12
+   ]
+  ]
+ },
+ {
+  "frame": 13,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Ada Baker crossed the Pyrenees on the way to Spain.",
+  "gold": [
+   [
+    22,
+    30
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Pyrenees",
+  "original": "The Pyrenees are a European mountain range on the border between France and Spain.",
+  "pred": [
+   [
+    22,
+    30
+   ]
+  ]
+ },
+ {
+  "frame": 13,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The Pyrenees were crossed by Ada Baker on the way to Spain.",
+  "gold": [
+   [
+    4,
+    12
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Pyrenees",
+  "original": "The Pyrenees are a European mountain range on the border between France and Spain.",
+  "pred": [
+   [
+    4,
+    12
+   ]
+  ]
+ },
+ {
+  "frame": 14,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team charted the Carpathian Mountains around Transylvania.",
+  "gold": [
+   [
+    27,
+    47
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Transylvania",
+  "original": "Transylvania is located in a mountainous region and is surrounded by the Carpathian Mountains.",
+  "pred": [
+   [
+    27,
+    47
+   ]
+  ]
+ },
+ {
+  "frame": 14,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The Carpathian Mountains were charted by the field team around Transylvania.",
+  "gold": [
+   [
+    4,
+    24
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Transylvania",
+  "original": "Transylvania is located in a mountainous region and is surrounded by the Carpathian Mountains.",
+  "pred": [
+   [
+    4,
+    24
+   ]
+  ]
+ },
+ {
+  "frame": 14,
+  "kind": "person",
+  "voice": "active",
+  "text": "Lin Wen charted the Carpathian Mountains around Transylvania.",
+  "gold": [
+   [
+    20,
+    40
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Transylvania",
+  "original": "Transylvania is located in a mountainous region and is surrounded by the Carpathian Mountains.",
+  "pred": [
+   [
+    20,
+    40
+   ]
+  ]
+ },
+ {
+  "frame": 14,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The Carpathian Mountains were charted by Lin Wen around Transylvania.",
+  "gold": [
+   [
+    4,
+    24
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Transylvania",
+  "original": "Transylvania is located in a mountainous region and is surrounded by the Carpathian Mountains.",
+  "pred": [
+   [
+    4,
+    24
+   ]
+  ]
+ },
+ {
+  "frame": 14,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Prof. Fuji charted the Carpathian Mountains around Transylvania.",
+  "gold": [
+   [
+    23,
+    43
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Transylvania",
+  "original": "Transylvania is located in a mountainous region and is surrounded by the Carpathian Mountains.",
+  "pred": [
+   [
+    23,
+    43
+   ]
+  ]
+ },
+ {
+  "frame": 14,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The Carpathian Mountains were charted by Prof. Fuji around Transylvania.",
+  "gold": [
+   [
+    4,
+    24
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Transylvania",
+  "original": "Transylvania is located in a mountainous region and is surrounded by the Carpathian Mountains.",
+  "pred": [
+   [
+    4,
+    24
+   ]
+  ]
+ },
+ {
+  "frame": 15,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team climbed Champagne Castle at sunrise.",
+  "gold": [
+   [
+    23,
+    39
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Drakensberg",
+  "original": "Champagne Castle at 3377 m above sea level is one of the highest peaks in the park.",
+  "pred": [
+   [
+    23,
+    39
+   ]
+  ]
+ },
+ {
+  "frame": 15,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "Champagne Castle was climbed by the field team at sunrise.",
+  "gold": [
+   [
+    0,
+    16
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Drakensberg",
+  "original": "Champagne Castle at 3377 m above sea level is one of the highest peaks in the park.",
+  "pred": [
+   [
+    0,
+    16
+   ]
+  ]
+ },
+ {
+  "frame": 15,
+  "kind": "person",
+  "voice": "active",
+  "text": "Noah Laurent climbed Champagne Castle at sunrise.",
+  "gold": [
+   [
+    21,
+    37
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Drakensberg",
+  "original": "Champagne Castle at 3377 m above sea level is one of the highest peaks in the park.",
+  "pred": [
+   [
+    21,
+    37
+   ]
+  ]
+ },
+ {
+  "frame": 15,
+  "kind": "person",
+  "voice": "passive",
+  "text": "Champagne Castle was climbed by Noah Laurent at sunrise.",
+  "gold": [
+   [
+    0,
+    16
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Drakensberg",
+  "original": "Champagne Castle at 3377 m above sea level is one of the highest peaks in the park.",
+  "pred": [
+   [
+    0,
+    16
+   ]
+  ]
+ },
+ {
+  "frame": 15,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "George Townsend climbed Champagne Castle at sunrise.",
+  "gold": [
+   [
+    24,
+    40
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Drakensberg",
+  "original": "Champagne Castle at 3377 m above sea level is one of the highest peaks in the park.",
+  "pred": [
+   [
+    24,
+    40
+   ]
+  ]
+ },
+ {
+  "frame": 15,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "Champagne Castle was climbed by George Townsend at sunrise.",
+  "gold": [
+   [
+    0,
+    16
+   ]
+  ],
+  "source": "https://en.wikivoyage.org/wiki/Drakensberg",
+  "original": "Champagne Castle at 3377 m above sea level is one of the highest peaks in the park.",
+  "pred": [
+   [
+    0,
+    16
+   ]
+  ]
+ },
+ {
+  "frame": 16,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team documented a series of explosive volcanic eruptions last year.",
+  "gold": [],
+  "source": "https://doi.org/10.1007/s12210-026-01446-5",
+  "original": "Explosive volcanic eruptions are major natural perturbations of the Earth system.",
+  "pred": []
+ },
+ {
+  "frame": 16,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "A series of explosive volcanic eruptions was documented by the field team last year.",
+  "gold": [],
+  "source": "https://doi.org/10.1007/s12210-026-01446-5",
+  "original": "Explosive volcanic eruptions are major natural perturbations of the Earth system.",
+  "pred": []
+ },
+ {
+  "frame": 16,
+  "kind": "person",
+  "voice": "active",
+  "text": "Marta Reyes documented a series of explosive volcanic eruptions last year.",
+  "gold": [],
+  "source": "https://doi.org/10.1007/s12210-026-01446-5",
+  "original": "Explosive volcanic eruptions are major natural perturbations of the Earth system.",
+  "pred": []
+ },
+ {
+  "frame": 16,
+  "kind": "person",
+  "voice": "passive",
+  "text": "A series of explosive volcanic eruptions was documented by Marta Reyes last year.",
+  "gold": [],
+  "source": "https://doi.org/10.1007/s12210-026-01446-5",
+  "original": "Explosive volcanic eruptions are major natural perturbations of the Earth system.",
+  "pred": []
+ },
+ {
+  "frame": 16,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Dr. Everest documented a series of explosive volcanic eruptions last year.",
+  "gold": [],
+  "source": "https://doi.org/10.1007/s12210-026-01446-5",
+  "original": "Explosive volcanic eruptions are major natural perturbations of the Earth system.",
+  "pred": [
+   [
+    4,
+    11
+   ]
+  ]
+ },
+ {
+  "frame": 16,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "A series of explosive volcanic eruptions was documented by Dr. Everest last year.",
+  "gold": [],
+  "source": "https://doi.org/10.1007/s12210-026-01446-5",
+  "original": "Explosive volcanic eruptions are major natural perturbations of the Earth system.",
+  "pred": []
+ },
+ {
+  "frame": 17,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team tracked migrating birds between breeding and wintering sites.",
+  "gold": [],
+  "source": "https://doi.org/10.1186/s40462-025-00568-z",
+  "original": "Migrating birds do not always travel along the shortest possible routes between breeding and wintering sites.",
+  "pred": []
+ },
+ {
+  "frame": 17,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "Migrating birds were tracked by the field team between breeding and wintering sites.",
+  "gold": [],
+  "source": "https://doi.org/10.1186/s40462-025-00568-z",
+  "original": "Migrating birds do not always travel along the shortest possible routes between breeding and wintering sites.",
+  "pred": []
+ },
+ {
+  "frame": 17,
+  "kind": "person",
+  "voice": "active",
+  "text": "Jonas Reed tracked migrating birds between breeding and wintering sites.",
+  "gold": [],
+  "source": "https://doi.org/10.1186/s40462-025-00568-z",
+  "original": "Migrating birds do not always travel along the shortest possible routes between breeding and wintering sites.",
+  "pred": []
+ },
+ {
+  "frame": 17,
+  "kind": "person",
+  "voice": "passive",
+  "text": "Migrating birds were tracked by Jonas Reed between breeding and wintering sites.",
+  "gold": [],
+  "source": "https://doi.org/10.1186/s40462-025-00568-z",
+  "original": "Migrating birds do not always travel along the shortest possible routes between breeding and wintering sites.",
+  "pred": []
+ },
+ {
+  "frame": 17,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Ada Baker tracked migrating birds between breeding and wintering sites.",
+  "gold": [],
+  "source": "https://doi.org/10.1186/s40462-025-00568-z",
+  "original": "Migrating birds do not always travel along the shortest possible routes between breeding and wintering sites.",
+  "pred": []
+ },
+ {
+  "frame": 17,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "Migrating birds were tracked by Ada Baker between breeding and wintering sites.",
+  "gold": [],
+  "source": "https://doi.org/10.1186/s40462-025-00568-z",
+  "original": "Migrating birds do not always travel along the shortest possible routes between breeding and wintering sites.",
+  "pred": []
+ },
+ {
+  "frame": 18,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team counted 47,939 herbarium records during the survey.",
+  "gold": [],
+  "source": "https://doi.org/10.1098/rspb.2024.2748",
+  "original": "We found 47 939 herbarium records, of which 14 938 were classified as flowering by Random Forest Models.",
+  "pred": []
+ },
+ {
+  "frame": 18,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "47,939 herbarium records were counted by the field team during the survey.",
+  "gold": [],
+  "source": "https://doi.org/10.1098/rspb.2024.2748",
+  "original": "We found 47 939 herbarium records, of which 14 938 were classified as flowering by Random Forest Models.",
+  "pred": []
+ },
+ {
+  "frame": 18,
+  "kind": "person",
+  "voice": "active",
+  "text": "Lin Wen counted 47,939 herbarium records during the survey.",
+  "gold": [],
+  "source": "https://doi.org/10.1098/rspb.2024.2748",
+  "original": "We found 47 939 herbarium records, of which 14 938 were classified as flowering by Random Forest Models.",
+  "pred": []
+ },
+ {
+  "frame": 18,
+  "kind": "person",
+  "voice": "passive",
+  "text": "47,939 herbarium records were counted by Lin Wen during the survey.",
+  "gold": [],
+  "source": "https://doi.org/10.1098/rspb.2024.2748",
+  "original": "We found 47 939 herbarium records, of which 14 938 were classified as flowering by Random Forest Models.",
+  "pred": []
+ },
+ {
+  "frame": 18,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Prof. Fuji counted 47,939 herbarium records during the survey.",
+  "gold": [],
+  "source": "https://doi.org/10.1098/rspb.2024.2748",
+  "original": "We found 47 939 herbarium records, of which 14 938 were classified as flowering by Random Forest Models.",
+  "pred": []
+ },
+ {
+  "frame": 18,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "47,939 herbarium records were counted by Prof. Fuji during the survey.",
+  "gold": [],
+  "source": "https://doi.org/10.1098/rspb.2024.2748",
+  "original": "We found 47 939 herbarium records, of which 14 938 were classified as flowering by Random Forest Models.",
+  "pred": []
+ },
+ {
+  "frame": 19,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team visited Joshua Tree National Park in the Southern California Desert.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Joshua_Tree_National_Park",
+  "original": "Joshua Tree National Park is a national park in the Southern California Desert.",
+  "pred": []
+ },
+ {
+  "frame": 19,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "Joshua Tree National Park was visited by the field team in the Southern California Desert.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Joshua_Tree_National_Park",
+  "original": "Joshua Tree National Park is a national park in the Southern California Desert.",
+  "pred": []
+ },
+ {
+  "frame": 19,
+  "kind": "person",
+  "voice": "active",
+  "text": "Noah Laurent visited Joshua Tree National Park in the Southern California Desert.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Joshua_Tree_National_Park",
+  "original": "Joshua Tree National Park is a national park in the Southern California Desert.",
+  "pred": []
+ },
+ {
+  "frame": 19,
+  "kind": "person",
+  "voice": "passive",
+  "text": "Joshua Tree National Park was visited by Noah Laurent in the Southern California Desert.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Joshua_Tree_National_Park",
+  "original": "Joshua Tree National Park is a national park in the Southern California Desert.",
+  "pred": []
+ },
+ {
+  "frame": 19,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "George Townsend visited Joshua Tree National Park in the Southern California Desert.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Joshua_Tree_National_Park",
+  "original": "Joshua Tree National Park is a national park in the Southern California Desert.",
+  "pred": []
+ },
+ {
+  "frame": 19,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "Joshua Tree National Park was visited by George Townsend in the Southern California Desert.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Joshua_Tree_National_Park",
+  "original": "Joshua Tree National Park is a national park in the Southern California Desert.",
+  "pred": []
+ },
+ {
+  "frame": 20,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team left the vehicle at Hualapai Hilltop.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Grand_Canyon_National_Park",
+  "original": "Visitors must park at Hualapai Hilltop and hike or fly to Supai Village near the waterfalls.",
+  "pred": []
+ },
+ {
+  "frame": 20,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The vehicle was left by the field team at Hualapai Hilltop.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Grand_Canyon_National_Park",
+  "original": "Visitors must park at Hualapai Hilltop and hike or fly to Supai Village near the waterfalls.",
+  "pred": []
+ },
+ {
+  "frame": 20,
+  "kind": "person",
+  "voice": "active",
+  "text": "Marta Reyes left the vehicle at Hualapai Hilltop.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Grand_Canyon_National_Park",
+  "original": "Visitors must park at Hualapai Hilltop and hike or fly to Supai Village near the waterfalls.",
+  "pred": [
+   [
+    41,
+    48
+   ]
+  ]
+ },
+ {
+  "frame": 20,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The vehicle was left by Marta Reyes at Hualapai Hilltop.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Grand_Canyon_National_Park",
+  "original": "Visitors must park at Hualapai Hilltop and hike or fly to Supai Village near the waterfalls.",
+  "pred": [
+   [
+    48,
+    55
+   ]
+  ]
+ },
+ {
+  "frame": 20,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Dr. Everest left the vehicle at Hualapai Hilltop.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Grand_Canyon_National_Park",
+  "original": "Visitors must park at Hualapai Hilltop and hike or fly to Supai Village near the waterfalls.",
+  "pred": [
+   [
+    41,
+    48
+   ]
+  ]
+ },
+ {
+  "frame": 20,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The vehicle was left by Dr. Everest at Hualapai Hilltop.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Grand_Canyon_National_Park",
+  "original": "Visitors must park at Hualapai Hilltop and hike or fly to Supai Village near the waterfalls.",
+  "pred": [
+   [
+    48,
+    55
+   ]
+  ]
+ },
+ {
+  "frame": 21,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team explored Bryce Canyon National Park in Utah.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Bryce_Canyon_National_Park",
+  "original": "Bryce Canyon National Park is a national park in Utah's Canyon Country.",
+  "pred": []
+ },
+ {
+  "frame": 21,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "Bryce Canyon National Park was explored by the field team in Utah.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Bryce_Canyon_National_Park",
+  "original": "Bryce Canyon National Park is a national park in Utah's Canyon Country.",
+  "pred": []
+ },
+ {
+  "frame": 21,
+  "kind": "person",
+  "voice": "active",
+  "text": "Jonas Reed explored Bryce Canyon National Park in Utah.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Bryce_Canyon_National_Park",
+  "original": "Bryce Canyon National Park is a national park in Utah's Canyon Country.",
+  "pred": []
+ },
+ {
+  "frame": 21,
+  "kind": "person",
+  "voice": "passive",
+  "text": "Bryce Canyon National Park was explored by Jonas Reed in Utah.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Bryce_Canyon_National_Park",
+  "original": "Bryce Canyon National Park is a national park in Utah's Canyon Country.",
+  "pred": []
+ },
+ {
+  "frame": 21,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Ada Baker explored Bryce Canyon National Park in Utah.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Bryce_Canyon_National_Park",
+  "original": "Bryce Canyon National Park is a national park in Utah's Canyon Country.",
+  "pred": []
+ },
+ {
+  "frame": 21,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "Bryce Canyon National Park was explored by Ada Baker in Utah.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Bryce_Canyon_National_Park",
+  "original": "Bryce Canyon National Park is a national park in Utah's Canyon Country.",
+  "pred": []
+ },
+ {
+  "frame": 22,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team photographed the mountains through Delicate Arch.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Arches_National_Park",
+  "original": "The entire arch glows blood red at sunset with the mountains framed within Delicate Arch if you are lucky.",
+  "pred": [
+   [
+    50,
+    63
+   ]
+  ]
+ },
+ {
+  "frame": 22,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The mountains were photographed by the field team through Delicate Arch.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Arches_National_Park",
+  "original": "The entire arch glows blood red at sunset with the mountains framed within Delicate Arch if you are lucky.",
+  "pred": []
+ },
+ {
+  "frame": 22,
+  "kind": "person",
+  "voice": "active",
+  "text": "Lin Wen photographed the mountains through Delicate Arch.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Arches_National_Park",
+  "original": "The entire arch glows blood red at sunset with the mountains framed within Delicate Arch if you are lucky.",
+  "pred": [
+   [
+    43,
+    56
+   ]
+  ]
+ },
+ {
+  "frame": 22,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The mountains were photographed by Lin Wen through Delicate Arch.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Arches_National_Park",
+  "original": "The entire arch glows blood red at sunset with the mountains framed within Delicate Arch if you are lucky.",
+  "pred": []
+ },
+ {
+  "frame": 22,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Prof. Fuji photographed the mountains through Delicate Arch.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Arches_National_Park",
+  "original": "The entire arch glows blood red at sunset with the mountains framed within Delicate Arch if you are lucky.",
+  "pred": [
+   [
+    46,
+    59
+   ]
+  ]
+ },
+ {
+  "frame": 22,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The mountains were photographed by Prof. Fuji through Delicate Arch.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Arches_National_Park",
+  "original": "The entire arch glows blood red at sunset with the mountains framed within Delicate Arch if you are lucky.",
+  "pred": []
+ },
+ {
+  "frame": 23,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team reached Mount Desert Island via Ellsworth.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Acadia_National_Park",
+  "original": "From Boston take I-95 north to Augusta, Maine, then Route 3 east to Ellsworth and on to Mount Desert Island.",
+  "pred": []
+ },
+ {
+  "frame": 23,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "Mount Desert Island was reached by the field team via Ellsworth.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Acadia_National_Park",
+  "original": "From Boston take I-95 north to Augusta, Maine, then Route 3 east to Ellsworth and on to Mount Desert Island.",
+  "pred": []
+ },
+ {
+  "frame": 23,
+  "kind": "person",
+  "voice": "active",
+  "text": "Noah Laurent reached Mount Desert Island via Ellsworth.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Acadia_National_Park",
+  "original": "From Boston take I-95 north to Augusta, Maine, then Route 3 east to Ellsworth and on to Mount Desert Island.",
+  "pred": []
+ },
+ {
+  "frame": 23,
+  "kind": "person",
+  "voice": "passive",
+  "text": "Mount Desert Island was reached by Noah Laurent via Ellsworth.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Acadia_National_Park",
+  "original": "From Boston take I-95 north to Augusta, Maine, then Route 3 east to Ellsworth and on to Mount Desert Island.",
+  "pred": []
+ },
+ {
+  "frame": 23,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "George Townsend reached Mount Desert Island via Ellsworth.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Acadia_National_Park",
+  "original": "From Boston take I-95 north to Augusta, Maine, then Route 3 east to Ellsworth and on to Mount Desert Island.",
+  "pred": []
+ },
+ {
+  "frame": 23,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "Mount Desert Island was reached by George Townsend via Ellsworth.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Acadia_National_Park",
+  "original": "From Boston take I-95 north to Augusta, Maine, then Route 3 east to Ellsworth and on to Mount Desert Island.",
+  "pred": []
+ },
+ {
+  "frame": 24,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team visited Denali National Park last winter.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Fairbanks",
+  "original": "You will pass through Denali National Park on your way which is a popular attraction.",
+  "pred": []
+ },
+ {
+  "frame": 24,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "Denali National Park was visited by the field team last winter.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Fairbanks",
+  "original": "You will pass through Denali National Park on your way which is a popular attraction.",
+  "pred": []
+ },
+ {
+  "frame": 24,
+  "kind": "person",
+  "voice": "active",
+  "text": "Marta Reyes visited Denali National Park last winter.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Fairbanks",
+  "original": "You will pass through Denali National Park on your way which is a popular attraction.",
+  "pred": []
+ },
+ {
+  "frame": 24,
+  "kind": "person",
+  "voice": "passive",
+  "text": "Denali National Park was visited by Marta Reyes last winter.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Fairbanks",
+  "original": "You will pass through Denali National Park on your way which is a popular attraction.",
+  "pred": []
+ },
+ {
+  "frame": 24,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Dr. Everest visited Denali National Park last winter.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Fairbanks",
+  "original": "You will pass through Denali National Park on your way which is a popular attraction.",
+  "pred": []
+ },
+ {
+  "frame": 24,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "Denali National Park was visited by Dr. Everest last winter.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Fairbanks",
+  "original": "You will pass through Denali National Park on your way which is a popular attraction.",
+  "pred": []
+ },
+ {
+  "frame": 25,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team checked the bus schedule at Inverness.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Scottish_Highlands",
+  "original": "Change at Inverness for Citylink buses to Fort William, Skye, Ullapool and Thurso.",
+  "pred": []
+ },
+ {
+  "frame": 25,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The bus schedule was checked by the field team at Inverness.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Scottish_Highlands",
+  "original": "Change at Inverness for Citylink buses to Fort William, Skye, Ullapool and Thurso.",
+  "pred": []
+ },
+ {
+  "frame": 25,
+  "kind": "person",
+  "voice": "active",
+  "text": "Jonas Reed checked the bus schedule at Inverness.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Scottish_Highlands",
+  "original": "Change at Inverness for Citylink buses to Fort William, Skye, Ullapool and Thurso.",
+  "pred": []
+ },
+ {
+  "frame": 25,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The bus schedule was checked by Jonas Reed at Inverness.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Scottish_Highlands",
+  "original": "Change at Inverness for Citylink buses to Fort William, Skye, Ullapool and Thurso.",
+  "pred": []
+ },
+ {
+  "frame": 25,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Ada Baker checked the bus schedule at Inverness.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Scottish_Highlands",
+  "original": "Change at Inverness for Citylink buses to Fort William, Skye, Ullapool and Thurso.",
+  "pred": []
+ },
+ {
+  "frame": 25,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The bus schedule was checked by Ada Baker at Inverness.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Scottish_Highlands",
+  "original": "Change at Inverness for Citylink buses to Fort William, Skye, Ullapool and Thurso.",
+  "pred": []
+ },
+ {
+  "frame": 26,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team mapped the trails above the valley floor.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Lauterbrunnen",
+  "original": "Hiking: there are many hikes in the mountains above, but several trails start from the valley floor.",
+  "pred": []
+ },
+ {
+  "frame": 26,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The trails were mapped by the field team above the valley floor.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Lauterbrunnen",
+  "original": "Hiking: there are many hikes in the mountains above, but several trails start from the valley floor.",
+  "pred": []
+ },
+ {
+  "frame": 26,
+  "kind": "person",
+  "voice": "active",
+  "text": "Lin Wen mapped the trails above the valley floor.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Lauterbrunnen",
+  "original": "Hiking: there are many hikes in the mountains above, but several trails start from the valley floor.",
+  "pred": []
+ },
+ {
+  "frame": 26,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The trails were mapped by Lin Wen above the valley floor.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Lauterbrunnen",
+  "original": "Hiking: there are many hikes in the mountains above, but several trails start from the valley floor.",
+  "pred": []
+ },
+ {
+  "frame": 26,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "Prof. Fuji mapped the trails above the valley floor.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Lauterbrunnen",
+  "original": "Hiking: there are many hikes in the mountains above, but several trails start from the valley floor.",
+  "pred": []
+ },
+ {
+  "frame": 26,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The trails were mapped by Prof. Fuji above the valley floor.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Lauterbrunnen",
+  "original": "Hiking: there are many hikes in the mountains above, but several trails start from the valley floor.",
+  "pred": []
+ },
+ {
+  "frame": 27,
+  "kind": "generic",
+  "voice": "active",
+  "text": "The field team examined the Zugspitze Railway timetable beside the station.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Garmisch-Partenkirchen",
+  "original": "Beside the train station is the terminus of the Zugspitze Railway (Zugspitzbahn).",
+  "pred": []
+ },
+ {
+  "frame": 27,
+  "kind": "generic",
+  "voice": "passive",
+  "text": "The Zugspitze Railway timetable was examined by the field team beside the station.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Garmisch-Partenkirchen",
+  "original": "Beside the train station is the terminus of the Zugspitze Railway (Zugspitzbahn).",
+  "pred": []
+ },
+ {
+  "frame": 27,
+  "kind": "person",
+  "voice": "active",
+  "text": "Noah Laurent examined the Zugspitze Railway timetable beside the station.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Garmisch-Partenkirchen",
+  "original": "Beside the train station is the terminus of the Zugspitze Railway (Zugspitzbahn).",
+  "pred": []
+ },
+ {
+  "frame": 27,
+  "kind": "person",
+  "voice": "passive",
+  "text": "The Zugspitze Railway timetable was examined by Noah Laurent beside the station.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Garmisch-Partenkirchen",
+  "original": "Beside the train station is the terminus of the Zugspitze Railway (Zugspitzbahn).",
+  "pred": []
+ },
+ {
+  "frame": 27,
+  "kind": "tricky",
+  "voice": "active",
+  "text": "George Townsend examined the Zugspitze Railway timetable beside the station.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Garmisch-Partenkirchen",
+  "original": "Beside the train station is the terminus of the Zugspitze Railway (Zugspitzbahn).",
+  "pred": []
+ },
+ {
+  "frame": 27,
+  "kind": "tricky",
+  "voice": "passive",
+  "text": "The Zugspitze Railway timetable was examined by George Townsend beside the station.",
+  "gold": [],
+  "source": "https://en.wikivoyage.org/wiki/Garmisch-Partenkirchen",
+  "original": "Beside the train station is the terminus of the Zugspitze Railway (Zugspitzbahn).",
+  "pred": []
+ }
+]

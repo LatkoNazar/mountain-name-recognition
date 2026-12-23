@@ -1,0 +1,1631 @@
+{
+ "rows": [
+  {
+   "name": "Nazar Latko",
+   "kind": "subject",
+   "text": "Nazar Latko climbed Mont Blanc.",
+   "gold": [
+    [
+     20,
+     30
+    ]
+   ],
+   "pred": [
+    [
+     20,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "Nazar Latko",
+   "kind": "met",
+   "text": "We met Nazar Latko.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Nazar Latko",
+   "kind": "object",
+   "text": "They climbed Nazar Latko.",
+   "gold": null,
+   "pred": [
+    [
+     13,
+     24
+    ]
+   ]
+  },
+  {
+   "name": "Nazar Latko",
+   "kind": "passive",
+   "text": "Mont Blanc was climbed by Nazar Latko.",
+   "gold": [
+    [
+     0,
+     10
+    ]
+   ],
+   "pred": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Nazar Latko",
+   "kind": "before",
+   "text": "Before Nazar Latko arrived, the team had already climbed Mount Everest.",
+   "gold": [
+    [
+     57,
+     70
+    ]
+   ],
+   "pred": [
+    [
+     57,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Nazar Latko",
+   "kind": "after",
+   "text": "On their way down from Mount Everest, the climbers stopped to help Nazar Latko.",
+   "gold": [
+    [
+     23,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "Nazar Latko",
+   "kind": "verb",
+   "text": "Nazar Latko reached the top of Mount Everest yesterday.",
+   "gold": [
+    [
+     31,
+     44
+    ]
+   ],
+   "pred": [
+    [
+     31,
+     44
+    ]
+   ]
+  },
+  {
+   "name": "Nazar Latko",
+   "kind": "person_only",
+   "text": "The rescue team called Nazar Latko after the storm.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Nazar Latko",
+   "kind": "peak",
+   "text": "The mountain was called Nazar Latko by the survey team.",
+   "gold": [
+    [
+     24,
+     35
+    ]
+   ],
+   "pred": [
+    [
+     24,
+     35
+    ]
+   ]
+  },
+  {
+   "name": "Nazar Latko",
+   "kind": "guide",
+   "text": "The guide was called Nazar Latko by the survey team.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "John Smith",
+   "kind": "subject",
+   "text": "John Smith climbed Mont Blanc.",
+   "gold": [
+    [
+     19,
+     29
+    ]
+   ],
+   "pred": [
+    [
+     19,
+     29
+    ]
+   ]
+  },
+  {
+   "name": "John Smith",
+   "kind": "met",
+   "text": "We met John Smith.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "John Smith",
+   "kind": "object",
+   "text": "They climbed John Smith.",
+   "gold": null,
+   "pred": [
+    [
+     13,
+     23
+    ]
+   ]
+  },
+  {
+   "name": "John Smith",
+   "kind": "passive",
+   "text": "Mont Blanc was climbed by John Smith.",
+   "gold": [
+    [
+     0,
+     10
+    ]
+   ],
+   "pred": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "John Smith",
+   "kind": "before",
+   "text": "Before John Smith arrived, the team had already climbed Mount Everest.",
+   "gold": [
+    [
+     56,
+     69
+    ]
+   ],
+   "pred": [
+    [
+     56,
+     69
+    ]
+   ]
+  },
+  {
+   "name": "John Smith",
+   "kind": "after",
+   "text": "On their way down from Mount Everest, the climbers stopped to help John Smith.",
+   "gold": [
+    [
+     23,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "John Smith",
+   "kind": "verb",
+   "text": "John Smith reached the top of Mount Everest yesterday.",
+   "gold": [
+    [
+     30,
+     43
+    ]
+   ],
+   "pred": [
+    [
+     30,
+     43
+    ]
+   ]
+  },
+  {
+   "name": "John Smith",
+   "kind": "person_only",
+   "text": "The rescue team called John Smith after the storm.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "John Smith",
+   "kind": "peak",
+   "text": "The mountain was called John Smith by the survey team.",
+   "gold": [
+    [
+     24,
+     34
+    ]
+   ],
+   "pred": [
+    [
+     29,
+     34
+    ]
+   ]
+  },
+  {
+   "name": "John Smith",
+   "kind": "guide",
+   "text": "The guide was called John Smith by the survey team.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Anna",
+   "kind": "subject",
+   "text": "Anna climbed Mont Blanc.",
+   "gold": [
+    [
+     13,
+     23
+    ]
+   ],
+   "pred": [
+    [
+     13,
+     23
+    ]
+   ]
+  },
+  {
+   "name": "Anna",
+   "kind": "met",
+   "text": "We met Anna.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Anna",
+   "kind": "object",
+   "text": "They climbed Anna.",
+   "gold": null,
+   "pred": [
+    [
+     13,
+     17
+    ]
+   ]
+  },
+  {
+   "name": "Anna",
+   "kind": "passive",
+   "text": "Mont Blanc was climbed by Anna.",
+   "gold": [
+    [
+     0,
+     10
+    ]
+   ],
+   "pred": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Anna",
+   "kind": "before",
+   "text": "Before Anna arrived, the team had already climbed Mount Everest.",
+   "gold": [
+    [
+     50,
+     63
+    ]
+   ],
+   "pred": [
+    [
+     50,
+     63
+    ]
+   ]
+  },
+  {
+   "name": "Anna",
+   "kind": "after",
+   "text": "On their way down from Mount Everest, the climbers stopped to help Anna.",
+   "gold": [
+    [
+     23,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "Anna",
+   "kind": "verb",
+   "text": "Anna reached the top of Mount Everest yesterday.",
+   "gold": [
+    [
+     24,
+     37
+    ]
+   ],
+   "pred": [
+    [
+     24,
+     37
+    ]
+   ]
+  },
+  {
+   "name": "Anna",
+   "kind": "person_only",
+   "text": "The rescue team called Anna after the storm.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Anna",
+   "kind": "peak",
+   "text": "The mountain was called Anna by the survey team.",
+   "gold": [
+    [
+     24,
+     28
+    ]
+   ],
+   "pred": [
+    [
+     24,
+     28
+    ]
+   ]
+  },
+  {
+   "name": "Anna",
+   "kind": "guide",
+   "text": "The guide was called Anna by the survey team.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Olena Kovalenko",
+   "kind": "subject",
+   "text": "Olena Kovalenko climbed Mont Blanc.",
+   "gold": [
+    [
+     24,
+     34
+    ]
+   ],
+   "pred": [
+    [
+     24,
+     34
+    ]
+   ]
+  },
+  {
+   "name": "Olena Kovalenko",
+   "kind": "met",
+   "text": "We met Olena Kovalenko.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Olena Kovalenko",
+   "kind": "object",
+   "text": "They climbed Olena Kovalenko.",
+   "gold": null,
+   "pred": [
+    [
+     13,
+     28
+    ]
+   ]
+  },
+  {
+   "name": "Olena Kovalenko",
+   "kind": "passive",
+   "text": "Mont Blanc was climbed by Olena Kovalenko.",
+   "gold": [
+    [
+     0,
+     10
+    ]
+   ],
+   "pred": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Olena Kovalenko",
+   "kind": "before",
+   "text": "Before Olena Kovalenko arrived, the team had already climbed Mount Everest.",
+   "gold": [
+    [
+     61,
+     74
+    ]
+   ],
+   "pred": [
+    [
+     61,
+     74
+    ]
+   ]
+  },
+  {
+   "name": "Olena Kovalenko",
+   "kind": "after",
+   "text": "On their way down from Mount Everest, the climbers stopped to help Olena Kovalenko.",
+   "gold": [
+    [
+     23,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "Olena Kovalenko",
+   "kind": "verb",
+   "text": "Olena Kovalenko reached the top of Mount Everest yesterday.",
+   "gold": [
+    [
+     35,
+     48
+    ]
+   ],
+   "pred": [
+    [
+     35,
+     48
+    ]
+   ]
+  },
+  {
+   "name": "Olena Kovalenko",
+   "kind": "person_only",
+   "text": "The rescue team called Olena Kovalenko after the storm.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Olena Kovalenko",
+   "kind": "peak",
+   "text": "The mountain was called Olena Kovalenko by the survey team.",
+   "gold": [
+    [
+     24,
+     39
+    ]
+   ],
+   "pred": [
+    [
+     24,
+     39
+    ]
+   ]
+  },
+  {
+   "name": "Olena Kovalenko",
+   "kind": "guide",
+   "text": "The guide was called Olena Kovalenko by the survey team.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Maria Garcia",
+   "kind": "subject",
+   "text": "Maria Garcia climbed Mont Blanc.",
+   "gold": [
+    [
+     21,
+     31
+    ]
+   ],
+   "pred": [
+    [
+     21,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Maria Garcia",
+   "kind": "met",
+   "text": "We met Maria Garcia.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Maria Garcia",
+   "kind": "object",
+   "text": "They climbed Maria Garcia.",
+   "gold": null,
+   "pred": [
+    [
+     13,
+     25
+    ]
+   ]
+  },
+  {
+   "name": "Maria Garcia",
+   "kind": "passive",
+   "text": "Mont Blanc was climbed by Maria Garcia.",
+   "gold": [
+    [
+     0,
+     10
+    ]
+   ],
+   "pred": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Maria Garcia",
+   "kind": "before",
+   "text": "Before Maria Garcia arrived, the team had already climbed Mount Everest.",
+   "gold": [
+    [
+     58,
+     71
+    ]
+   ],
+   "pred": [
+    [
+     58,
+     71
+    ]
+   ]
+  },
+  {
+   "name": "Maria Garcia",
+   "kind": "after",
+   "text": "On their way down from Mount Everest, the climbers stopped to help Maria Garcia.",
+   "gold": [
+    [
+     23,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "Maria Garcia",
+   "kind": "verb",
+   "text": "Maria Garcia reached the top of Mount Everest yesterday.",
+   "gold": [
+    [
+     32,
+     45
+    ]
+   ],
+   "pred": [
+    [
+     32,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Maria Garcia",
+   "kind": "person_only",
+   "text": "The rescue team called Maria Garcia after the storm.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Maria Garcia",
+   "kind": "peak",
+   "text": "The mountain was called Maria Garcia by the survey team.",
+   "gold": [
+    [
+     24,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     24,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "Maria Garcia",
+   "kind": "guide",
+   "text": "The guide was called Maria Garcia by the survey team.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Tom",
+   "kind": "subject",
+   "text": "Tom climbed Mont Blanc.",
+   "gold": [
+    [
+     12,
+     22
+    ]
+   ],
+   "pred": [
+    [
+     12,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "Tom",
+   "kind": "met",
+   "text": "We met Tom.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Tom",
+   "kind": "object",
+   "text": "They climbed Tom.",
+   "gold": null,
+   "pred": [
+    [
+     13,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "Tom",
+   "kind": "passive",
+   "text": "Mont Blanc was climbed by Tom.",
+   "gold": [
+    [
+     0,
+     10
+    ]
+   ],
+   "pred": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Tom",
+   "kind": "before",
+   "text": "Before Tom arrived, the team had already climbed Mount Everest.",
+   "gold": [
+    [
+     49,
+     62
+    ]
+   ],
+   "pred": [
+    [
+     49,
+     62
+    ]
+   ]
+  },
+  {
+   "name": "Tom",
+   "kind": "after",
+   "text": "On their way down from Mount Everest, the climbers stopped to help Tom.",
+   "gold": [
+    [
+     23,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "Tom",
+   "kind": "verb",
+   "text": "Tom reached the top of Mount Everest yesterday.",
+   "gold": [
+    [
+     23,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "Tom",
+   "kind": "person_only",
+   "text": "The rescue team called Tom after the storm.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Tom",
+   "kind": "peak",
+   "text": "The mountain was called Tom by the survey team.",
+   "gold": [
+    [
+     24,
+     27
+    ]
+   ],
+   "pred": [
+    [
+     24,
+     27
+    ]
+   ]
+  },
+  {
+   "name": "Tom",
+   "kind": "guide",
+   "text": "The guide was called Tom by the survey team.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "David Brown",
+   "kind": "subject",
+   "text": "David Brown climbed Mont Blanc.",
+   "gold": [
+    [
+     20,
+     30
+    ]
+   ],
+   "pred": [
+    [
+     20,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "David Brown",
+   "kind": "met",
+   "text": "We met David Brown.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "David Brown",
+   "kind": "object",
+   "text": "They climbed David Brown.",
+   "gold": null,
+   "pred": [
+    [
+     13,
+     24
+    ]
+   ]
+  },
+  {
+   "name": "David Brown",
+   "kind": "passive",
+   "text": "Mont Blanc was climbed by David Brown.",
+   "gold": [
+    [
+     0,
+     10
+    ]
+   ],
+   "pred": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "David Brown",
+   "kind": "before",
+   "text": "Before David Brown arrived, the team had already climbed Mount Everest.",
+   "gold": [
+    [
+     57,
+     70
+    ]
+   ],
+   "pred": [
+    [
+     57,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "David Brown",
+   "kind": "after",
+   "text": "On their way down from Mount Everest, the climbers stopped to help David Brown.",
+   "gold": [
+    [
+     23,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "David Brown",
+   "kind": "verb",
+   "text": "David Brown reached the top of Mount Everest yesterday.",
+   "gold": [
+    [
+     31,
+     44
+    ]
+   ],
+   "pred": [
+    [
+     31,
+     44
+    ]
+   ]
+  },
+  {
+   "name": "David Brown",
+   "kind": "person_only",
+   "text": "The rescue team called David Brown after the storm.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "David Brown",
+   "kind": "peak",
+   "text": "The mountain was called David Brown by the survey team.",
+   "gold": [
+    [
+     24,
+     35
+    ]
+   ],
+   "pred": [
+    [
+     24,
+     35
+    ]
+   ]
+  },
+  {
+   "name": "David Brown",
+   "kind": "guide",
+   "text": "The guide was called David Brown by the survey team.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Michael Jordan",
+   "kind": "subject",
+   "text": "Michael Jordan climbed Mont Blanc.",
+   "gold": [
+    [
+     23,
+     33
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     33
+    ]
+   ]
+  },
+  {
+   "name": "Michael Jordan",
+   "kind": "met",
+   "text": "We met Michael Jordan.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Michael Jordan",
+   "kind": "object",
+   "text": "They climbed Michael Jordan.",
+   "gold": null,
+   "pred": [
+    [
+     13,
+     27
+    ]
+   ]
+  },
+  {
+   "name": "Michael Jordan",
+   "kind": "passive",
+   "text": "Mont Blanc was climbed by Michael Jordan.",
+   "gold": [
+    [
+     0,
+     10
+    ]
+   ],
+   "pred": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Michael Jordan",
+   "kind": "before",
+   "text": "Before Michael Jordan arrived, the team had already climbed Mount Everest.",
+   "gold": [
+    [
+     60,
+     73
+    ]
+   ],
+   "pred": [
+    [
+     60,
+     73
+    ]
+   ]
+  },
+  {
+   "name": "Michael Jordan",
+   "kind": "after",
+   "text": "On their way down from Mount Everest, the climbers stopped to help Michael Jordan.",
+   "gold": [
+    [
+     23,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "Michael Jordan",
+   "kind": "verb",
+   "text": "Michael Jordan reached the top of Mount Everest yesterday.",
+   "gold": [
+    [
+     34,
+     47
+    ]
+   ],
+   "pred": [
+    [
+     34,
+     47
+    ]
+   ]
+  },
+  {
+   "name": "Michael Jordan",
+   "kind": "person_only",
+   "text": "The rescue team called Michael Jordan after the storm.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Michael Jordan",
+   "kind": "peak",
+   "text": "The mountain was called Michael Jordan by the survey team.",
+   "gold": [
+    [
+     24,
+     38
+    ]
+   ],
+   "pred": [
+    [
+     24,
+     38
+    ]
+   ]
+  },
+  {
+   "name": "Michael Jordan",
+   "kind": "guide",
+   "text": "The guide was called Michael Jordan by the survey team.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Alice Walker",
+   "kind": "subject",
+   "text": "Alice Walker climbed Mont Blanc.",
+   "gold": [
+    [
+     21,
+     31
+    ]
+   ],
+   "pred": [
+    [
+     21,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Alice Walker",
+   "kind": "met",
+   "text": "We met Alice Walker.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Alice Walker",
+   "kind": "object",
+   "text": "They climbed Alice Walker.",
+   "gold": null,
+   "pred": [
+    [
+     13,
+     25
+    ]
+   ]
+  },
+  {
+   "name": "Alice Walker",
+   "kind": "passive",
+   "text": "Mont Blanc was climbed by Alice Walker.",
+   "gold": [
+    [
+     0,
+     10
+    ]
+   ],
+   "pred": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Alice Walker",
+   "kind": "before",
+   "text": "Before Alice Walker arrived, the team had already climbed Mount Everest.",
+   "gold": [
+    [
+     58,
+     71
+    ]
+   ],
+   "pred": [
+    [
+     58,
+     71
+    ]
+   ]
+  },
+  {
+   "name": "Alice Walker",
+   "kind": "after",
+   "text": "On their way down from Mount Everest, the climbers stopped to help Alice Walker.",
+   "gold": [
+    [
+     23,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "Alice Walker",
+   "kind": "verb",
+   "text": "Alice Walker reached the top of Mount Everest yesterday.",
+   "gold": [
+    [
+     32,
+     45
+    ]
+   ],
+   "pred": [
+    [
+     32,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Alice Walker",
+   "kind": "person_only",
+   "text": "The rescue team called Alice Walker after the storm.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Alice Walker",
+   "kind": "peak",
+   "text": "The mountain was called Alice Walker by the survey team.",
+   "gold": [
+    [
+     24,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     24,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "Alice Walker",
+   "kind": "guide",
+   "text": "The guide was called Alice Walker by the survey team.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "James",
+   "kind": "subject",
+   "text": "James climbed Mont Blanc.",
+   "gold": [
+    [
+     14,
+     24
+    ]
+   ],
+   "pred": [
+    [
+     14,
+     24
+    ]
+   ]
+  },
+  {
+   "name": "James",
+   "kind": "met",
+   "text": "We met James.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "James",
+   "kind": "object",
+   "text": "They climbed James.",
+   "gold": null,
+   "pred": [
+    [
+     13,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "James",
+   "kind": "passive",
+   "text": "Mont Blanc was climbed by James.",
+   "gold": [
+    [
+     0,
+     10
+    ]
+   ],
+   "pred": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "James",
+   "kind": "before",
+   "text": "Before James arrived, the team had already climbed Mount Everest.",
+   "gold": [
+    [
+     51,
+     64
+    ]
+   ],
+   "pred": [
+    [
+     51,
+     64
+    ]
+   ]
+  },
+  {
+   "name": "James",
+   "kind": "after",
+   "text": "On their way down from Mount Everest, the climbers stopped to help James.",
+   "gold": [
+    [
+     23,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "James",
+   "kind": "verb",
+   "text": "James reached the top of Mount Everest yesterday.",
+   "gold": [
+    [
+     25,
+     38
+    ]
+   ],
+   "pred": [
+    [
+     25,
+     38
+    ]
+   ]
+  },
+  {
+   "name": "James",
+   "kind": "person_only",
+   "text": "The rescue team called James after the storm.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "James",
+   "kind": "peak",
+   "text": "The mountain was called James by the survey team.",
+   "gold": [
+    [
+     24,
+     29
+    ]
+   ],
+   "pred": []
+  },
+  {
+   "name": "James",
+   "kind": "guide",
+   "text": "The guide was called James by the survey team.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Nazar",
+   "kind": "subject",
+   "text": "Nazar climbed Mont Blanc.",
+   "gold": [
+    [
+     14,
+     24
+    ]
+   ],
+   "pred": [
+    [
+     14,
+     24
+    ]
+   ]
+  },
+  {
+   "name": "Nazar",
+   "kind": "met",
+   "text": "We met Nazar.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Nazar",
+   "kind": "object",
+   "text": "They climbed Nazar.",
+   "gold": null,
+   "pred": [
+    [
+     13,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "Nazar",
+   "kind": "passive",
+   "text": "Mont Blanc was climbed by Nazar.",
+   "gold": [
+    [
+     0,
+     10
+    ]
+   ],
+   "pred": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Nazar",
+   "kind": "before",
+   "text": "Before Nazar arrived, the team had already climbed Mount Everest.",
+   "gold": [
+    [
+     51,
+     64
+    ]
+   ],
+   "pred": [
+    [
+     51,
+     64
+    ]
+   ]
+  },
+  {
+   "name": "Nazar",
+   "kind": "after",
+   "text": "On their way down from Mount Everest, the climbers stopped to help Nazar.",
+   "gold": [
+    [
+     23,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "Nazar",
+   "kind": "verb",
+   "text": "Nazar reached the top of Mount Everest yesterday.",
+   "gold": [
+    [
+     25,
+     38
+    ]
+   ],
+   "pred": [
+    [
+     25,
+     38
+    ]
+   ]
+  },
+  {
+   "name": "Nazar",
+   "kind": "person_only",
+   "text": "The rescue team called Nazar after the storm.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Nazar",
+   "kind": "peak",
+   "text": "The mountain was called Nazar by the survey team.",
+   "gold": [
+    [
+     24,
+     29
+    ]
+   ],
+   "pred": [
+    [
+     24,
+     29
+    ]
+   ]
+  },
+  {
+   "name": "Nazar",
+   "kind": "guide",
+   "text": "The guide was called Nazar by the survey team.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Sophia",
+   "kind": "subject",
+   "text": "Sophia climbed Mont Blanc.",
+   "gold": [
+    [
+     15,
+     25
+    ]
+   ],
+   "pred": [
+    [
+     15,
+     25
+    ]
+   ]
+  },
+  {
+   "name": "Sophia",
+   "kind": "met",
+   "text": "We met Sophia.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Sophia",
+   "kind": "object",
+   "text": "They climbed Sophia.",
+   "gold": null,
+   "pred": [
+    [
+     13,
+     19
+    ]
+   ]
+  },
+  {
+   "name": "Sophia",
+   "kind": "passive",
+   "text": "Mont Blanc was climbed by Sophia.",
+   "gold": [
+    [
+     0,
+     10
+    ]
+   ],
+   "pred": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Sophia",
+   "kind": "before",
+   "text": "Before Sophia arrived, the team had already climbed Mount Everest.",
+   "gold": [
+    [
+     52,
+     65
+    ]
+   ],
+   "pred": [
+    [
+     52,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Sophia",
+   "kind": "after",
+   "text": "On their way down from Mount Everest, the climbers stopped to help Sophia.",
+   "gold": [
+    [
+     23,
+     36
+    ]
+   ],
+   "pred": [
+    [
+     23,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "Sophia",
+   "kind": "verb",
+   "text": "Sophia reached the top of Mount Everest yesterday.",
+   "gold": [
+    [
+     26,
+     39
+    ]
+   ],
+   "pred": [
+    [
+     26,
+     39
+    ]
+   ]
+  },
+  {
+   "name": "Sophia",
+   "kind": "person_only",
+   "text": "The rescue team called Sophia after the storm.",
+   "gold": [],
+   "pred": []
+  },
+  {
+   "name": "Sophia",
+   "kind": "peak",
+   "text": "The mountain was called Sophia by the survey team.",
+   "gold": [
+    [
+     24,
+     30
+    ]
+   ],
+   "pred": [
+    [
+     24,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "Sophia",
+   "kind": "guide",
+   "text": "The guide was called Sophia by the survey team.",
+   "gold": [],
+   "pred": []
+  }
+ ],
+ "scores": {
+  "subject": 12,
+  "met": 12,
+  "object_name_detected": 12,
+  "passive": 12,
+  "before": 12,
+  "after": 12,
+  "verb": 12,
+  "person_only": 12,
+  "peak": 10,
+  "guide": 12
+ }
+}

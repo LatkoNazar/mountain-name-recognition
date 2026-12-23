@@ -1,0 +1,793 @@
+split,index,start,end,mention,group,variant,seed,hit
+articles,2,156,161,Andes,prior,roles,42,1
+articles,2,156,161,Andes,prior,roles,17,0
+articles,2,156,161,Andes,prior,roles,73,0
+articles,2,156,161,Andes,prior,real,42,1
+articles,2,156,161,Andes,prior,real,17,1
+articles,2,156,161,Andes,prior,real,73,1
+articles,2,156,161,Andes,prior,voice,42,1
+articles,2,156,161,Andes,prior,voice,17,1
+articles,2,156,161,Andes,prior,voice,73,1
+articles,2,156,161,Andes,prior,homonym,42,1
+articles,2,156,161,Andes,prior,homonym,17,1
+articles,2,156,161,Andes,prior,homonym,73,1
+articles,4,87,92,Andes,prior,roles,42,1
+articles,4,87,92,Andes,prior,roles,17,1
+articles,4,87,92,Andes,prior,roles,73,1
+articles,4,87,92,Andes,prior,real,42,1
+articles,4,87,92,Andes,prior,real,17,1
+articles,4,87,92,Andes,prior,real,73,1
+articles,4,87,92,Andes,prior,voice,42,1
+articles,4,87,92,Andes,prior,voice,17,1
+articles,4,87,92,Andes,prior,voice,73,1
+articles,4,87,92,Andes,prior,homonym,42,1
+articles,4,87,92,Andes,prior,homonym,17,1
+articles,4,87,92,Andes,prior,homonym,73,1
+articles,8,60,65,Andes,prior,roles,42,1
+articles,8,60,65,Andes,prior,roles,17,1
+articles,8,60,65,Andes,prior,roles,73,1
+articles,8,60,65,Andes,prior,real,42,1
+articles,8,60,65,Andes,prior,real,17,1
+articles,8,60,65,Andes,prior,real,73,1
+articles,8,60,65,Andes,prior,voice,42,1
+articles,8,60,65,Andes,prior,voice,17,1
+articles,8,60,65,Andes,prior,voice,73,1
+articles,8,60,65,Andes,prior,homonym,42,1
+articles,8,60,65,Andes,prior,homonym,17,1
+articles,8,60,65,Andes,prior,homonym,73,1
+articles,9,97,112,Gongga Mountain,introduced,roles,42,1
+articles,9,97,112,Gongga Mountain,introduced,roles,17,1
+articles,9,97,112,Gongga Mountain,introduced,roles,73,1
+articles,9,97,112,Gongga Mountain,introduced,real,42,1
+articles,9,97,112,Gongga Mountain,introduced,real,17,1
+articles,9,97,112,Gongga Mountain,introduced,real,73,1
+articles,9,97,112,Gongga Mountain,introduced,voice,42,1
+articles,9,97,112,Gongga Mountain,introduced,voice,17,1
+articles,9,97,112,Gongga Mountain,introduced,voice,73,1
+articles,9,97,112,Gongga Mountain,introduced,homonym,42,1
+articles,9,97,112,Gongga Mountain,introduced,homonym,17,1
+articles,9,97,112,Gongga Mountain,introduced,homonym,73,1
+articles,10,45,50,Andes,prior,roles,42,1
+articles,10,45,50,Andes,prior,roles,17,1
+articles,10,45,50,Andes,prior,roles,73,0
+articles,10,45,50,Andes,prior,real,42,1
+articles,10,45,50,Andes,prior,real,17,1
+articles,10,45,50,Andes,prior,real,73,1
+articles,10,45,50,Andes,prior,voice,42,1
+articles,10,45,50,Andes,prior,voice,17,1
+articles,10,45,50,Andes,prior,voice,73,1
+articles,10,45,50,Andes,prior,homonym,42,1
+articles,10,45,50,Andes,prior,homonym,17,1
+articles,10,45,50,Andes,prior,homonym,73,1
+articles,11,61,76,Mount Deception,absent,roles,42,1
+articles,11,61,76,Mount Deception,absent,roles,17,1
+articles,11,61,76,Mount Deception,absent,roles,73,1
+articles,11,61,76,Mount Deception,absent,real,42,1
+articles,11,61,76,Mount Deception,absent,real,17,1
+articles,11,61,76,Mount Deception,absent,real,73,1
+articles,11,61,76,Mount Deception,absent,voice,42,1
+articles,11,61,76,Mount Deception,absent,voice,17,1
+articles,11,61,76,Mount Deception,absent,voice,73,1
+articles,11,61,76,Mount Deception,absent,homonym,42,1
+articles,11,61,76,Mount Deception,absent,homonym,17,1
+articles,11,61,76,Mount Deception,absent,homonym,73,1
+articles,14,89,94,Andes,prior,roles,42,1
+articles,14,89,94,Andes,prior,roles,17,1
+articles,14,89,94,Andes,prior,roles,73,1
+articles,14,89,94,Andes,prior,real,42,1
+articles,14,89,94,Andes,prior,real,17,1
+articles,14,89,94,Andes,prior,real,73,1
+articles,14,89,94,Andes,prior,voice,42,1
+articles,14,89,94,Andes,prior,voice,17,1
+articles,14,89,94,Andes,prior,voice,73,1
+articles,14,89,94,Andes,prior,homonym,42,1
+articles,14,89,94,Andes,prior,homonym,17,1
+articles,14,89,94,Andes,prior,homonym,73,1
+articles,19,32,38,Kohala,absent,roles,42,1
+articles,19,32,38,Kohala,absent,roles,17,1
+articles,19,32,38,Kohala,absent,roles,73,1
+articles,19,32,38,Kohala,absent,real,42,1
+articles,19,32,38,Kohala,absent,real,17,1
+articles,19,32,38,Kohala,absent,real,73,1
+articles,19,32,38,Kohala,absent,voice,42,1
+articles,19,32,38,Kohala,absent,voice,17,1
+articles,19,32,38,Kohala,absent,voice,73,1
+articles,19,32,38,Kohala,absent,homonym,42,1
+articles,19,32,38,Kohala,absent,homonym,17,1
+articles,19,32,38,Kohala,absent,homonym,73,1
+articles,20,0,11,Baxter Peak,absent,roles,42,1
+articles,20,0,11,Baxter Peak,absent,roles,17,1
+articles,20,0,11,Baxter Peak,absent,roles,73,1
+articles,20,0,11,Baxter Peak,absent,real,42,1
+articles,20,0,11,Baxter Peak,absent,real,17,1
+articles,20,0,11,Baxter Peak,absent,real,73,1
+articles,20,0,11,Baxter Peak,absent,voice,42,1
+articles,20,0,11,Baxter Peak,absent,voice,17,1
+articles,20,0,11,Baxter Peak,absent,voice,73,1
+articles,20,0,11,Baxter Peak,absent,homonym,42,1
+articles,20,0,11,Baxter Peak,absent,homonym,17,1
+articles,20,0,11,Baxter Peak,absent,homonym,73,1
+articles,23,28,34,Pumori,absent,roles,42,1
+articles,23,28,34,Pumori,absent,roles,17,0
+articles,23,28,34,Pumori,absent,roles,73,0
+articles,23,28,34,Pumori,absent,real,42,1
+articles,23,28,34,Pumori,absent,real,17,0
+articles,23,28,34,Pumori,absent,real,73,0
+articles,23,28,34,Pumori,absent,voice,42,0
+articles,23,28,34,Pumori,absent,voice,17,0
+articles,23,28,34,Pumori,absent,voice,73,0
+articles,23,28,34,Pumori,absent,homonym,42,0
+articles,23,28,34,Pumori,absent,homonym,17,0
+articles,23,28,34,Pumori,absent,homonym,73,0
+articles,23,62,69,Everest,prior,roles,42,1
+articles,23,62,69,Everest,prior,roles,17,1
+articles,23,62,69,Everest,prior,roles,73,1
+articles,23,62,69,Everest,prior,real,42,1
+articles,23,62,69,Everest,prior,real,17,1
+articles,23,62,69,Everest,prior,real,73,1
+articles,23,62,69,Everest,prior,voice,42,1
+articles,23,62,69,Everest,prior,voice,17,1
+articles,23,62,69,Everest,prior,voice,73,1
+articles,23,62,69,Everest,prior,homonym,42,1
+articles,23,62,69,Everest,prior,homonym,17,1
+articles,23,62,69,Everest,prior,homonym,73,1
+articles,24,27,37,Mount Fuji,prior,roles,42,1
+articles,24,27,37,Mount Fuji,prior,roles,17,1
+articles,24,27,37,Mount Fuji,prior,roles,73,1
+articles,24,27,37,Mount Fuji,prior,real,42,1
+articles,24,27,37,Mount Fuji,prior,real,17,1
+articles,24,27,37,Mount Fuji,prior,real,73,1
+articles,24,27,37,Mount Fuji,prior,voice,42,1
+articles,24,27,37,Mount Fuji,prior,voice,17,1
+articles,24,27,37,Mount Fuji,prior,voice,73,1
+articles,24,27,37,Mount Fuji,prior,homonym,42,1
+articles,24,27,37,Mount Fuji,prior,homonym,17,1
+articles,24,27,37,Mount Fuji,prior,homonym,73,1
+articles,25,12,26,Mount Townsend,absent,roles,42,1
+articles,25,12,26,Mount Townsend,absent,roles,17,1
+articles,25,12,26,Mount Townsend,absent,roles,73,1
+articles,25,12,26,Mount Townsend,absent,real,42,1
+articles,25,12,26,Mount Townsend,absent,real,17,1
+articles,25,12,26,Mount Townsend,absent,real,73,1
+articles,25,12,26,Mount Townsend,absent,voice,42,0
+articles,25,12,26,Mount Townsend,absent,voice,17,1
+articles,25,12,26,Mount Townsend,absent,voice,73,1
+articles,25,12,26,Mount Townsend,absent,homonym,42,1
+articles,25,12,26,Mount Townsend,absent,homonym,17,1
+articles,25,12,26,Mount Townsend,absent,homonym,73,1
+articles,26,13,22,Aconcagua,prior,roles,42,0
+articles,26,13,22,Aconcagua,prior,roles,17,1
+articles,26,13,22,Aconcagua,prior,roles,73,0
+articles,26,13,22,Aconcagua,prior,real,42,1
+articles,26,13,22,Aconcagua,prior,real,17,1
+articles,26,13,22,Aconcagua,prior,real,73,1
+articles,26,13,22,Aconcagua,prior,voice,42,1
+articles,26,13,22,Aconcagua,prior,voice,17,1
+articles,26,13,22,Aconcagua,prior,voice,73,1
+articles,26,13,22,Aconcagua,prior,homonym,42,0
+articles,26,13,22,Aconcagua,prior,homonym,17,0
+articles,26,13,22,Aconcagua,prior,homonym,73,1
+articles,28,12,21,Huascarán,prior,roles,42,0
+articles,28,12,21,Huascarán,prior,roles,17,0
+articles,28,12,21,Huascarán,prior,roles,73,1
+articles,28,12,21,Huascarán,prior,real,42,0
+articles,28,12,21,Huascarán,prior,real,17,0
+articles,28,12,21,Huascarán,prior,real,73,0
+articles,28,12,21,Huascarán,prior,voice,42,0
+articles,28,12,21,Huascarán,prior,voice,17,0
+articles,28,12,21,Huascarán,prior,voice,73,1
+articles,28,12,21,Huascarán,prior,homonym,42,0
+articles,28,12,21,Huascarán,prior,homonym,17,0
+articles,28,12,21,Huascarán,prior,homonym,73,0
+articles,28,40,57,Cordillera Blanca,absent,roles,42,0
+articles,28,40,57,Cordillera Blanca,absent,roles,17,0
+articles,28,40,57,Cordillera Blanca,absent,roles,73,1
+articles,28,40,57,Cordillera Blanca,absent,real,42,0
+articles,28,40,57,Cordillera Blanca,absent,real,17,0
+articles,28,40,57,Cordillera Blanca,absent,real,73,0
+articles,28,40,57,Cordillera Blanca,absent,voice,42,0
+articles,28,40,57,Cordillera Blanca,absent,voice,17,0
+articles,28,40,57,Cordillera Blanca,absent,voice,73,0
+articles,28,40,57,Cordillera Blanca,absent,homonym,42,0
+articles,28,40,57,Cordillera Blanca,absent,homonym,17,0
+articles,28,40,57,Cordillera Blanca,absent,homonym,73,0
+articles,29,18,31,Premier Range,absent,roles,42,1
+articles,29,18,31,Premier Range,absent,roles,17,1
+articles,29,18,31,Premier Range,absent,roles,73,1
+articles,29,18,31,Premier Range,absent,real,42,1
+articles,29,18,31,Premier Range,absent,real,17,1
+articles,29,18,31,Premier Range,absent,real,73,1
+articles,29,18,31,Premier Range,absent,voice,42,1
+articles,29,18,31,Premier Range,absent,voice,17,1
+articles,29,18,31,Premier Range,absent,voice,73,1
+articles,29,18,31,Premier Range,absent,homonym,42,1
+articles,29,18,31,Premier Range,absent,homonym,17,1
+articles,29,18,31,Premier Range,absent,homonym,73,1
+articles,29,62,90,Mount Pierre Elliott Trudeau,absent,roles,42,1
+articles,29,62,90,Mount Pierre Elliott Trudeau,absent,roles,17,0
+articles,29,62,90,Mount Pierre Elliott Trudeau,absent,roles,73,1
+articles,29,62,90,Mount Pierre Elliott Trudeau,absent,real,42,1
+articles,29,62,90,Mount Pierre Elliott Trudeau,absent,real,17,1
+articles,29,62,90,Mount Pierre Elliott Trudeau,absent,real,73,1
+articles,29,62,90,Mount Pierre Elliott Trudeau,absent,voice,42,1
+articles,29,62,90,Mount Pierre Elliott Trudeau,absent,voice,17,1
+articles,29,62,90,Mount Pierre Elliott Trudeau,absent,voice,73,1
+articles,29,62,90,Mount Pierre Elliott Trudeau,absent,homonym,42,0
+articles,29,62,90,Mount Pierre Elliott Trudeau,absent,homonym,17,1
+articles,29,62,90,Mount Pierre Elliott Trudeau,absent,homonym,73,1
+articles,30,32,46,Mount Sneffels,absent,roles,42,1
+articles,30,32,46,Mount Sneffels,absent,roles,17,1
+articles,30,32,46,Mount Sneffels,absent,roles,73,1
+articles,30,32,46,Mount Sneffels,absent,real,42,1
+articles,30,32,46,Mount Sneffels,absent,real,17,1
+articles,30,32,46,Mount Sneffels,absent,real,73,1
+articles,30,32,46,Mount Sneffels,absent,voice,42,1
+articles,30,32,46,Mount Sneffels,absent,voice,17,1
+articles,30,32,46,Mount Sneffels,absent,voice,73,1
+articles,30,32,46,Mount Sneffels,absent,homonym,42,1
+articles,30,32,46,Mount Sneffels,absent,homonym,17,1
+articles,30,32,46,Mount Sneffels,absent,homonym,73,1
+articles,31,26,39,Wah-um-de-neg,absent,roles,42,0
+articles,31,26,39,Wah-um-de-neg,absent,roles,17,0
+articles,31,26,39,Wah-um-de-neg,absent,roles,73,0
+articles,31,26,39,Wah-um-de-neg,absent,real,42,0
+articles,31,26,39,Wah-um-de-neg,absent,real,17,0
+articles,31,26,39,Wah-um-de-neg,absent,real,73,0
+articles,31,26,39,Wah-um-de-neg,absent,voice,42,0
+articles,31,26,39,Wah-um-de-neg,absent,voice,17,0
+articles,31,26,39,Wah-um-de-neg,absent,voice,73,0
+articles,31,26,39,Wah-um-de-neg,absent,homonym,42,0
+articles,31,26,39,Wah-um-de-neg,absent,homonym,17,0
+articles,31,26,39,Wah-um-de-neg,absent,homonym,73,0
+articles,35,32,37,Andes,prior,roles,42,1
+articles,35,32,37,Andes,prior,roles,17,1
+articles,35,32,37,Andes,prior,roles,73,1
+articles,35,32,37,Andes,prior,real,42,1
+articles,35,32,37,Andes,prior,real,17,1
+articles,35,32,37,Andes,prior,real,73,1
+articles,35,32,37,Andes,prior,voice,42,1
+articles,35,32,37,Andes,prior,voice,17,1
+articles,35,32,37,Andes,prior,voice,73,1
+articles,35,32,37,Andes,prior,homonym,42,1
+articles,35,32,37,Andes,prior,homonym,17,1
+articles,35,32,37,Andes,prior,homonym,73,1
+articles,36,4,14,Swiss Alps,prior,roles,42,0
+articles,36,4,14,Swiss Alps,prior,roles,17,0
+articles,36,4,14,Swiss Alps,prior,roles,73,0
+articles,36,4,14,Swiss Alps,prior,real,42,0
+articles,36,4,14,Swiss Alps,prior,real,17,0
+articles,36,4,14,Swiss Alps,prior,real,73,0
+articles,36,4,14,Swiss Alps,prior,voice,42,0
+articles,36,4,14,Swiss Alps,prior,voice,17,0
+articles,36,4,14,Swiss Alps,prior,voice,73,0
+articles,36,4,14,Swiss Alps,prior,homonym,42,0
+articles,36,4,14,Swiss Alps,prior,homonym,17,0
+articles,36,4,14,Swiss Alps,prior,homonym,73,0
+articles,38,127,132,Andes,prior,roles,42,1
+articles,38,127,132,Andes,prior,roles,17,1
+articles,38,127,132,Andes,prior,roles,73,1
+articles,38,127,132,Andes,prior,real,42,1
+articles,38,127,132,Andes,prior,real,17,1
+articles,38,127,132,Andes,prior,real,73,1
+articles,38,127,132,Andes,prior,voice,42,1
+articles,38,127,132,Andes,prior,voice,17,1
+articles,38,127,132,Andes,prior,voice,73,1
+articles,38,127,132,Andes,prior,homonym,42,1
+articles,38,127,132,Andes,prior,homonym,17,1
+articles,38,127,132,Andes,prior,homonym,73,1
+articles,41,80,96,Qilian Mountains,prior,roles,42,1
+articles,41,80,96,Qilian Mountains,prior,roles,17,1
+articles,41,80,96,Qilian Mountains,prior,roles,73,1
+articles,41,80,96,Qilian Mountains,prior,real,42,1
+articles,41,80,96,Qilian Mountains,prior,real,17,1
+articles,41,80,96,Qilian Mountains,prior,real,73,1
+articles,41,80,96,Qilian Mountains,prior,voice,42,1
+articles,41,80,96,Qilian Mountains,prior,voice,17,1
+articles,41,80,96,Qilian Mountains,prior,voice,73,1
+articles,41,80,96,Qilian Mountains,prior,homonym,42,1
+articles,41,80,96,Qilian Mountains,prior,homonym,17,1
+articles,41,80,96,Qilian Mountains,prior,homonym,73,1
+articles,42,43,53,Sakurajima,prior,roles,42,0
+articles,42,43,53,Sakurajima,prior,roles,17,0
+articles,42,43,53,Sakurajima,prior,roles,73,0
+articles,42,43,53,Sakurajima,prior,real,42,0
+articles,42,43,53,Sakurajima,prior,real,17,0
+articles,42,43,53,Sakurajima,prior,real,73,0
+articles,42,43,53,Sakurajima,prior,voice,42,0
+articles,42,43,53,Sakurajima,prior,voice,17,0
+articles,42,43,53,Sakurajima,prior,voice,73,0
+articles,42,43,53,Sakurajima,prior,homonym,42,0
+articles,42,43,53,Sakurajima,prior,homonym,17,1
+articles,42,43,53,Sakurajima,prior,homonym,73,0
+articles,59,76,80,Alps,prior,roles,42,1
+articles,59,76,80,Alps,prior,roles,17,1
+articles,59,76,80,Alps,prior,roles,73,1
+articles,59,76,80,Alps,prior,real,42,1
+articles,59,76,80,Alps,prior,real,17,1
+articles,59,76,80,Alps,prior,real,73,1
+articles,59,76,80,Alps,prior,voice,42,1
+articles,59,76,80,Alps,prior,voice,17,1
+articles,59,76,80,Alps,prior,voice,73,1
+articles,59,76,80,Alps,prior,homonym,42,1
+articles,59,76,80,Alps,prior,homonym,17,1
+articles,59,76,80,Alps,prior,homonym,73,1
+articles,60,4,19,Qilian Mountain,introduced,roles,42,1
+articles,60,4,19,Qilian Mountain,introduced,roles,17,1
+articles,60,4,19,Qilian Mountain,introduced,roles,73,1
+articles,60,4,19,Qilian Mountain,introduced,real,42,1
+articles,60,4,19,Qilian Mountain,introduced,real,17,1
+articles,60,4,19,Qilian Mountain,introduced,real,73,1
+articles,60,4,19,Qilian Mountain,introduced,voice,42,1
+articles,60,4,19,Qilian Mountain,introduced,voice,17,1
+articles,60,4,19,Qilian Mountain,introduced,voice,73,1
+articles,60,4,19,Qilian Mountain,introduced,homonym,42,1
+articles,60,4,19,Qilian Mountain,introduced,homonym,17,1
+articles,60,4,19,Qilian Mountain,introduced,homonym,73,1
+articles,61,25,32,Kolumbo,prior,roles,42,1
+articles,61,25,32,Kolumbo,prior,roles,17,1
+articles,61,25,32,Kolumbo,prior,roles,73,1
+articles,61,25,32,Kolumbo,prior,real,42,1
+articles,61,25,32,Kolumbo,prior,real,17,1
+articles,61,25,32,Kolumbo,prior,real,73,1
+articles,61,25,32,Kolumbo,prior,voice,42,1
+articles,61,25,32,Kolumbo,prior,voice,17,1
+articles,61,25,32,Kolumbo,prior,voice,73,1
+articles,61,25,32,Kolumbo,prior,homonym,42,1
+articles,61,25,32,Kolumbo,prior,homonym,17,1
+articles,61,25,32,Kolumbo,prior,homonym,73,1
+articles,79,96,111,Sharr Mountains,introduced,roles,42,1
+articles,79,96,111,Sharr Mountains,introduced,roles,17,1
+articles,79,96,111,Sharr Mountains,introduced,roles,73,1
+articles,79,96,111,Sharr Mountains,introduced,real,42,1
+articles,79,96,111,Sharr Mountains,introduced,real,17,1
+articles,79,96,111,Sharr Mountains,introduced,real,73,1
+articles,79,96,111,Sharr Mountains,introduced,voice,42,1
+articles,79,96,111,Sharr Mountains,introduced,voice,17,1
+articles,79,96,111,Sharr Mountains,introduced,voice,73,1
+articles,79,96,111,Sharr Mountains,introduced,homonym,42,1
+articles,79,96,111,Sharr Mountains,introduced,homonym,17,1
+articles,79,96,111,Sharr Mountains,introduced,homonym,73,1
+articles,81,21,38,Lüliang Mountains,absent,roles,42,1
+articles,81,21,38,Lüliang Mountains,absent,roles,17,1
+articles,81,21,38,Lüliang Mountains,absent,roles,73,1
+articles,81,21,38,Lüliang Mountains,absent,real,42,1
+articles,81,21,38,Lüliang Mountains,absent,real,17,1
+articles,81,21,38,Lüliang Mountains,absent,real,73,1
+articles,81,21,38,Lüliang Mountains,absent,voice,42,1
+articles,81,21,38,Lüliang Mountains,absent,voice,17,1
+articles,81,21,38,Lüliang Mountains,absent,voice,73,1
+articles,81,21,38,Lüliang Mountains,absent,homonym,42,1
+articles,81,21,38,Lüliang Mountains,absent,homonym,17,1
+articles,81,21,38,Lüliang Mountains,absent,homonym,73,1
+articles,82,4,26,Qinling-Daba Mountains,prior,roles,42,1
+articles,82,4,26,Qinling-Daba Mountains,prior,roles,17,1
+articles,82,4,26,Qinling-Daba Mountains,prior,roles,73,1
+articles,82,4,26,Qinling-Daba Mountains,prior,real,42,1
+articles,82,4,26,Qinling-Daba Mountains,prior,real,17,1
+articles,82,4,26,Qinling-Daba Mountains,prior,real,73,1
+articles,82,4,26,Qinling-Daba Mountains,prior,voice,42,1
+articles,82,4,26,Qinling-Daba Mountains,prior,voice,17,1
+articles,82,4,26,Qinling-Daba Mountains,prior,voice,73,1
+articles,82,4,26,Qinling-Daba Mountains,prior,homonym,42,1
+articles,82,4,26,Qinling-Daba Mountains,prior,homonym,17,1
+articles,82,4,26,Qinling-Daba Mountains,prior,homonym,73,1
+articles,89,50,67,Taihang Mountains,prior,roles,42,1
+articles,89,50,67,Taihang Mountains,prior,roles,17,1
+articles,89,50,67,Taihang Mountains,prior,roles,73,1
+articles,89,50,67,Taihang Mountains,prior,real,42,1
+articles,89,50,67,Taihang Mountains,prior,real,17,1
+articles,89,50,67,Taihang Mountains,prior,real,73,1
+articles,89,50,67,Taihang Mountains,prior,voice,42,1
+articles,89,50,67,Taihang Mountains,prior,voice,17,1
+articles,89,50,67,Taihang Mountains,prior,voice,73,1
+articles,89,50,67,Taihang Mountains,prior,homonym,42,1
+articles,89,50,67,Taihang Mountains,prior,homonym,17,1
+articles,89,50,67,Taihang Mountains,prior,homonym,73,1
+articles,91,72,84,Popocatépetl,prior,roles,42,1
+articles,91,72,84,Popocatépetl,prior,roles,17,1
+articles,91,72,84,Popocatépetl,prior,roles,73,1
+articles,91,72,84,Popocatépetl,prior,real,42,1
+articles,91,72,84,Popocatépetl,prior,real,17,1
+articles,91,72,84,Popocatépetl,prior,real,73,1
+articles,91,72,84,Popocatépetl,prior,voice,42,1
+articles,91,72,84,Popocatépetl,prior,voice,17,1
+articles,91,72,84,Popocatépetl,prior,voice,73,1
+articles,91,72,84,Popocatépetl,prior,homonym,42,1
+articles,91,72,84,Popocatépetl,prior,homonym,17,1
+articles,91,72,84,Popocatépetl,prior,homonym,73,1
+articles,95,4,11,Troodos,absent,roles,42,1
+articles,95,4,11,Troodos,absent,roles,17,1
+articles,95,4,11,Troodos,absent,roles,73,1
+articles,95,4,11,Troodos,absent,real,42,1
+articles,95,4,11,Troodos,absent,real,17,1
+articles,95,4,11,Troodos,absent,real,73,1
+articles,95,4,11,Troodos,absent,voice,42,1
+articles,95,4,11,Troodos,absent,voice,17,1
+articles,95,4,11,Troodos,absent,voice,73,1
+articles,95,4,11,Troodos,absent,homonym,42,1
+articles,95,4,11,Troodos,absent,homonym,17,1
+articles,95,4,11,Troodos,absent,homonym,73,1
+articles,97,4,20,Qilian Mountains,prior,roles,42,1
+articles,97,4,20,Qilian Mountains,prior,roles,17,1
+articles,97,4,20,Qilian Mountains,prior,roles,73,1
+articles,97,4,20,Qilian Mountains,prior,real,42,1
+articles,97,4,20,Qilian Mountains,prior,real,17,1
+articles,97,4,20,Qilian Mountains,prior,real,73,1
+articles,97,4,20,Qilian Mountains,prior,voice,42,1
+articles,97,4,20,Qilian Mountains,prior,voice,17,1
+articles,97,4,20,Qilian Mountains,prior,voice,73,1
+articles,97,4,20,Qilian Mountains,prior,homonym,42,1
+articles,97,4,20,Qilian Mountains,prior,homonym,17,1
+articles,97,4,20,Qilian Mountains,prior,homonym,73,1
+articles,106,0,8,Ciomadul,absent,roles,42,0
+articles,106,0,8,Ciomadul,absent,roles,17,0
+articles,106,0,8,Ciomadul,absent,roles,73,1
+articles,106,0,8,Ciomadul,absent,real,42,0
+articles,106,0,8,Ciomadul,absent,real,17,0
+articles,106,0,8,Ciomadul,absent,real,73,0
+articles,106,0,8,Ciomadul,absent,voice,42,0
+articles,106,0,8,Ciomadul,absent,voice,17,0
+articles,106,0,8,Ciomadul,absent,voice,73,0
+articles,106,0,8,Ciomadul,absent,homonym,42,0
+articles,106,0,8,Ciomadul,absent,homonym,17,0
+articles,106,0,8,Ciomadul,absent,homonym,73,0
+articles,106,48,67,Eastern Carpathians,introduced,roles,42,0
+articles,106,48,67,Eastern Carpathians,introduced,roles,17,0
+articles,106,48,67,Eastern Carpathians,introduced,roles,73,0
+articles,106,48,67,Eastern Carpathians,introduced,real,42,1
+articles,106,48,67,Eastern Carpathians,introduced,real,17,1
+articles,106,48,67,Eastern Carpathians,introduced,real,73,1
+articles,106,48,67,Eastern Carpathians,introduced,voice,42,1
+articles,106,48,67,Eastern Carpathians,introduced,voice,17,1
+articles,106,48,67,Eastern Carpathians,introduced,voice,73,1
+articles,106,48,67,Eastern Carpathians,introduced,homonym,42,1
+articles,106,48,67,Eastern Carpathians,introduced,homonym,17,1
+articles,106,48,67,Eastern Carpathians,introduced,homonym,73,1
+travel,0,39,51,Picket Range,absent,roles,42,1
+travel,0,39,51,Picket Range,absent,roles,17,1
+travel,0,39,51,Picket Range,absent,roles,73,1
+travel,0,39,51,Picket Range,absent,real,42,1
+travel,0,39,51,Picket Range,absent,real,17,1
+travel,0,39,51,Picket Range,absent,real,73,1
+travel,0,39,51,Picket Range,absent,voice,42,1
+travel,0,39,51,Picket Range,absent,voice,17,1
+travel,0,39,51,Picket Range,absent,voice,73,1
+travel,0,39,51,Picket Range,absent,homonym,42,1
+travel,0,39,51,Picket Range,absent,homonym,17,1
+travel,0,39,51,Picket Range,absent,homonym,73,1
+travel,0,56,67,Mount Baker,prior,roles,42,1
+travel,0,56,67,Mount Baker,prior,roles,17,1
+travel,0,56,67,Mount Baker,prior,roles,73,1
+travel,0,56,67,Mount Baker,prior,real,42,1
+travel,0,56,67,Mount Baker,prior,real,17,1
+travel,0,56,67,Mount Baker,prior,real,73,1
+travel,0,56,67,Mount Baker,prior,voice,42,1
+travel,0,56,67,Mount Baker,prior,voice,17,1
+travel,0,56,67,Mount Baker,prior,voice,73,1
+travel,0,56,67,Mount Baker,prior,homonym,42,1
+travel,0,56,67,Mount Baker,prior,homonym,17,1
+travel,0,56,67,Mount Baker,prior,homonym,73,1
+travel,6,3,17,Mount Le Conte,absent,roles,42,1
+travel,6,3,17,Mount Le Conte,absent,roles,17,1
+travel,6,3,17,Mount Le Conte,absent,roles,73,1
+travel,6,3,17,Mount Le Conte,absent,real,42,1
+travel,6,3,17,Mount Le Conte,absent,real,17,1
+travel,6,3,17,Mount Le Conte,absent,real,73,1
+travel,6,3,17,Mount Le Conte,absent,voice,42,1
+travel,6,3,17,Mount Le Conte,absent,voice,17,1
+travel,6,3,17,Mount Le Conte,absent,voice,73,1
+travel,6,3,17,Mount Le Conte,absent,homonym,42,1
+travel,6,3,17,Mount Le Conte,absent,homonym,17,1
+travel,6,3,17,Mount Le Conte,absent,homonym,73,1
+travel,8,4,19,White Mountains,introduced,roles,42,1
+travel,8,4,19,White Mountains,introduced,roles,17,1
+travel,8,4,19,White Mountains,introduced,roles,73,1
+travel,8,4,19,White Mountains,introduced,real,42,1
+travel,8,4,19,White Mountains,introduced,real,17,1
+travel,8,4,19,White Mountains,introduced,real,73,1
+travel,8,4,19,White Mountains,introduced,voice,42,1
+travel,8,4,19,White Mountains,introduced,voice,17,1
+travel,8,4,19,White Mountains,introduced,voice,73,1
+travel,8,4,19,White Mountains,introduced,homonym,42,1
+travel,8,4,19,White Mountains,introduced,homonym,17,1
+travel,8,4,19,White Mountains,introduced,homonym,73,1
+travel,12,52,58,Denali,prior,roles,42,1
+travel,12,52,58,Denali,prior,roles,17,1
+travel,12,52,58,Denali,prior,roles,73,1
+travel,12,52,58,Denali,prior,real,42,1
+travel,12,52,58,Denali,prior,real,17,1
+travel,12,52,58,Denali,prior,real,73,1
+travel,12,52,58,Denali,prior,voice,42,1
+travel,12,52,58,Denali,prior,voice,17,1
+travel,12,52,58,Denali,prior,voice,73,1
+travel,12,52,58,Denali,prior,homonym,42,1
+travel,12,52,58,Denali,prior,homonym,17,1
+travel,12,52,58,Denali,prior,homonym,73,1
+travel,14,13,20,Rockies,prior,roles,42,0
+travel,14,13,20,Rockies,prior,roles,17,0
+travel,14,13,20,Rockies,prior,roles,73,1
+travel,14,13,20,Rockies,prior,real,42,0
+travel,14,13,20,Rockies,prior,real,17,0
+travel,14,13,20,Rockies,prior,real,73,0
+travel,14,13,20,Rockies,prior,voice,42,0
+travel,14,13,20,Rockies,prior,voice,17,0
+travel,14,13,20,Rockies,prior,voice,73,0
+travel,14,13,20,Rockies,prior,homonym,42,0
+travel,14,13,20,Rockies,prior,homonym,17,0
+travel,14,13,20,Rockies,prior,homonym,73,0
+travel,15,62,69,Rockies,prior,roles,42,1
+travel,15,62,69,Rockies,prior,roles,17,0
+travel,15,62,69,Rockies,prior,roles,73,1
+travel,15,62,69,Rockies,prior,real,42,0
+travel,15,62,69,Rockies,prior,real,17,0
+travel,15,62,69,Rockies,prior,real,73,1
+travel,15,62,69,Rockies,prior,voice,42,0
+travel,15,62,69,Rockies,prior,voice,17,1
+travel,15,62,69,Rockies,prior,voice,73,1
+travel,15,62,69,Rockies,prior,homonym,42,1
+travel,15,62,69,Rockies,prior,homonym,17,0
+travel,15,62,69,Rockies,prior,homonym,73,1
+travel,16,69,86,Whistler Mountain,absent,roles,42,1
+travel,16,69,86,Whistler Mountain,absent,roles,17,1
+travel,16,69,86,Whistler Mountain,absent,roles,73,1
+travel,16,69,86,Whistler Mountain,absent,real,42,1
+travel,16,69,86,Whistler Mountain,absent,real,17,1
+travel,16,69,86,Whistler Mountain,absent,real,73,1
+travel,16,69,86,Whistler Mountain,absent,voice,42,1
+travel,16,69,86,Whistler Mountain,absent,voice,17,1
+travel,16,69,86,Whistler Mountain,absent,voice,73,1
+travel,16,69,86,Whistler Mountain,absent,homonym,42,1
+travel,16,69,86,Whistler Mountain,absent,homonym,17,1
+travel,16,69,86,Whistler Mountain,absent,homonym,73,1
+travel,17,62,77,Coast Mountains,absent,roles,42,1
+travel,17,62,77,Coast Mountains,absent,roles,17,1
+travel,17,62,77,Coast Mountains,absent,roles,73,1
+travel,17,62,77,Coast Mountains,absent,real,42,1
+travel,17,62,77,Coast Mountains,absent,real,17,1
+travel,17,62,77,Coast Mountains,absent,real,73,1
+travel,17,62,77,Coast Mountains,absent,voice,42,1
+travel,17,62,77,Coast Mountains,absent,voice,17,1
+travel,17,62,77,Coast Mountains,absent,voice,73,1
+travel,17,62,77,Coast Mountains,absent,homonym,42,1
+travel,17,62,77,Coast Mountains,absent,homonym,17,1
+travel,17,62,77,Coast Mountains,absent,homonym,73,1
+travel,24,0,10,Sugar Loaf,absent,roles,42,0
+travel,24,0,10,Sugar Loaf,absent,roles,17,0
+travel,24,0,10,Sugar Loaf,absent,roles,73,0
+travel,24,0,10,Sugar Loaf,absent,real,42,0
+travel,24,0,10,Sugar Loaf,absent,real,17,0
+travel,24,0,10,Sugar Loaf,absent,real,73,0
+travel,24,0,10,Sugar Loaf,absent,voice,42,0
+travel,24,0,10,Sugar Loaf,absent,voice,17,0
+travel,24,0,10,Sugar Loaf,absent,voice,73,0
+travel,24,0,10,Sugar Loaf,absent,homonym,42,0
+travel,24,0,10,Sugar Loaf,absent,homonym,17,0
+travel,24,0,10,Sugar Loaf,absent,homonym,73,0
+travel,24,114,129,Black Mountains,absent,roles,42,1
+travel,24,114,129,Black Mountains,absent,roles,17,1
+travel,24,114,129,Black Mountains,absent,roles,73,1
+travel,24,114,129,Black Mountains,absent,real,42,1
+travel,24,114,129,Black Mountains,absent,real,17,1
+travel,24,114,129,Black Mountains,absent,real,73,1
+travel,24,114,129,Black Mountains,absent,voice,42,1
+travel,24,114,129,Black Mountains,absent,voice,17,1
+travel,24,114,129,Black Mountains,absent,voice,73,1
+travel,24,114,129,Black Mountains,absent,homonym,42,1
+travel,24,114,129,Black Mountains,absent,homonym,17,1
+travel,24,114,129,Black Mountains,absent,homonym,73,1
+travel,26,4,12,Pyrenees,prior,roles,42,1
+travel,26,4,12,Pyrenees,prior,roles,17,1
+travel,26,4,12,Pyrenees,prior,roles,73,1
+travel,26,4,12,Pyrenees,prior,real,42,1
+travel,26,4,12,Pyrenees,prior,real,17,1
+travel,26,4,12,Pyrenees,prior,real,73,1
+travel,26,4,12,Pyrenees,prior,voice,42,1
+travel,26,4,12,Pyrenees,prior,voice,17,1
+travel,26,4,12,Pyrenees,prior,voice,73,1
+travel,26,4,12,Pyrenees,prior,homonym,42,1
+travel,26,4,12,Pyrenees,prior,homonym,17,1
+travel,26,4,12,Pyrenees,prior,homonym,73,1
+travel,27,69,77,Pyrenees,prior,roles,42,0
+travel,27,69,77,Pyrenees,prior,roles,17,0
+travel,27,69,77,Pyrenees,prior,roles,73,1
+travel,27,69,77,Pyrenees,prior,real,42,1
+travel,27,69,77,Pyrenees,prior,real,17,1
+travel,27,69,77,Pyrenees,prior,real,73,1
+travel,27,69,77,Pyrenees,prior,voice,42,1
+travel,27,69,77,Pyrenees,prior,voice,17,1
+travel,27,69,77,Pyrenees,prior,voice,73,1
+travel,27,69,77,Pyrenees,prior,homonym,42,1
+travel,27,69,77,Pyrenees,prior,homonym,17,1
+travel,27,69,77,Pyrenees,prior,homonym,73,1
+travel,28,4,15,French Alps,prior,roles,42,0
+travel,28,4,15,French Alps,prior,roles,17,0
+travel,28,4,15,French Alps,prior,roles,73,0
+travel,28,4,15,French Alps,prior,real,42,1
+travel,28,4,15,French Alps,prior,real,17,1
+travel,28,4,15,French Alps,prior,real,73,1
+travel,28,4,15,French Alps,prior,voice,42,1
+travel,28,4,15,French Alps,prior,voice,17,1
+travel,28,4,15,French Alps,prior,voice,73,1
+travel,28,4,15,French Alps,prior,homonym,42,1
+travel,28,4,15,French Alps,prior,homonym,17,1
+travel,28,4,15,French Alps,prior,homonym,73,0
+travel,28,79,83,Alps,prior,roles,42,1
+travel,28,79,83,Alps,prior,roles,17,1
+travel,28,79,83,Alps,prior,roles,73,1
+travel,28,79,83,Alps,prior,real,42,1
+travel,28,79,83,Alps,prior,real,17,1
+travel,28,79,83,Alps,prior,real,73,1
+travel,28,79,83,Alps,prior,voice,42,1
+travel,28,79,83,Alps,prior,voice,17,1
+travel,28,79,83,Alps,prior,voice,73,1
+travel,28,79,83,Alps,prior,homonym,42,1
+travel,28,79,83,Alps,prior,homonym,17,1
+travel,28,79,83,Alps,prior,homonym,73,1
+travel,30,28,39,French Alps,prior,roles,42,0
+travel,30,28,39,French Alps,prior,roles,17,0
+travel,30,28,39,French Alps,prior,roles,73,0
+travel,30,28,39,French Alps,prior,real,42,1
+travel,30,28,39,French Alps,prior,real,17,1
+travel,30,28,39,French Alps,prior,real,73,1
+travel,30,28,39,French Alps,prior,voice,42,1
+travel,30,28,39,French Alps,prior,voice,17,1
+travel,30,28,39,French Alps,prior,voice,73,1
+travel,30,28,39,French Alps,prior,homonym,42,1
+travel,30,28,39,French Alps,prior,homonym,17,1
+travel,30,28,39,French Alps,prior,homonym,73,1
+travel,32,73,85,Western Alps,introduced,roles,42,1
+travel,32,73,85,Western Alps,introduced,roles,17,1
+travel,32,73,85,Western Alps,introduced,roles,73,0
+travel,32,73,85,Western Alps,introduced,real,42,1
+travel,32,73,85,Western Alps,introduced,real,17,1
+travel,32,73,85,Western Alps,introduced,real,73,1
+travel,32,73,85,Western Alps,introduced,voice,42,1
+travel,32,73,85,Western Alps,introduced,voice,17,1
+travel,32,73,85,Western Alps,introduced,voice,73,1
+travel,32,73,85,Western Alps,introduced,homonym,42,1
+travel,32,73,85,Western Alps,introduced,homonym,17,1
+travel,32,73,85,Western Alps,introduced,homonym,73,1
+travel,34,68,72,Alps,prior,roles,42,1
+travel,34,68,72,Alps,prior,roles,17,1
+travel,34,68,72,Alps,prior,roles,73,1
+travel,34,68,72,Alps,prior,real,42,1
+travel,34,68,72,Alps,prior,real,17,1
+travel,34,68,72,Alps,prior,real,73,1
+travel,34,68,72,Alps,prior,voice,42,1
+travel,34,68,72,Alps,prior,voice,17,1
+travel,34,68,72,Alps,prior,voice,73,1
+travel,34,68,72,Alps,prior,homonym,42,1
+travel,34,68,72,Alps,prior,homonym,17,1
+travel,34,68,72,Alps,prior,homonym,73,1
+travel,42,21,25,Alps,prior,roles,42,1
+travel,42,21,25,Alps,prior,roles,17,1
+travel,42,21,25,Alps,prior,roles,73,1
+travel,42,21,25,Alps,prior,real,42,1
+travel,42,21,25,Alps,prior,real,17,1
+travel,42,21,25,Alps,prior,real,73,1
+travel,42,21,25,Alps,prior,voice,42,1
+travel,42,21,25,Alps,prior,voice,17,1
+travel,42,21,25,Alps,prior,voice,73,1
+travel,42,21,25,Alps,prior,homonym,42,1
+travel,42,21,25,Alps,prior,homonym,17,1
+travel,42,21,25,Alps,prior,homonym,73,1
+travel,44,73,93,Carpathian Mountains,prior,roles,42,1
+travel,44,73,93,Carpathian Mountains,prior,roles,17,1
+travel,44,73,93,Carpathian Mountains,prior,roles,73,1
+travel,44,73,93,Carpathian Mountains,prior,real,42,1
+travel,44,73,93,Carpathian Mountains,prior,real,17,1
+travel,44,73,93,Carpathian Mountains,prior,real,73,1
+travel,44,73,93,Carpathian Mountains,prior,voice,42,1
+travel,44,73,93,Carpathian Mountains,prior,voice,17,1
+travel,44,73,93,Carpathian Mountains,prior,voice,73,1
+travel,44,73,93,Carpathian Mountains,prior,homonym,42,1
+travel,44,73,93,Carpathian Mountains,prior,homonym,17,1
+travel,44,73,93,Carpathian Mountains,prior,homonym,73,1
+travel,45,16,36,Carpathian Mountains,prior,roles,42,1
+travel,45,16,36,Carpathian Mountains,prior,roles,17,1
+travel,45,16,36,Carpathian Mountains,prior,roles,73,1
+travel,45,16,36,Carpathian Mountains,prior,real,42,1
+travel,45,16,36,Carpathian Mountains,prior,real,17,1
+travel,45,16,36,Carpathian Mountains,prior,real,73,1
+travel,45,16,36,Carpathian Mountains,prior,voice,42,1
+travel,45,16,36,Carpathian Mountains,prior,voice,17,1
+travel,45,16,36,Carpathian Mountains,prior,voice,73,1
+travel,45,16,36,Carpathian Mountains,prior,homonym,42,1
+travel,45,16,36,Carpathian Mountains,prior,homonym,17,1
+travel,45,16,36,Carpathian Mountains,prior,homonym,73,1
+travel,46,4,24,Carpathian Mountains,prior,roles,42,1
+travel,46,4,24,Carpathian Mountains,prior,roles,17,1
+travel,46,4,24,Carpathian Mountains,prior,roles,73,1
+travel,46,4,24,Carpathian Mountains,prior,real,42,1
+travel,46,4,24,Carpathian Mountains,prior,real,17,1
+travel,46,4,24,Carpathian Mountains,prior,real,73,1
+travel,46,4,24,Carpathian Mountains,prior,voice,42,1
+travel,46,4,24,Carpathian Mountains,prior,voice,17,1
+travel,46,4,24,Carpathian Mountains,prior,voice,73,1
+travel,46,4,24,Carpathian Mountains,prior,homonym,42,1
+travel,46,4,24,Carpathian Mountains,prior,homonym,17,1
+travel,46,4,24,Carpathian Mountains,prior,homonym,73,1
+travel,49,42,53,Lyngen Alps,absent,roles,42,1
+travel,49,42,53,Lyngen Alps,absent,roles,17,1
+travel,49,42,53,Lyngen Alps,absent,roles,73,1
+travel,49,42,53,Lyngen Alps,absent,real,42,1
+travel,49,42,53,Lyngen Alps,absent,real,17,1
+travel,49,42,53,Lyngen Alps,absent,real,73,1
+travel,49,42,53,Lyngen Alps,absent,voice,42,1
+travel,49,42,53,Lyngen Alps,absent,voice,17,1
+travel,49,42,53,Lyngen Alps,absent,voice,73,0
+travel,49,42,53,Lyngen Alps,absent,homonym,42,0
+travel,49,42,53,Lyngen Alps,absent,homonym,17,1
+travel,49,42,53,Lyngen Alps,absent,homonym,73,0
+travel,49,69,73,Keel,absent,roles,42,1
+travel,49,69,73,Keel,absent,roles,17,1
+travel,49,69,73,Keel,absent,roles,73,1
+travel,49,69,73,Keel,absent,real,42,1
+travel,49,69,73,Keel,absent,real,17,0
+travel,49,69,73,Keel,absent,real,73,1
+travel,49,69,73,Keel,absent,voice,42,1
+travel,49,69,73,Keel,absent,voice,17,0
+travel,49,69,73,Keel,absent,voice,73,0
+travel,49,69,73,Keel,absent,homonym,42,1
+travel,49,69,73,Keel,absent,homonym,17,0
+travel,49,69,73,Keel,absent,homonym,73,1
+travel,50,63,75,Mount Fløyen,absent,roles,42,1
+travel,50,63,75,Mount Fløyen,absent,roles,17,1
+travel,50,63,75,Mount Fløyen,absent,roles,73,1
+travel,50,63,75,Mount Fløyen,absent,real,42,1
+travel,50,63,75,Mount Fløyen,absent,real,17,1
+travel,50,63,75,Mount Fløyen,absent,real,73,1
+travel,50,63,75,Mount Fløyen,absent,voice,42,1
+travel,50,63,75,Mount Fløyen,absent,voice,17,1
+travel,50,63,75,Mount Fløyen,absent,voice,73,1
+travel,50,63,75,Mount Fløyen,absent,homonym,42,1
+travel,50,63,75,Mount Fløyen,absent,homonym,17,1
+travel,50,63,75,Mount Fløyen,absent,homonym,73,1
+travel,53,73,87,Table Mountain,prior,roles,42,1
+travel,53,73,87,Table Mountain,prior,roles,17,0
+travel,53,73,87,Table Mountain,prior,roles,73,0
+travel,53,73,87,Table Mountain,prior,real,42,1
+travel,53,73,87,Table Mountain,prior,real,17,0
+travel,53,73,87,Table Mountain,prior,real,73,1
+travel,53,73,87,Table Mountain,prior,voice,42,1
+travel,53,73,87,Table Mountain,prior,voice,17,1
+travel,53,73,87,Table Mountain,prior,voice,73,0
+travel,53,73,87,Table Mountain,prior,homonym,42,1
+travel,53,73,87,Table Mountain,prior,homonym,17,1
+travel,53,73,87,Table Mountain,prior,homonym,73,0
+travel,54,0,16,Champagne Castle,absent,roles,42,0
+travel,54,0,16,Champagne Castle,absent,roles,17,1
+travel,54,0,16,Champagne Castle,absent,roles,73,1
+travel,54,0,16,Champagne Castle,absent,real,42,1
+travel,54,0,16,Champagne Castle,absent,real,17,1
+travel,54,0,16,Champagne Castle,absent,real,73,0
+travel,54,0,16,Champagne Castle,absent,voice,42,1
+travel,54,0,16,Champagne Castle,absent,voice,17,1
+travel,54,0,16,Champagne Castle,absent,voice,73,1
+travel,54,0,16,Champagne Castle,absent,homonym,42,1
+travel,54,0,16,Champagne Castle,absent,homonym,17,1
+travel,54,0,16,Champagne Castle,absent,homonym,73,1
+travel,55,66,76,Mount Meru,prior,roles,42,1
+travel,55,66,76,Mount Meru,prior,roles,17,1
+travel,55,66,76,Mount Meru,prior,roles,73,1
+travel,55,66,76,Mount Meru,prior,real,42,1
+travel,55,66,76,Mount Meru,prior,real,17,1
+travel,55,66,76,Mount Meru,prior,real,73,1
+travel,55,66,76,Mount Meru,prior,voice,42,1
+travel,55,66,76,Mount Meru,prior,voice,17,1
+travel,55,66,76,Mount Meru,prior,voice,73,1
+travel,55,66,76,Mount Meru,prior,homonym,42,1
+travel,55,66,76,Mount Meru,prior,homonym,17,1
+travel,55,66,76,Mount Meru,prior,homonym,73,1
+travel,56,22,36,Pare Mountains,absent,roles,42,1
+travel,56,22,36,Pare Mountains,absent,roles,17,1
+travel,56,22,36,Pare Mountains,absent,roles,73,1
+travel,56,22,36,Pare Mountains,absent,real,42,1
+travel,56,22,36,Pare Mountains,absent,real,17,1
+travel,56,22,36,Pare Mountains,absent,real,73,1
+travel,56,22,36,Pare Mountains,absent,voice,42,1
+travel,56,22,36,Pare Mountains,absent,voice,17,1
+travel,56,22,36,Pare Mountains,absent,voice,73,1
+travel,56,22,36,Pare Mountains,absent,homonym,42,1
+travel,56,22,36,Pare Mountains,absent,homonym,17,1
+travel,56,22,36,Pare Mountains,absent,homonym,73,1

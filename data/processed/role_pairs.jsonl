@@ -1,0 +1,480 @@
+{"text": "Vera Jensen climbed Cerro Huallatambo.", "entities": [{"text": "Cerro Huallatambo", "start": 20, "end": 37, "label": "MOUNTAIN"}], "split": "train", "pair": 0, "source": "synthetic-role"}
+{"text": "Cerro Huallatambo was climbed by Vera Jensen.", "entities": [{"text": "Cerro Huallatambo", "start": 0, "end": 17, "label": "MOUNTAIN"}], "split": "train", "pair": 0, "source": "synthetic-role"}
+{"text": "Iryna Torres reached the summit of Le Fou at dawn.", "entities": [{"text": "Le Fou", "start": 35, "end": 41, "label": "MOUNTAIN"}], "split": "train", "pair": 1, "source": "synthetic-role"}
+{"text": "Iryna Torres reached the village below the summit at dawn.", "entities": [], "split": "train", "pair": 1, "source": "synthetic-role"}
+{"text": "I saw Roman Noah Torres on the way up Dalidaghi.", "entities": [{"text": "Dalidaghi", "start": 38, "end": 47, "label": "MOUNTAIN"}], "split": "train", "pair": 2, "source": "synthetic-role"}
+{"text": "I saw Roman Noah Torres on the way up the trail.", "entities": [], "split": "train", "pair": 2, "source": "synthetic-role"}
+{"text": "After the storm, Rosa Kaito Bondar descended Piz Ursera.", "entities": [{"text": "Piz Ursera", "start": 45, "end": 55, "label": "MOUNTAIN"}], "split": "train", "pair": 3, "source": "synthetic-role"}
+{"text": "After the storm, Rosa Kaito Bondar descended the north ridge.", "entities": [], "split": "train", "pair": 3, "source": "synthetic-role"}
+{"text": "Bohdana Zhang led the first ascent of Gora Chucheli.", "entities": [{"text": "Gora Chucheli", "start": 38, "end": 51, "label": "MOUNTAIN"}], "split": "train", "pair": 4, "source": "synthetic-role"}
+{"text": "The first ascent of Gora Chucheli was led by Bohdana Zhang.", "entities": [{"text": "Gora Chucheli", "start": 20, "end": 33, "label": "MOUNTAIN"}], "split": "train", "pair": 4, "source": "synthetic-role"}
+{"text": "We photographed Grobfeldspitze from the valley.", "entities": [{"text": "Grobfeldspitze", "start": 16, "end": 30, "label": "MOUNTAIN"}], "split": "train", "pair": 5, "source": "synthetic-role"}
+{"text": "We photographed Hana in the valley.", "entities": [], "split": "train", "pair": 5, "source": "synthetic-role"}
+{"text": "Jun Emily Zhang and I climbed Collpapampa last May.", "entities": [{"text": "Collpapampa", "start": 30, "end": 41, "label": "MOUNTAIN"}], "split": "train", "pair": 6, "source": "synthetic-role"}
+{"text": "Last May, Collpapampa was climbed by Jun Emily Zhang and me.", "entities": [{"text": "Collpapampa", "start": 10, "end": 21, "label": "MOUNTAIN"}], "split": "train", "pair": 6, "source": "synthetic-role"}
+{"text": "The guide introduced us to Jun near Hraun.", "entities": [{"text": "Hraun", "start": 36, "end": 41, "label": "MOUNTAIN"}], "split": "train", "pair": 7, "source": "synthetic-role"}
+{"text": "The guide introduced us to Jun near camp.", "entities": [], "split": "train", "pair": 7, "source": "synthetic-role"}
+{"text": "Did Freya climb Schatzhöhe alone?", "entities": [{"text": "Schatzhöhe", "start": 16, "end": 26, "label": "MOUNTAIN"}], "split": "train", "pair": 8, "source": "synthetic-role"}
+{"text": "Was Schatzhöhe climbed by Freya alone?", "entities": [{"text": "Schatzhöhe", "start": 4, "end": 14, "label": "MOUNTAIN"}], "split": "train", "pair": 8, "source": "synthetic-role"}
+{"text": "The climber in this picture is Fatima.", "entities": [], "split": "train", "pair": 9, "source": "synthetic-role"}
+{"text": "The peak in this picture is Hora Parahilmen.", "entities": [{"text": "Hora Parahilmen", "start": 28, "end": 43, "label": "MOUNTAIN"}], "split": "train", "pair": 9, "source": "synthetic-role"}
+{"text": "Daniel Reed climbed the north face of Mælifellshnjúkur.", "entities": [{"text": "Mælifellshnjúkur", "start": 38, "end": 54, "label": "MOUNTAIN"}], "split": "train", "pair": 10, "source": "synthetic-role"}
+{"text": "Daniel Reed climbed the stairs at the lodge.", "entities": [], "split": "train", "pair": 10, "source": "synthetic-role"}
+{"text": "We met Freya Okafor at the foot of Haus Berg.", "entities": [{"text": "Haus Berg", "start": 35, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 11, "source": "synthetic-role"}
+{"text": "We met Freya Okafor at the foot of the stairs.", "entities": [], "split": "train", "pair": 11, "source": "synthetic-role"}
+{"text": "The route up Pisco was mapped by Tomas Ivan Singh.", "entities": [{"text": "Pisco", "start": 13, "end": 18, "label": "MOUNTAIN"}], "split": "train", "pair": 12, "source": "synthetic-role"}
+{"text": "Tomas Ivan Singh mapped the route up Pisco.", "entities": [{"text": "Pisco", "start": 37, "end": 42, "label": "MOUNTAIN"}], "split": "train", "pair": 12, "source": "synthetic-role"}
+{"text": "It was Nilgiri North that Laila Olga Lindberg climbed that summer.", "entities": [{"text": "Nilgiri North", "start": 7, "end": 20, "label": "MOUNTAIN"}], "split": "train", "pair": 13, "source": "synthetic-role"}
+{"text": "It was Laila Olga Lindberg who climbed Nilgiri North that summer.", "entities": [{"text": "Nilgiri North", "start": 39, "end": 52, "label": "MOUNTAIN"}], "split": "train", "pair": 13, "source": "synthetic-role"}
+{"text": "Our team climbed Gora Kichera Rosushka with Tomas Okafor.", "entities": [{"text": "Gora Kichera Rosushka", "start": 17, "end": 38, "label": "MOUNTAIN"}], "split": "train", "pair": 14, "source": "synthetic-role"}
+{"text": "Our team trained with Tomas Okafor.", "entities": [], "split": "train", "pair": 14, "source": "synthetic-role"}
+{"text": "At sunrise, Artem stood on top of Reipstindur.", "entities": [{"text": "Reipstindur", "start": 34, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 15, "source": "synthetic-role"}
+{"text": "At sunrise, Artem stood on top of the tower.", "entities": [], "split": "train", "pair": 15, "source": "synthetic-role"}
+{"text": "Aditya climbed Rokeby.", "entities": [{"text": "Rokeby", "start": 15, "end": 21, "label": "MOUNTAIN"}], "split": "train", "pair": 16, "source": "synthetic-role"}
+{"text": "Rokeby was climbed by Aditya.", "entities": [{"text": "Rokeby", "start": 0, "end": 6, "label": "MOUNTAIN"}], "split": "train", "pair": 16, "source": "synthetic-role"}
+{"text": "Yana Wu reached the summit of Mount Newcombe at dawn.", "entities": [{"text": "Mount Newcombe", "start": 30, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 17, "source": "synthetic-role"}
+{"text": "Yana Wu reached the village below the summit at dawn.", "entities": [], "split": "train", "pair": 17, "source": "synthetic-role"}
+{"text": "I saw Polina Patel on the way up Aghrikari.", "entities": [{"text": "Aghrikari", "start": 33, "end": 42, "label": "MOUNTAIN"}], "split": "train", "pair": 18, "source": "synthetic-role"}
+{"text": "I saw Polina Patel on the way up the trail.", "entities": [], "split": "train", "pair": 18, "source": "synthetic-role"}
+{"text": "After the storm, Emily Varga descended Topitza.", "entities": [{"text": "Topitza", "start": 39, "end": 46, "label": "MOUNTAIN"}], "split": "train", "pair": 19, "source": "synthetic-role"}
+{"text": "After the storm, Emily Varga descended the north ridge.", "entities": [], "split": "train", "pair": 19, "source": "synthetic-role"}
+{"text": "Daniel led the first ascent of Yubrā Himāl.", "entities": [{"text": "Yubrā Himāl", "start": 31, "end": 42, "label": "MOUNTAIN"}], "split": "train", "pair": 20, "source": "synthetic-role"}
+{"text": "The first ascent of Yubrā Himāl was led by Daniel.", "entities": [{"text": "Yubrā Himāl", "start": 20, "end": 31, "label": "MOUNTAIN"}], "split": "train", "pair": 20, "source": "synthetic-role"}
+{"text": "We photographed Cerro Malos Nombres from the valley.", "entities": [{"text": "Cerro Malos Nombres", "start": 16, "end": 35, "label": "MOUNTAIN"}], "split": "train", "pair": 21, "source": "synthetic-role"}
+{"text": "We photographed Ravi Chen in the valley.", "entities": [], "split": "train", "pair": 21, "source": "synthetic-role"}
+{"text": "Beatriz Iryna Cruz and I climbed Thāljarbuk last May.", "entities": [{"text": "Thāljarbuk", "start": 33, "end": 43, "label": "MOUNTAIN"}], "split": "train", "pair": 22, "source": "synthetic-role"}
+{"text": "Last May, Thāljarbuk was climbed by Beatriz Iryna Cruz and me.", "entities": [{"text": "Thāljarbuk", "start": 10, "end": 20, "label": "MOUNTAIN"}], "split": "train", "pair": 22, "source": "synthetic-role"}
+{"text": "The guide introduced us to Oksana Kaito Brooks near Piz Russenna.", "entities": [{"text": "Piz Russenna", "start": 52, "end": 64, "label": "MOUNTAIN"}], "split": "train", "pair": 23, "source": "synthetic-role"}
+{"text": "The guide introduced us to Oksana Kaito Brooks near camp.", "entities": [], "split": "train", "pair": 23, "source": "synthetic-role"}
+{"text": "Did Anya climb Gora Kvenamta alone?", "entities": [{"text": "Gora Kvenamta", "start": 15, "end": 28, "label": "MOUNTAIN"}], "split": "train", "pair": 24, "source": "synthetic-role"}
+{"text": "Was Gora Kvenamta climbed by Anya alone?", "entities": [{"text": "Gora Kvenamta", "start": 4, "end": 17, "label": "MOUNTAIN"}], "split": "train", "pair": 24, "source": "synthetic-role"}
+{"text": "The climber in this picture is Rosa Kim.", "entities": [], "split": "train", "pair": 25, "source": "synthetic-role"}
+{"text": "The peak in this picture is Thonak So So.", "entities": [{"text": "Thonak So So", "start": 28, "end": 40, "label": "MOUNTAIN"}], "split": "train", "pair": 25, "source": "synthetic-role"}
+{"text": "Bohdan Wu climbed the north face of Phurkā Lek.", "entities": [{"text": "Phurkā Lek", "start": 36, "end": 46, "label": "MOUNTAIN"}], "split": "train", "pair": 26, "source": "synthetic-role"}
+{"text": "Bohdan Wu climbed the stairs at the lodge.", "entities": [], "split": "train", "pair": 26, "source": "synthetic-role"}
+{"text": "We met Diego Morgan at the foot of Dastafe.", "entities": [{"text": "Dastafe", "start": 35, "end": 42, "label": "MOUNTAIN"}], "split": "train", "pair": 27, "source": "synthetic-role"}
+{"text": "We met Diego Morgan at the foot of the stairs.", "entities": [], "split": "train", "pair": 27, "source": "synthetic-role"}
+{"text": "The route up Mauwā Lek was mapped by Patrick Rahman.", "entities": [{"text": "Mauwā Lek", "start": 13, "end": 22, "label": "MOUNTAIN"}], "split": "train", "pair": 28, "source": "synthetic-role"}
+{"text": "Patrick Rahman mapped the route up Mauwā Lek.", "entities": [{"text": "Mauwā Lek", "start": 35, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 28, "source": "synthetic-role"}
+{"text": "It was Obere Zelz Alpe that Emily climbed that summer.", "entities": [{"text": "Obere Zelz Alpe", "start": 7, "end": 22, "label": "MOUNTAIN"}], "split": "train", "pair": 29, "source": "synthetic-role"}
+{"text": "It was Emily who climbed Obere Zelz Alpe that summer.", "entities": [{"text": "Obere Zelz Alpe", "start": 25, "end": 40, "label": "MOUNTAIN"}], "split": "train", "pair": 29, "source": "synthetic-role"}
+{"text": "Our team climbed Cima Triangolo with Lev Sato.", "entities": [{"text": "Cima Triangolo", "start": 17, "end": 31, "label": "MOUNTAIN"}], "split": "train", "pair": 30, "source": "synthetic-role"}
+{"text": "Our team trained with Lev Sato.", "entities": [], "split": "train", "pair": 30, "source": "synthetic-role"}
+{"text": "At sunrise, Mia stood on top of Naulek.", "entities": [{"text": "Naulek", "start": 32, "end": 38, "label": "MOUNTAIN"}], "split": "train", "pair": 31, "source": "synthetic-role"}
+{"text": "At sunrise, Mia stood on top of the tower.", "entities": [], "split": "train", "pair": 31, "source": "synthetic-role"}
+{"text": "Lin Petrenko climbed Cerro Tres Marías.", "entities": [{"text": "Cerro Tres Marías", "start": 21, "end": 38, "label": "MOUNTAIN"}], "split": "train", "pair": 32, "source": "synthetic-role"}
+{"text": "Cerro Tres Marías was climbed by Lin Petrenko.", "entities": [{"text": "Cerro Tres Marías", "start": 0, "end": 17, "label": "MOUNTAIN"}], "split": "train", "pair": 32, "source": "synthetic-role"}
+{"text": "Yana reached the summit of Vorderer Ofen Kogel at dawn.", "entities": [{"text": "Vorderer Ofen Kogel", "start": 27, "end": 46, "label": "MOUNTAIN"}], "split": "train", "pair": 33, "source": "synthetic-role"}
+{"text": "Yana reached the village below the summit at dawn.", "entities": [], "split": "train", "pair": 33, "source": "synthetic-role"}
+{"text": "I saw Jun Lindberg on the way up Schijenhorn.", "entities": [{"text": "Schijenhorn", "start": 33, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 34, "source": "synthetic-role"}
+{"text": "I saw Jun Lindberg on the way up the trail.", "entities": [], "split": "train", "pair": 34, "source": "synthetic-role"}
+{"text": "After the storm, Artem Ravi Ivanenko descended Wiegenköpfe.", "entities": [{"text": "Wiegenköpfe", "start": 47, "end": 58, "label": "MOUNTAIN"}], "split": "train", "pair": 35, "source": "synthetic-role"}
+{"text": "After the storm, Artem Ravi Ivanenko descended the north ridge.", "entities": [], "split": "train", "pair": 35, "source": "synthetic-role"}
+{"text": "Noah Weber led the first ascent of Buruse Lek.", "entities": [{"text": "Buruse Lek", "start": 35, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 36, "source": "synthetic-role"}
+{"text": "The first ascent of Buruse Lek was led by Noah Weber.", "entities": [{"text": "Buruse Lek", "start": 20, "end": 30, "label": "MOUNTAIN"}], "split": "train", "pair": 36, "source": "synthetic-role"}
+{"text": "We photographed Cerro Chupaña from the valley.", "entities": [{"text": "Cerro Chupaña", "start": 16, "end": 29, "label": "MOUNTAIN"}], "split": "train", "pair": 37, "source": "synthetic-role"}
+{"text": "We photographed Kaito Roman Laurent in the valley.", "entities": [], "split": "train", "pair": 37, "source": "synthetic-role"}
+{"text": "Nika Torres and I climbed Popričný last May.", "entities": [{"text": "Popričný", "start": 26, "end": 34, "label": "MOUNTAIN"}], "split": "train", "pair": 38, "source": "synthetic-role"}
+{"text": "Last May, Popričný was climbed by Nika Torres and me.", "entities": [{"text": "Popričný", "start": 10, "end": 18, "label": "MOUNTAIN"}], "split": "train", "pair": 38, "source": "synthetic-role"}
+{"text": "The guide introduced us to Ivan near Bannkogel.", "entities": [{"text": "Bannkogel", "start": 37, "end": 46, "label": "MOUNTAIN"}], "split": "train", "pair": 39, "source": "synthetic-role"}
+{"text": "The guide introduced us to Ivan near camp.", "entities": [], "split": "train", "pair": 39, "source": "synthetic-role"}
+{"text": "Did Beatriz Laila Müller climb Mount Barber alone?", "entities": [{"text": "Mount Barber", "start": 31, "end": 43, "label": "MOUNTAIN"}], "split": "train", "pair": 40, "source": "synthetic-role"}
+{"text": "Was Mount Barber climbed by Beatriz Laila Müller alone?", "entities": [{"text": "Mount Barber", "start": 4, "end": 16, "label": "MOUNTAIN"}], "split": "train", "pair": 40, "source": "synthetic-role"}
+{"text": "The climber in this picture is Pavel Tymoshenko.", "entities": [], "split": "train", "pair": 41, "source": "synthetic-role"}
+{"text": "The peak in this picture is Cerro Chocco Lacaya.", "entities": [{"text": "Cerro Chocco Lacaya", "start": 28, "end": 47, "label": "MOUNTAIN"}], "split": "train", "pair": 41, "source": "synthetic-role"}
+{"text": "Laila Lee climbed the north face of Hohe Schrott.", "entities": [{"text": "Hohe Schrott", "start": 36, "end": 48, "label": "MOUNTAIN"}], "split": "train", "pair": 42, "source": "synthetic-role"}
+{"text": "Laila Lee climbed the stairs at the lodge.", "entities": [], "split": "train", "pair": 42, "source": "synthetic-role"}
+{"text": "We met Yulia at the foot of Sant Jaggem.", "entities": [{"text": "Sant Jaggem", "start": 28, "end": 39, "label": "MOUNTAIN"}], "split": "train", "pair": 43, "source": "synthetic-role"}
+{"text": "We met Yulia at the foot of the stairs.", "entities": [], "split": "train", "pair": 43, "source": "synthetic-role"}
+{"text": "The route up Thāplā was mapped by Anya Wang.", "entities": [{"text": "Thāplā", "start": 13, "end": 19, "label": "MOUNTAIN"}], "split": "train", "pair": 44, "source": "synthetic-role"}
+{"text": "Anya Wang mapped the route up Thāplā.", "entities": [{"text": "Thāplā", "start": 30, "end": 36, "label": "MOUNTAIN"}], "split": "train", "pair": 44, "source": "synthetic-role"}
+{"text": "It was Gurja Himal that Aditya Müller climbed that summer.", "entities": [{"text": "Gurja Himal", "start": 7, "end": 18, "label": "MOUNTAIN"}], "split": "train", "pair": 45, "source": "synthetic-role"}
+{"text": "It was Aditya Müller who climbed Gurja Himal that summer.", "entities": [{"text": "Gurja Himal", "start": 33, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 45, "source": "synthetic-role"}
+{"text": "Our team climbed Einserkogel with Pavel.", "entities": [{"text": "Einserkogel", "start": 17, "end": 28, "label": "MOUNTAIN"}], "split": "train", "pair": 46, "source": "synthetic-role"}
+{"text": "Our team trained with Pavel.", "entities": [], "split": "train", "pair": 46, "source": "synthetic-role"}
+{"text": "At sunrise, Kofi Patel stood on top of Gora Kityluvka.", "entities": [{"text": "Gora Kityluvka", "start": 39, "end": 53, "label": "MOUNTAIN"}], "split": "train", "pair": 47, "source": "synthetic-role"}
+{"text": "At sunrise, Kofi Patel stood on top of the tower.", "entities": [], "split": "train", "pair": 47, "source": "synthetic-role"}
+{"text": "Beatriz Novak climbed Tröllakirkja.", "entities": [{"text": "Tröllakirkja", "start": 22, "end": 34, "label": "MOUNTAIN"}], "split": "train", "pair": 48, "source": "synthetic-role"}
+{"text": "Tröllakirkja was climbed by Beatriz Novak.", "entities": [{"text": "Tröllakirkja", "start": 0, "end": 12, "label": "MOUNTAIN"}], "split": "train", "pair": 48, "source": "synthetic-role"}
+{"text": "Olga Brooks reached the summit of Miðfell at dawn.", "entities": [{"text": "Miðfell", "start": 34, "end": 41, "label": "MOUNTAIN"}], "split": "train", "pair": 49, "source": "synthetic-role"}
+{"text": "Olga Brooks reached the village below the summit at dawn.", "entities": [], "split": "train", "pair": 49, "source": "synthetic-role"}
+{"text": "I saw Ayla on the way up Hora Kurpen.", "entities": [{"text": "Hora Kurpen", "start": 25, "end": 36, "label": "MOUNTAIN"}], "split": "train", "pair": 50, "source": "synthetic-role"}
+{"text": "I saw Ayla on the way up the trail.", "entities": [], "split": "train", "pair": 50, "source": "synthetic-role"}
+{"text": "After the storm, Juan descended Gora Pasechay.", "entities": [{"text": "Gora Pasechay", "start": 32, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 51, "source": "synthetic-role"}
+{"text": "After the storm, Juan descended the north ridge.", "entities": [], "split": "train", "pair": 51, "source": "synthetic-role"}
+{"text": "Artem Jensen led the first ascent of Huantsán.", "entities": [{"text": "Huantsán", "start": 37, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 52, "source": "synthetic-role"}
+{"text": "The first ascent of Huantsán was led by Artem Jensen.", "entities": [{"text": "Huantsán", "start": 20, "end": 28, "label": "MOUNTAIN"}], "split": "train", "pair": 52, "source": "synthetic-role"}
+{"text": "We photographed Kānjirowā Himāl from the valley.", "entities": [{"text": "Kānjirowā Himāl", "start": 16, "end": 31, "label": "MOUNTAIN"}], "split": "train", "pair": 53, "source": "synthetic-role"}
+{"text": "We photographed Hana Vega in the valley.", "entities": [], "split": "train", "pair": 53, "source": "synthetic-role"}
+{"text": "Vera and I climbed Nevado Sullcon last May.", "entities": [{"text": "Nevado Sullcon", "start": 19, "end": 33, "label": "MOUNTAIN"}], "split": "train", "pair": 54, "source": "synthetic-role"}
+{"text": "Last May, Nevado Sullcon was climbed by Vera and me.", "entities": [{"text": "Nevado Sullcon", "start": 10, "end": 24, "label": "MOUNTAIN"}], "split": "train", "pair": 54, "source": "synthetic-role"}
+{"text": "The guide introduced us to Luca Novak near Le Pipe.", "entities": [{"text": "Le Pipe", "start": 43, "end": 50, "label": "MOUNTAIN"}], "split": "train", "pair": 55, "source": "synthetic-role"}
+{"text": "The guide introduced us to Luca Novak near camp.", "entities": [], "split": "train", "pair": 55, "source": "synthetic-role"}
+{"text": "Did Daniel Mori climb Schwarze Wand alone?", "entities": [{"text": "Schwarze Wand", "start": 22, "end": 35, "label": "MOUNTAIN"}], "split": "train", "pair": 56, "source": "synthetic-role"}
+{"text": "Was Schwarze Wand climbed by Daniel Mori alone?", "entities": [{"text": "Schwarze Wand", "start": 4, "end": 17, "label": "MOUNTAIN"}], "split": "train", "pair": 56, "source": "synthetic-role"}
+{"text": "The climber in this picture is Mateo Wang.", "entities": [], "split": "train", "pair": 57, "source": "synthetic-role"}
+{"text": "The peak in this picture is Ngozumpa Kang I.", "entities": [{"text": "Ngozumpa Kang I", "start": 28, "end": 43, "label": "MOUNTAIN"}], "split": "train", "pair": 57, "source": "synthetic-role"}
+{"text": "Ayla Shevchenko climbed the north face of Gora Kvansha.", "entities": [{"text": "Gora Kvansha", "start": 42, "end": 54, "label": "MOUNTAIN"}], "split": "train", "pair": 58, "source": "synthetic-role"}
+{"text": "Ayla Shevchenko climbed the stairs at the lodge.", "entities": [], "split": "train", "pair": 58, "source": "synthetic-role"}
+{"text": "We met Marta Koval at the foot of Mot Dadora.", "entities": [{"text": "Mot Dadora", "start": 34, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 59, "source": "synthetic-role"}
+{"text": "We met Marta Koval at the foot of the stairs.", "entities": [], "split": "train", "pair": 59, "source": "synthetic-role"}
+{"text": "The route up Piz Val Müra was mapped by Diego.", "entities": [{"text": "Piz Val Müra", "start": 13, "end": 25, "label": "MOUNTAIN"}], "split": "train", "pair": 60, "source": "synthetic-role"}
+{"text": "Diego mapped the route up Piz Val Müra.", "entities": [{"text": "Piz Val Müra", "start": 26, "end": 38, "label": "MOUNTAIN"}], "split": "train", "pair": 60, "source": "synthetic-role"}
+{"text": "It was Norma that Kateryna Kim climbed that summer.", "entities": [{"text": "Norma", "start": 7, "end": 12, "label": "MOUNTAIN"}], "split": "train", "pair": 61, "source": "synthetic-role"}
+{"text": "It was Kateryna Kim who climbed Norma that summer.", "entities": [{"text": "Norma", "start": 32, "end": 37, "label": "MOUNTAIN"}], "split": "train", "pair": 61, "source": "synthetic-role"}
+{"text": "Our team climbed Hohe Ribler Spitze with Polina.", "entities": [{"text": "Hohe Ribler Spitze", "start": 17, "end": 35, "label": "MOUNTAIN"}], "split": "train", "pair": 62, "source": "synthetic-role"}
+{"text": "Our team trained with Polina.", "entities": [], "split": "train", "pair": 62, "source": "synthetic-role"}
+{"text": "At sunrise, Mateo Silva stood on top of Khogā Pātal.", "entities": [{"text": "Khogā Pātal", "start": 40, "end": 51, "label": "MOUNTAIN"}], "split": "train", "pair": 63, "source": "synthetic-role"}
+{"text": "At sunrise, Mateo Silva stood on top of the tower.", "entities": [], "split": "train", "pair": 63, "source": "synthetic-role"}
+{"text": "Tariq climbed Chhuphu.", "entities": [{"text": "Chhuphu", "start": 14, "end": 21, "label": "MOUNTAIN"}], "split": "train", "pair": 64, "source": "synthetic-role"}
+{"text": "Chhuphu was climbed by Tariq.", "entities": [{"text": "Chhuphu", "start": 0, "end": 7, "label": "MOUNTAIN"}], "split": "train", "pair": 64, "source": "synthetic-role"}
+{"text": "Felix Popov reached the summit of Gora Vezha at dawn.", "entities": [{"text": "Gora Vezha", "start": 34, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 65, "source": "synthetic-role"}
+{"text": "Felix Popov reached the village below the summit at dawn.", "entities": [], "split": "train", "pair": 65, "source": "synthetic-role"}
+{"text": "I saw Laila Ito on the way up Pabil.", "entities": [{"text": "Pabil", "start": 30, "end": 35, "label": "MOUNTAIN"}], "split": "train", "pair": 66, "source": "synthetic-role"}
+{"text": "I saw Laila Ito on the way up the trail.", "entities": [], "split": "train", "pair": 66, "source": "synthetic-role"}
+{"text": "After the storm, Ayla Flores descended Canharba Chuli.", "entities": [{"text": "Canharba Chuli", "start": 39, "end": 53, "label": "MOUNTAIN"}], "split": "train", "pair": 67, "source": "synthetic-role"}
+{"text": "After the storm, Ayla Flores descended the north ridge.", "entities": [], "split": "train", "pair": 67, "source": "synthetic-role"}
+{"text": "Fatima Cruz led the first ascent of Gouland.", "entities": [{"text": "Gouland", "start": 36, "end": 43, "label": "MOUNTAIN"}], "split": "train", "pair": 68, "source": "synthetic-role"}
+{"text": "The first ascent of Gouland was led by Fatima Cruz.", "entities": [{"text": "Gouland", "start": 20, "end": 27, "label": "MOUNTAIN"}], "split": "train", "pair": 68, "source": "synthetic-role"}
+{"text": "We photographed Mta Mtirala from the valley.", "entities": [{"text": "Mta Mtirala", "start": 16, "end": 27, "label": "MOUNTAIN"}], "split": "train", "pair": 69, "source": "synthetic-role"}
+{"text": "We photographed Rosa in the valley.", "entities": [], "split": "train", "pair": 69, "source": "synthetic-role"}
+{"text": "Ines Choi and I climbed Cerro Acsa Punta last May.", "entities": [{"text": "Cerro Acsa Punta", "start": 24, "end": 40, "label": "MOUNTAIN"}], "split": "train", "pair": 70, "source": "synthetic-role"}
+{"text": "Last May, Cerro Acsa Punta was climbed by Ines Choi and me.", "entities": [{"text": "Cerro Acsa Punta", "start": 10, "end": 26, "label": "MOUNTAIN"}], "split": "train", "pair": 70, "source": "synthetic-role"}
+{"text": "The guide introduced us to Kofi Olga Costa near Stellenen.", "entities": [{"text": "Stellenen", "start": 48, "end": 57, "label": "MOUNTAIN"}], "split": "train", "pair": 71, "source": "synthetic-role"}
+{"text": "The guide introduced us to Kofi Olga Costa near camp.", "entities": [], "split": "train", "pair": 71, "source": "synthetic-role"}
+{"text": "Did Iryna Mori climb Croix de Javerne alone?", "entities": [{"text": "Croix de Javerne", "start": 21, "end": 37, "label": "MOUNTAIN"}], "split": "train", "pair": 72, "source": "synthetic-role"}
+{"text": "Was Croix de Javerne climbed by Iryna Mori alone?", "entities": [{"text": "Croix de Javerne", "start": 4, "end": 20, "label": "MOUNTAIN"}], "split": "train", "pair": 72, "source": "synthetic-role"}
+{"text": "The climber in this picture is Tomas.", "entities": [], "split": "train", "pair": 73, "source": "synthetic-role"}
+{"text": "The peak in this picture is Hora Stara.", "entities": [{"text": "Hora Stara", "start": 28, "end": 38, "label": "MOUNTAIN"}], "split": "train", "pair": 73, "source": "synthetic-role"}
+{"text": "Anya Khan climbed the north face of Elie de Beaumont.", "entities": [{"text": "Elie de Beaumont", "start": 36, "end": 52, "label": "MOUNTAIN"}], "split": "train", "pair": 74, "source": "synthetic-role"}
+{"text": "Anya Khan climbed the stairs at the lodge.", "entities": [], "split": "train", "pair": 74, "source": "synthetic-role"}
+{"text": "We met Lev Mehta at the foot of Lagosmachay.", "entities": [{"text": "Lagosmachay", "start": 32, "end": 43, "label": "MOUNTAIN"}], "split": "train", "pair": 75, "source": "synthetic-role"}
+{"text": "We met Lev Mehta at the foot of the stairs.", "entities": [], "split": "train", "pair": 75, "source": "synthetic-role"}
+{"text": "The route up Mount Brilliant was mapped by Noah Lindberg.", "entities": [{"text": "Mount Brilliant", "start": 13, "end": 28, "label": "MOUNTAIN"}], "split": "train", "pair": 76, "source": "synthetic-role"}
+{"text": "Noah Lindberg mapped the route up Mount Brilliant.", "entities": [{"text": "Mount Brilliant", "start": 34, "end": 49, "label": "MOUNTAIN"}], "split": "train", "pair": 76, "source": "synthetic-role"}
+{"text": "It was Hohe Rehstatt that Luca climbed that summer.", "entities": [{"text": "Hohe Rehstatt", "start": 7, "end": 20, "label": "MOUNTAIN"}], "split": "train", "pair": 77, "source": "synthetic-role"}
+{"text": "It was Luca who climbed Hohe Rehstatt that summer.", "entities": [{"text": "Hohe Rehstatt", "start": 24, "end": 37, "label": "MOUNTAIN"}], "split": "train", "pair": 77, "source": "synthetic-role"}
+{"text": "Our team climbed Bhadāle Lek with Juan Kwon.", "entities": [{"text": "Bhadāle Lek", "start": 17, "end": 28, "label": "MOUNTAIN"}], "split": "train", "pair": 78, "source": "synthetic-role"}
+{"text": "Our team trained with Juan Kwon.", "entities": [], "split": "train", "pair": 78, "source": "synthetic-role"}
+{"text": "At sunrise, Kai stood on top of Yanaorco.", "entities": [{"text": "Yanaorco", "start": 32, "end": 40, "label": "MOUNTAIN"}], "split": "train", "pair": 79, "source": "synthetic-role"}
+{"text": "At sunrise, Kai stood on top of the tower.", "entities": [], "split": "train", "pair": 79, "source": "synthetic-role"}
+{"text": "Oscar Wu climbed Pizzatsch.", "entities": [{"text": "Pizzatsch", "start": 17, "end": 26, "label": "MOUNTAIN"}], "split": "train", "pair": 80, "source": "synthetic-role"}
+{"text": "Pizzatsch was climbed by Oscar Wu.", "entities": [{"text": "Pizzatsch", "start": 0, "end": 9, "label": "MOUNTAIN"}], "split": "train", "pair": 80, "source": "synthetic-role"}
+{"text": "Vera Ortiz reached the summit of Te Ao Whekere at dawn.", "entities": [{"text": "Te Ao Whekere", "start": 33, "end": 46, "label": "MOUNTAIN"}], "split": "train", "pair": 81, "source": "synthetic-role"}
+{"text": "Vera Ortiz reached the village below the summit at dawn.", "entities": [], "split": "train", "pair": 81, "source": "synthetic-role"}
+{"text": "I saw Tariq Flores on the way up Gora Ermani.", "entities": [{"text": "Gora Ermani", "start": 33, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 82, "source": "synthetic-role"}
+{"text": "I saw Tariq Flores on the way up the trail.", "entities": [], "split": "train", "pair": 82, "source": "synthetic-role"}
+{"text": "After the storm, Karim Diaz descended Piz Platta Roggia.", "entities": [{"text": "Piz Platta Roggia", "start": 38, "end": 55, "label": "MOUNTAIN"}], "split": "train", "pair": 83, "source": "synthetic-role"}
+{"text": "After the storm, Karim Diaz descended the north ridge.", "entities": [], "split": "train", "pair": 83, "source": "synthetic-role"}
+{"text": "Lin led the first ascent of Ngamaia.", "entities": [{"text": "Ngamaia", "start": 28, "end": 35, "label": "MOUNTAIN"}], "split": "train", "pair": 84, "source": "synthetic-role"}
+{"text": "The first ascent of Ngamaia was led by Lin.", "entities": [{"text": "Ngamaia", "start": 20, "end": 27, "label": "MOUNTAIN"}], "split": "train", "pair": 84, "source": "synthetic-role"}
+{"text": "We photographed Chujune from the valley.", "entities": [{"text": "Chujune", "start": 16, "end": 23, "label": "MOUNTAIN"}], "split": "train", "pair": 85, "source": "synthetic-role"}
+{"text": "We photographed Roman Kim in the valley.", "entities": [], "split": "train", "pair": 85, "source": "synthetic-role"}
+{"text": "Nika Mori and I climbed Selva last May.", "entities": [{"text": "Selva", "start": 24, "end": 29, "label": "MOUNTAIN"}], "split": "train", "pair": 86, "source": "synthetic-role"}
+{"text": "Last May, Selva was climbed by Nika Mori and me.", "entities": [{"text": "Selva", "start": 10, "end": 15, "label": "MOUNTAIN"}], "split": "train", "pair": 86, "source": "synthetic-role"}
+{"text": "The guide introduced us to Bohdan Horvat near Kambfell.", "entities": [{"text": "Kambfell", "start": 46, "end": 54, "label": "MOUNTAIN"}], "split": "train", "pair": 87, "source": "synthetic-role"}
+{"text": "The guide introduced us to Bohdan Horvat near camp.", "entities": [], "split": "train", "pair": 87, "source": "synthetic-role"}
+{"text": "Did Nika climb Gora Tsobono alone?", "entities": [{"text": "Gora Tsobono", "start": 15, "end": 27, "label": "MOUNTAIN"}], "split": "train", "pair": 88, "source": "synthetic-role"}
+{"text": "Was Gora Tsobono climbed by Nika alone?", "entities": [{"text": "Gora Tsobono", "start": 4, "end": 16, "label": "MOUNTAIN"}], "split": "train", "pair": 88, "source": "synthetic-role"}
+{"text": "The climber in this picture is Kofi Chen.", "entities": [], "split": "train", "pair": 89, "source": "synthetic-role"}
+{"text": "The peak in this picture is Rämisgütsch.", "entities": [{"text": "Rämisgütsch", "start": 28, "end": 39, "label": "MOUNTAIN"}], "split": "train", "pair": 89, "source": "synthetic-role"}
+{"text": "Ines Costa climbed the north face of Sālme Lek.", "entities": [{"text": "Sālme Lek", "start": 37, "end": 46, "label": "MOUNTAIN"}], "split": "train", "pair": 90, "source": "synthetic-role"}
+{"text": "Ines Costa climbed the stairs at the lodge.", "entities": [], "split": "train", "pair": 90, "source": "synthetic-role"}
+{"text": "We met Bohdana at the foot of Dumblane.", "entities": [{"text": "Dumblane", "start": 30, "end": 38, "label": "MOUNTAIN"}], "split": "train", "pair": 91, "source": "synthetic-role"}
+{"text": "We met Bohdana at the foot of the stairs.", "entities": [], "split": "train", "pair": 91, "source": "synthetic-role"}
+{"text": "The route up Mittelrück was mapped by Patrick.", "entities": [{"text": "Mittelrück", "start": 13, "end": 23, "label": "MOUNTAIN"}], "split": "train", "pair": 92, "source": "synthetic-role"}
+{"text": "Patrick mapped the route up Mittelrück.", "entities": [{"text": "Mittelrück", "start": 28, "end": 38, "label": "MOUNTAIN"}], "split": "train", "pair": 92, "source": "synthetic-role"}
+{"text": "It was Cobb River Peak that Fatima Choi climbed that summer.", "entities": [{"text": "Cobb River Peak", "start": 7, "end": 22, "label": "MOUNTAIN"}], "split": "train", "pair": 93, "source": "synthetic-role"}
+{"text": "It was Fatima Choi who climbed Cobb River Peak that summer.", "entities": [{"text": "Cobb River Peak", "start": 31, "end": 46, "label": "MOUNTAIN"}], "split": "train", "pair": 93, "source": "synthetic-role"}
+{"text": "Our team climbed Tārtikhā with Olga.", "entities": [{"text": "Tārtikhā", "start": 17, "end": 25, "label": "MOUNTAIN"}], "split": "train", "pair": 94, "source": "synthetic-role"}
+{"text": "Our team trained with Olga.", "entities": [], "split": "train", "pair": 94, "source": "synthetic-role"}
+{"text": "At sunrise, Rosa Bondar stood on top of Piz Chalchagn.", "entities": [{"text": "Piz Chalchagn", "start": 40, "end": 53, "label": "MOUNTAIN"}], "split": "train", "pair": 95, "source": "synthetic-role"}
+{"text": "At sunrise, Rosa Bondar stood on top of the tower.", "entities": [], "split": "train", "pair": 95, "source": "synthetic-role"}
+{"text": "Kateryna Ali climbed Piz Zamuor.", "entities": [{"text": "Piz Zamuor", "start": 21, "end": 31, "label": "MOUNTAIN"}], "split": "train", "pair": 96, "source": "synthetic-role"}
+{"text": "Piz Zamuor was climbed by Kateryna Ali.", "entities": [{"text": "Piz Zamuor", "start": 0, "end": 10, "label": "MOUNTAIN"}], "split": "train", "pair": 96, "source": "synthetic-role"}
+{"text": "Marta Torres reached the summit of Cerro Juri at dawn.", "entities": [{"text": "Cerro Juri", "start": 35, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 97, "source": "synthetic-role"}
+{"text": "Marta Torres reached the village below the summit at dawn.", "entities": [], "split": "train", "pair": 97, "source": "synthetic-role"}
+{"text": "I saw Luca Singh on the way up Homestead Spur.", "entities": [{"text": "Homestead Spur", "start": 31, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 98, "source": "synthetic-role"}
+{"text": "I saw Luca Singh on the way up the trail.", "entities": [], "split": "train", "pair": 98, "source": "synthetic-role"}
+{"text": "After the storm, Ravi descended Caria.", "entities": [{"text": "Caria", "start": 32, "end": 37, "label": "MOUNTAIN"}], "split": "train", "pair": 99, "source": "synthetic-role"}
+{"text": "After the storm, Ravi descended the north ridge.", "entities": [], "split": "train", "pair": 99, "source": "synthetic-role"}
+{"text": "Mateo Malik led the first ascent of Gora Severnaya Demerdzhi.", "entities": [{"text": "Gora Severnaya Demerdzhi", "start": 36, "end": 60, "label": "MOUNTAIN"}], "split": "train", "pair": 100, "source": "synthetic-role"}
+{"text": "The first ascent of Gora Severnaya Demerdzhi was led by Mateo Malik.", "entities": [{"text": "Gora Severnaya Demerdzhi", "start": 20, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 100, "source": "synthetic-role"}
+{"text": "We photographed Occeloma from the valley.", "entities": [{"text": "Occeloma", "start": 16, "end": 24, "label": "MOUNTAIN"}], "split": "train", "pair": 101, "source": "synthetic-role"}
+{"text": "We photographed Ivan Ivanenko in the valley.", "entities": [], "split": "train", "pair": 101, "source": "synthetic-role"}
+{"text": "Amir Mehta and I climbed Nilgiri last May.", "entities": [{"text": "Nilgiri", "start": 25, "end": 32, "label": "MOUNTAIN"}], "split": "train", "pair": 102, "source": "synthetic-role"}
+{"text": "Last May, Nilgiri was climbed by Amir Mehta and me.", "entities": [{"text": "Nilgiri", "start": 10, "end": 17, "label": "MOUNTAIN"}], "split": "train", "pair": 102, "source": "synthetic-role"}
+{"text": "The guide introduced us to Oksana Cruz near Hagafjall.", "entities": [{"text": "Hagafjall", "start": 44, "end": 53, "label": "MOUNTAIN"}], "split": "train", "pair": 103, "source": "synthetic-role"}
+{"text": "The guide introduced us to Oksana Cruz near camp.", "entities": [], "split": "train", "pair": 103, "source": "synthetic-role"}
+{"text": "Did Felix climb Cerro Choccocco alone?", "entities": [{"text": "Cerro Choccocco", "start": 16, "end": 31, "label": "MOUNTAIN"}], "split": "train", "pair": 104, "source": "synthetic-role"}
+{"text": "Was Cerro Choccocco climbed by Felix alone?", "entities": [{"text": "Cerro Choccocco", "start": 4, "end": 19, "label": "MOUNTAIN"}], "split": "train", "pair": 104, "source": "synthetic-role"}
+{"text": "The climber in this picture is Lev.", "entities": [], "split": "train", "pair": 105, "source": "synthetic-role"}
+{"text": "The peak in this picture is Cholo.", "entities": [{"text": "Cholo", "start": 28, "end": 33, "label": "MOUNTAIN"}], "split": "train", "pair": 105, "source": "synthetic-role"}
+{"text": "Kateryna Bondar climbed the north face of Le Sonadon.", "entities": [{"text": "Le Sonadon", "start": 42, "end": 52, "label": "MOUNTAIN"}], "split": "train", "pair": 106, "source": "synthetic-role"}
+{"text": "Kateryna Bondar climbed the stairs at the lodge.", "entities": [], "split": "train", "pair": 106, "source": "synthetic-role"}
+{"text": "We met Ines at the foot of Pisang Peak.", "entities": [{"text": "Pisang Peak", "start": 27, "end": 38, "label": "MOUNTAIN"}], "split": "train", "pair": 107, "source": "synthetic-role"}
+{"text": "We met Ines at the foot of the stairs.", "entities": [], "split": "train", "pair": 107, "source": "synthetic-role"}
+{"text": "The route up Hora Pesii Verkh was mapped by Karim.", "entities": [{"text": "Hora Pesii Verkh", "start": 13, "end": 29, "label": "MOUNTAIN"}], "split": "train", "pair": 108, "source": "synthetic-role"}
+{"text": "Karim mapped the route up Hora Pesii Verkh.", "entities": [{"text": "Hora Pesii Verkh", "start": 26, "end": 42, "label": "MOUNTAIN"}], "split": "train", "pair": 108, "source": "synthetic-role"}
+{"text": "It was Orangikino that Laila climbed that summer.", "entities": [{"text": "Orangikino", "start": 7, "end": 17, "label": "MOUNTAIN"}], "split": "train", "pair": 109, "source": "synthetic-role"}
+{"text": "It was Laila who climbed Orangikino that summer.", "entities": [{"text": "Orangikino", "start": 25, "end": 35, "label": "MOUNTAIN"}], "split": "train", "pair": 109, "source": "synthetic-role"}
+{"text": "Our team climbed Cerro Chaupi Orcco with Max Wang.", "entities": [{"text": "Cerro Chaupi Orcco", "start": 17, "end": 35, "label": "MOUNTAIN"}], "split": "train", "pair": 110, "source": "synthetic-role"}
+{"text": "Our team trained with Max Wang.", "entities": [], "split": "train", "pair": 110, "source": "synthetic-role"}
+{"text": "At sunrise, Roman stood on top of Puketoetoe.", "entities": [{"text": "Puketoetoe", "start": 34, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 111, "source": "synthetic-role"}
+{"text": "At sunrise, Roman stood on top of the tower.", "entities": [], "split": "train", "pair": 111, "source": "synthetic-role"}
+{"text": "Marta climbed Hinderi Wispile.", "entities": [{"text": "Hinderi Wispile", "start": 14, "end": 29, "label": "MOUNTAIN"}], "split": "train", "pair": 112, "source": "synthetic-role"}
+{"text": "Hinderi Wispile was climbed by Marta.", "entities": [{"text": "Hinderi Wispile", "start": 0, "end": 15, "label": "MOUNTAIN"}], "split": "train", "pair": 112, "source": "synthetic-role"}
+{"text": "Amir Sato reached the summit of Chatakhi at dawn.", "entities": [{"text": "Chatakhi", "start": 32, "end": 40, "label": "MOUNTAIN"}], "split": "train", "pair": 113, "source": "synthetic-role"}
+{"text": "Amir Sato reached the village below the summit at dawn.", "entities": [], "split": "train", "pair": 113, "source": "synthetic-role"}
+{"text": "I saw Bohdan on the way up Cerro Balsa.", "entities": [{"text": "Cerro Balsa", "start": 27, "end": 38, "label": "MOUNTAIN"}], "split": "train", "pair": 114, "source": "synthetic-role"}
+{"text": "I saw Bohdan on the way up the trail.", "entities": [], "split": "train", "pair": 114, "source": "synthetic-role"}
+{"text": "After the storm, Kaito Laurent descended Ajammare Thumkā.", "entities": [{"text": "Ajammare Thumkā", "start": 41, "end": 56, "label": "MOUNTAIN"}], "split": "train", "pair": 115, "source": "synthetic-role"}
+{"text": "After the storm, Kaito Laurent descended the north ridge.", "entities": [], "split": "train", "pair": 115, "source": "synthetic-role"}
+{"text": "Tariq Kwon led the first ascent of Westlicher Daunkogel.", "entities": [{"text": "Westlicher Daunkogel", "start": 35, "end": 55, "label": "MOUNTAIN"}], "split": "train", "pair": 116, "source": "synthetic-role"}
+{"text": "The first ascent of Westlicher Daunkogel was led by Tariq Kwon.", "entities": [{"text": "Westlicher Daunkogel", "start": 20, "end": 40, "label": "MOUNTAIN"}], "split": "train", "pair": 116, "source": "synthetic-role"}
+{"text": "We photographed Pulpitos from the valley.", "entities": [{"text": "Pulpitos", "start": 16, "end": 24, "label": "MOUNTAIN"}], "split": "train", "pair": 117, "source": "synthetic-role"}
+{"text": "We photographed Juan Malik in the valley.", "entities": [], "split": "train", "pair": 117, "source": "synthetic-role"}
+{"text": "Beatriz Ibrahim and I climbed Mta Amaghleba last May.", "entities": [{"text": "Mta Amaghleba", "start": 30, "end": 43, "label": "MOUNTAIN"}], "split": "train", "pair": 118, "source": "synthetic-role"}
+{"text": "Last May, Mta Amaghleba was climbed by Beatriz Ibrahim and me.", "entities": [{"text": "Mta Amaghleba", "start": 10, "end": 23, "label": "MOUNTAIN"}], "split": "train", "pair": 118, "source": "synthetic-role"}
+{"text": "The guide introduced us to Yulia Schmidt near Virkisfell.", "entities": [{"text": "Virkisfell", "start": 46, "end": 56, "label": "MOUNTAIN"}], "split": "train", "pair": 119, "source": "synthetic-role"}
+{"text": "The guide introduced us to Yulia Schmidt near camp.", "entities": [], "split": "train", "pair": 119, "source": "synthetic-role"}
+{"text": "Did Freya Weber climb Cerro Toro Rumi alone?", "entities": [{"text": "Cerro Toro Rumi", "start": 22, "end": 37, "label": "MOUNTAIN"}], "split": "train", "pair": 120, "source": "synthetic-role"}
+{"text": "Was Cerro Toro Rumi climbed by Freya Weber alone?", "entities": [{"text": "Cerro Toro Rumi", "start": 4, "end": 19, "label": "MOUNTAIN"}], "split": "train", "pair": 120, "source": "synthetic-role"}
+{"text": "The climber in this picture is Max Silva.", "entities": [], "split": "train", "pair": 121, "source": "synthetic-role"}
+{"text": "The peak in this picture is Felahorn.", "entities": [{"text": "Felahorn", "start": 28, "end": 36, "label": "MOUNTAIN"}], "split": "train", "pair": 121, "source": "synthetic-role"}
+{"text": "Iryna climbed the north face of Mount Saint Bathans.", "entities": [{"text": "Mount Saint Bathans", "start": 32, "end": 51, "label": "MOUNTAIN"}], "split": "train", "pair": 122, "source": "synthetic-role"}
+{"text": "Iryna climbed the stairs at the lodge.", "entities": [], "split": "train", "pair": 122, "source": "synthetic-role"}
+{"text": "We met Hana Felix Ivanenko at the foot of Hora Velykyi Verkh.", "entities": [{"text": "Hora Velykyi Verkh", "start": 42, "end": 60, "label": "MOUNTAIN"}], "split": "train", "pair": 123, "source": "synthetic-role"}
+{"text": "We met Hana Felix Ivanenko at the foot of the stairs.", "entities": [], "split": "train", "pair": 123, "source": "synthetic-role"}
+{"text": "The route up Narrenspitze was mapped by Max.", "entities": [{"text": "Narrenspitze", "start": 13, "end": 25, "label": "MOUNTAIN"}], "split": "train", "pair": 124, "source": "synthetic-role"}
+{"text": "Max mapped the route up Narrenspitze.", "entities": [{"text": "Narrenspitze", "start": 24, "end": 36, "label": "MOUNTAIN"}], "split": "train", "pair": 124, "source": "synthetic-role"}
+{"text": "It was Snowy Top that Yulia Ibrahim climbed that summer.", "entities": [{"text": "Snowy Top", "start": 7, "end": 16, "label": "MOUNTAIN"}], "split": "train", "pair": 125, "source": "synthetic-role"}
+{"text": "It was Yulia Ibrahim who climbed Snowy Top that summer.", "entities": [{"text": "Snowy Top", "start": 33, "end": 42, "label": "MOUNTAIN"}], "split": "train", "pair": 125, "source": "synthetic-role"}
+{"text": "Our team climbed Cerro Parra Parra with Nika Olga Petrenko.", "entities": [{"text": "Cerro Parra Parra", "start": 17, "end": 34, "label": "MOUNTAIN"}], "split": "train", "pair": 126, "source": "synthetic-role"}
+{"text": "Our team trained with Nika Olga Petrenko.", "entities": [], "split": "train", "pair": 126, "source": "synthetic-role"}
+{"text": "At sunrise, Ravi García stood on top of Albert Edward Peak.", "entities": [{"text": "Albert Edward Peak", "start": 40, "end": 58, "label": "MOUNTAIN"}], "split": "train", "pair": 127, "source": "synthetic-role"}
+{"text": "At sunrise, Ravi García stood on top of the tower.", "entities": [], "split": "train", "pair": 127, "source": "synthetic-role"}
+{"text": "Oksana climbed Deorā.", "entities": [{"text": "Deorā", "start": 15, "end": 20, "label": "MOUNTAIN"}], "split": "train", "pair": 128, "source": "synthetic-role"}
+{"text": "Deorā was climbed by Oksana.", "entities": [{"text": "Deorā", "start": 0, "end": 5, "label": "MOUNTAIN"}], "split": "train", "pair": 128, "source": "synthetic-role"}
+{"text": "Kofi reached the summit of Punta di Vallelunga at dawn.", "entities": [{"text": "Punta di Vallelunga", "start": 27, "end": 46, "label": "MOUNTAIN"}], "split": "train", "pair": 129, "source": "synthetic-role"}
+{"text": "Kofi reached the village below the summit at dawn.", "entities": [], "split": "train", "pair": 129, "source": "synthetic-role"}
+{"text": "I saw Kaito on the way up Sonnspitze.", "entities": [{"text": "Sonnspitze", "start": 26, "end": 36, "label": "MOUNTAIN"}], "split": "train", "pair": 130, "source": "synthetic-role"}
+{"text": "I saw Kaito on the way up the trail.", "entities": [], "split": "train", "pair": 130, "source": "synthetic-role"}
+{"text": "After the storm, Aditya Khan descended Merrā.", "entities": [{"text": "Merrā", "start": 39, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 131, "source": "synthetic-role"}
+{"text": "After the storm, Aditya Khan descended the north ridge.", "entities": [], "split": "train", "pair": 131, "source": "synthetic-role"}
+{"text": "Amir Brooks led the first ascent of Sharaula.", "entities": [{"text": "Sharaula", "start": 36, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 132, "source": "synthetic-role"}
+{"text": "The first ascent of Sharaula was led by Amir Brooks.", "entities": [{"text": "Sharaula", "start": 20, "end": 28, "label": "MOUNTAIN"}], "split": "train", "pair": 132, "source": "synthetic-role"}
+{"text": "We photographed Mount Diomede East from the valley.", "entities": [{"text": "Mount Diomede East", "start": 16, "end": 34, "label": "MOUNTAIN"}], "split": "train", "pair": 133, "source": "synthetic-role"}
+{"text": "We photographed Tomas Mehta in the valley.", "entities": [], "split": "train", "pair": 133, "source": "synthetic-role"}
+{"text": "Noah and I climbed Buzhora last May.", "entities": [{"text": "Buzhora", "start": 19, "end": 26, "label": "MOUNTAIN"}], "split": "train", "pair": 134, "source": "synthetic-role"}
+{"text": "Last May, Buzhora was climbed by Noah and me.", "entities": [{"text": "Buzhora", "start": 10, "end": 17, "label": "MOUNTAIN"}], "split": "train", "pair": 134, "source": "synthetic-role"}
+{"text": "The guide introduced us to Oscar near Cerro San Juan.", "entities": [{"text": "Cerro San Juan", "start": 38, "end": 52, "label": "MOUNTAIN"}], "split": "train", "pair": 135, "source": "synthetic-role"}
+{"text": "The guide introduced us to Oscar near camp.", "entities": [], "split": "train", "pair": 135, "source": "synthetic-role"}
+{"text": "Did Lin Vega climb Cornetto di Confine alone?", "entities": [{"text": "Cornetto di Confine", "start": 19, "end": 38, "label": "MOUNTAIN"}], "split": "train", "pair": 136, "source": "synthetic-role"}
+{"text": "Was Cornetto di Confine climbed by Lin Vega alone?", "entities": [{"text": "Cornetto di Confine", "start": 4, "end": 23, "label": "MOUNTAIN"}], "split": "train", "pair": 136, "source": "synthetic-role"}
+{"text": "The climber in this picture is Bohdan Ayla Kwon.", "entities": [], "split": "train", "pair": 137, "source": "synthetic-role"}
+{"text": "The peak in this picture is Stonehenge.", "entities": [{"text": "Stonehenge", "start": 28, "end": 38, "label": "MOUNTAIN"}], "split": "train", "pair": 137, "source": "synthetic-role"}
+{"text": "Polina Koval climbed the north face of Bare Peak.", "entities": [{"text": "Bare Peak", "start": 39, "end": 48, "label": "MOUNTAIN"}], "split": "train", "pair": 138, "source": "synthetic-role"}
+{"text": "Polina Koval climbed the stairs at the lodge.", "entities": [], "split": "train", "pair": 138, "source": "synthetic-role"}
+{"text": "We met Hugo Petrenko at the foot of Te Hau Mountain.", "entities": [{"text": "Te Hau Mountain", "start": 36, "end": 51, "label": "MOUNTAIN"}], "split": "train", "pair": 139, "source": "synthetic-role"}
+{"text": "We met Hugo Petrenko at the foot of the stairs.", "entities": [], "split": "train", "pair": 139, "source": "synthetic-role"}
+{"text": "The route up Cerro Quillo Quillo was mapped by Beatriz.", "entities": [{"text": "Cerro Quillo Quillo", "start": 13, "end": 32, "label": "MOUNTAIN"}], "split": "train", "pair": 140, "source": "synthetic-role"}
+{"text": "Beatriz mapped the route up Cerro Quillo Quillo.", "entities": [{"text": "Cerro Quillo Quillo", "start": 28, "end": 47, "label": "MOUNTAIN"}], "split": "train", "pair": 140, "source": "synthetic-role"}
+{"text": "It was Miðaftanshnjúkur that Jun Costa climbed that summer.", "entities": [{"text": "Miðaftanshnjúkur", "start": 7, "end": 23, "label": "MOUNTAIN"}], "split": "train", "pair": 141, "source": "synthetic-role"}
+{"text": "It was Jun Costa who climbed Miðaftanshnjúkur that summer.", "entities": [{"text": "Miðaftanshnjúkur", "start": 29, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 141, "source": "synthetic-role"}
+{"text": "Our team climbed Caurapequeña with Kai Lee.", "entities": [{"text": "Caurapequeña", "start": 17, "end": 29, "label": "MOUNTAIN"}], "split": "train", "pair": 142, "source": "synthetic-role"}
+{"text": "Our team trained with Kai Lee.", "entities": [], "split": "train", "pair": 142, "source": "synthetic-role"}
+{"text": "At sunrise, Yana Ito stood on top of Cima di Precastello.", "entities": [{"text": "Cima di Precastello", "start": 37, "end": 56, "label": "MOUNTAIN"}], "split": "train", "pair": 143, "source": "synthetic-role"}
+{"text": "At sunrise, Yana Ito stood on top of the tower.", "entities": [], "split": "train", "pair": 143, "source": "synthetic-role"}
+{"text": "Bohdan Ito climbed Cerro Yana Orjo.", "entities": [{"text": "Cerro Yana Orjo", "start": 19, "end": 34, "label": "MOUNTAIN"}], "split": "train", "pair": 144, "source": "synthetic-role"}
+{"text": "Cerro Yana Orjo was climbed by Bohdan Ito.", "entities": [{"text": "Cerro Yana Orjo", "start": 0, "end": 15, "label": "MOUNTAIN"}], "split": "train", "pair": 144, "source": "synthetic-role"}
+{"text": "Roman Singh reached the summit of Uf da Flüe at dawn.", "entities": [{"text": "Uf da Flüe", "start": 34, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 145, "source": "synthetic-role"}
+{"text": "Roman Singh reached the village below the summit at dawn.", "entities": [], "split": "train", "pair": 145, "source": "synthetic-role"}
+{"text": "I saw Amir on the way up Hora Mahii.", "entities": [{"text": "Hora Mahii", "start": 25, "end": 35, "label": "MOUNTAIN"}], "split": "train", "pair": 146, "source": "synthetic-role"}
+{"text": "I saw Amir on the way up the trail.", "entities": [], "split": "train", "pair": 146, "source": "synthetic-role"}
+{"text": "After the storm, Kai Shevchenko descended Quisuarayloma.", "entities": [{"text": "Quisuarayloma", "start": 42, "end": 55, "label": "MOUNTAIN"}], "split": "train", "pair": 147, "source": "synthetic-role"}
+{"text": "After the storm, Kai Shevchenko descended the north ridge.", "entities": [], "split": "train", "pair": 147, "source": "synthetic-role"}
+{"text": "Oscar García led the first ascent of Hora Velyka Budyiovska.", "entities": [{"text": "Hora Velyka Budyiovska", "start": 37, "end": 59, "label": "MOUNTAIN"}], "split": "train", "pair": 148, "source": "synthetic-role"}
+{"text": "The first ascent of Hora Velyka Budyiovska was led by Oscar García.", "entities": [{"text": "Hora Velyka Budyiovska", "start": 20, "end": 42, "label": "MOUNTAIN"}], "split": "train", "pair": 148, "source": "synthetic-role"}
+{"text": "We photographed Gimmigelā from the valley.", "entities": [{"text": "Gimmigelā", "start": 16, "end": 25, "label": "MOUNTAIN"}], "split": "train", "pair": 149, "source": "synthetic-role"}
+{"text": "We photographed Mateo in the valley.", "entities": [], "split": "train", "pair": 149, "source": "synthetic-role"}
+{"text": "Hana Ali and I climbed Gora Roketa Mala last May.", "entities": [{"text": "Gora Roketa Mala", "start": 23, "end": 39, "label": "MOUNTAIN"}], "split": "train", "pair": 150, "source": "synthetic-role"}
+{"text": "Last May, Gora Roketa Mala was climbed by Hana Ali and me.", "entities": [{"text": "Gora Roketa Mala", "start": 10, "end": 26, "label": "MOUNTAIN"}], "split": "train", "pair": 150, "source": "synthetic-role"}
+{"text": "The guide introduced us to Kateryna near Cerro Capua.", "entities": [{"text": "Cerro Capua", "start": 41, "end": 52, "label": "MOUNTAIN"}], "split": "train", "pair": 151, "source": "synthetic-role"}
+{"text": "The guide introduced us to Kateryna near camp.", "entities": [], "split": "train", "pair": 151, "source": "synthetic-role"}
+{"text": "Did Juan Silva climb Gora Dikhtovets alone?", "entities": [{"text": "Gora Dikhtovets", "start": 21, "end": 36, "label": "MOUNTAIN"}], "split": "train", "pair": 152, "source": "synthetic-role"}
+{"text": "Was Gora Dikhtovets climbed by Juan Silva alone?", "entities": [{"text": "Gora Dikhtovets", "start": 4, "end": 19, "label": "MOUNTAIN"}], "split": "train", "pair": 152, "source": "synthetic-role"}
+{"text": "The climber in this picture is Oscar Horvat.", "entities": [], "split": "train", "pair": 153, "source": "synthetic-role"}
+{"text": "The peak in this picture is Sāhasār.", "entities": [{"text": "Sāhasār", "start": 28, "end": 35, "label": "MOUNTAIN"}], "split": "train", "pair": 153, "source": "synthetic-role"}
+{"text": "Mia Hassan climbed the north face of Gora Kshivy Verkh.", "entities": [{"text": "Gora Kshivy Verkh", "start": 37, "end": 54, "label": "MOUNTAIN"}], "split": "train", "pair": 154, "source": "synthetic-role"}
+{"text": "Mia Hassan climbed the stairs at the lodge.", "entities": [], "split": "train", "pair": 154, "source": "synthetic-role"}
+{"text": "We met Olga Schmidt at the foot of Gimmigela Chuli I.", "entities": [{"text": "Gimmigela Chuli I", "start": 35, "end": 52, "label": "MOUNTAIN"}], "split": "train", "pair": 155, "source": "synthetic-role"}
+{"text": "We met Olga Schmidt at the foot of the stairs.", "entities": [], "split": "train", "pair": 155, "source": "synthetic-role"}
+{"text": "The route up Cerro Mochadero Chico was mapped by Ayla Mateo Bondar.", "entities": [{"text": "Cerro Mochadero Chico", "start": 13, "end": 34, "label": "MOUNTAIN"}], "split": "train", "pair": 156, "source": "synthetic-role"}
+{"text": "Ayla Mateo Bondar mapped the route up Cerro Mochadero Chico.", "entities": [{"text": "Cerro Mochadero Chico", "start": 38, "end": 59, "label": "MOUNTAIN"}], "split": "train", "pair": 156, "source": "synthetic-role"}
+{"text": "It was Barron Peak that Hugo Müller climbed that summer.", "entities": [{"text": "Barron Peak", "start": 7, "end": 18, "label": "MOUNTAIN"}], "split": "train", "pair": 157, "source": "synthetic-role"}
+{"text": "It was Hugo Müller who climbed Barron Peak that summer.", "entities": [{"text": "Barron Peak", "start": 31, "end": 42, "label": "MOUNTAIN"}], "split": "train", "pair": 157, "source": "synthetic-role"}
+{"text": "Our team climbed Vorderes Sonnwend Joch with Kateryna Karim Torres.", "entities": [{"text": "Vorderes Sonnwend Joch", "start": 17, "end": 39, "label": "MOUNTAIN"}], "split": "train", "pair": 158, "source": "synthetic-role"}
+{"text": "Our team trained with Kateryna Karim Torres.", "entities": [], "split": "train", "pair": 158, "source": "synthetic-role"}
+{"text": "At sunrise, Hugo stood on top of Austurkróksfjall.", "entities": [{"text": "Austurkróksfjall", "start": 33, "end": 49, "label": "MOUNTAIN"}], "split": "train", "pair": 159, "source": "synthetic-role"}
+{"text": "At sunrise, Hugo stood on top of the tower.", "entities": [], "split": "train", "pair": 159, "source": "synthetic-role"}
+{"text": "The summit of Loser is covered in snow.", "entities": [{"text": "Loser", "start": 14, "end": 19, "label": "MOUNTAIN"}], "split": "train", "pair": 160, "source": "synthetic-role"}
+{"text": "The portrait of Loser is on the wall.", "entities": [], "split": "train", "pair": 160, "source": "synthetic-role"}
+{"text": "We took a photo of the peak called Kleines Marchent Horn.", "entities": [{"text": "Kleines Marchent Horn", "start": 35, "end": 56, "label": "MOUNTAIN"}], "split": "train", "pair": 161, "source": "synthetic-role"}
+{"text": "We took a photo of the guide called Kleines Marchent Horn.", "entities": [], "split": "train", "pair": 161, "source": "synthetic-role"}
+{"text": "Our destination was a mountain named Piz Uter.", "entities": [{"text": "Piz Uter", "start": 37, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 162, "source": "synthetic-role"}
+{"text": "Our guide was a climber named Piz Uter.", "entities": [], "split": "train", "pair": 162, "source": "synthetic-role"}
+{"text": "The village lies below the peak of Gora Chernyy Verkh.", "entities": [{"text": "Gora Chernyy Verkh", "start": 35, "end": 53, "label": "MOUNTAIN"}], "split": "train", "pair": 163, "source": "synthetic-role"}
+{"text": "The village elected Gora Chernyy Verkh as mayor.", "entities": [], "split": "train", "pair": 163, "source": "synthetic-role"}
+{"text": "The expedition reached the top of Hora Hropa.", "entities": [{"text": "Hora Hropa", "start": 34, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 164, "source": "synthetic-role"}
+{"text": "The expedition hired Hora Hropa as a guide.", "entities": [], "split": "train", "pair": 164, "source": "synthetic-role"}
+{"text": "Hora Kindrat was first climbed in June.", "entities": [{"text": "Hora Kindrat", "start": 0, "end": 12, "label": "MOUNTAIN"}], "split": "train", "pair": 165, "source": "synthetic-role"}
+{"text": "Hora Kindrat first climbed the ridge in June.", "entities": [], "split": "train", "pair": 165, "source": "synthetic-role"}
+{"text": "The team surveyed the slopes of Hólabyrða.", "entities": [{"text": "Hólabyrða", "start": 32, "end": 41, "label": "MOUNTAIN"}], "split": "train", "pair": 166, "source": "synthetic-role"}
+{"text": "The team interviewed Hólabyrða after the climb.", "entities": [], "split": "train", "pair": 166, "source": "synthetic-role"}
+{"text": "I sketched the outline of the mountain, Blyznytsya.", "entities": [{"text": "Blyznytsya", "start": 40, "end": 50, "label": "MOUNTAIN"}], "split": "train", "pair": 167, "source": "synthetic-role"}
+{"text": "I sketched the face of our guide, Blyznytsya.", "entities": [], "split": "train", "pair": 167, "source": "synthetic-role"}
+{"text": "The summit of Ojychura is covered in snow.", "entities": [{"text": "Ojychura", "start": 14, "end": 22, "label": "MOUNTAIN"}], "split": "train", "pair": 168, "source": "synthetic-role"}
+{"text": "The portrait of Ojychura is on the wall.", "entities": [], "split": "train", "pair": 168, "source": "synthetic-role"}
+{"text": "We took a photo of the peak called Flögukerling.", "entities": [{"text": "Flögukerling", "start": 35, "end": 47, "label": "MOUNTAIN"}], "split": "train", "pair": 169, "source": "synthetic-role"}
+{"text": "We took a photo of the guide called Flögukerling.", "entities": [], "split": "train", "pair": 169, "source": "synthetic-role"}
+{"text": "Our destination was a mountain named Wełykyj Wyżeń.", "entities": [{"text": "Wełykyj Wyżeń", "start": 37, "end": 50, "label": "MOUNTAIN"}], "split": "train", "pair": 170, "source": "synthetic-role"}
+{"text": "Our guide was a climber named Wełykyj Wyżeń.", "entities": [], "split": "train", "pair": 170, "source": "synthetic-role"}
+{"text": "The village lies below the peak of Cerro Negro.", "entities": [{"text": "Cerro Negro", "start": 35, "end": 46, "label": "MOUNTAIN"}], "split": "train", "pair": 171, "source": "synthetic-role"}
+{"text": "The village elected Cerro Negro as mayor.", "entities": [], "split": "train", "pair": 171, "source": "synthetic-role"}
+{"text": "The expedition reached the top of Þrælsfell.", "entities": [{"text": "Þrælsfell", "start": 34, "end": 43, "label": "MOUNTAIN"}], "split": "train", "pair": 172, "source": "synthetic-role"}
+{"text": "The expedition hired Þrælsfell as a guide.", "entities": [], "split": "train", "pair": 172, "source": "synthetic-role"}
+{"text": "Gora Shkeder was first climbed in June.", "entities": [{"text": "Gora Shkeder", "start": 0, "end": 12, "label": "MOUNTAIN"}], "split": "train", "pair": 173, "source": "synthetic-role"}
+{"text": "Gora Shkeder first climbed the ridge in June.", "entities": [], "split": "train", "pair": 173, "source": "synthetic-role"}
+{"text": "The team surveyed the slopes of Naya Kanga.", "entities": [{"text": "Naya Kanga", "start": 32, "end": 42, "label": "MOUNTAIN"}], "split": "train", "pair": 174, "source": "synthetic-role"}
+{"text": "The team interviewed Naya Kanga after the climb.", "entities": [], "split": "train", "pair": 174, "source": "synthetic-role"}
+{"text": "I sketched the outline of the mountain, Piz Fenga Pitschna.", "entities": [{"text": "Piz Fenga Pitschna", "start": 40, "end": 58, "label": "MOUNTAIN"}], "split": "train", "pair": 175, "source": "synthetic-role"}
+{"text": "I sketched the face of our guide, Piz Fenga Pitschna.", "entities": [], "split": "train", "pair": 175, "source": "synthetic-role"}
+{"text": "The summit of Saxton is covered in snow.", "entities": [{"text": "Saxton", "start": 14, "end": 20, "label": "MOUNTAIN"}], "split": "train", "pair": 176, "source": "synthetic-role"}
+{"text": "The portrait of Saxton is on the wall.", "entities": [], "split": "train", "pair": 176, "source": "synthetic-role"}
+{"text": "We took a photo of the peak called Pleisenspitze.", "entities": [{"text": "Pleisenspitze", "start": 35, "end": 48, "label": "MOUNTAIN"}], "split": "train", "pair": 177, "source": "synthetic-role"}
+{"text": "We took a photo of the guide called Pleisenspitze.", "entities": [], "split": "train", "pair": 177, "source": "synthetic-role"}
+{"text": "Our destination was a mountain named Mount Clerke.", "entities": [{"text": "Mount Clerke", "start": 37, "end": 49, "label": "MOUNTAIN"}], "split": "train", "pair": 178, "source": "synthetic-role"}
+{"text": "Our guide was a climber named Mount Clerke.", "entities": [], "split": "train", "pair": 178, "source": "synthetic-role"}
+{"text": "The village lies below the peak of Gora Ambara.", "entities": [{"text": "Gora Ambara", "start": 35, "end": 46, "label": "MOUNTAIN"}], "split": "train", "pair": 179, "source": "synthetic-role"}
+{"text": "The village elected Gora Ambara as mayor.", "entities": [], "split": "train", "pair": 179, "source": "synthetic-role"}
+{"text": "The expedition reached the top of Devil River Peak.", "entities": [{"text": "Devil River Peak", "start": 34, "end": 50, "label": "MOUNTAIN"}], "split": "train", "pair": 180, "source": "synthetic-role"}
+{"text": "The expedition hired Devil River Peak as a guide.", "entities": [], "split": "train", "pair": 180, "source": "synthetic-role"}
+{"text": "Gorinamkali was first climbed in June.", "entities": [{"text": "Gorinamkali", "start": 0, "end": 11, "label": "MOUNTAIN"}], "split": "train", "pair": 181, "source": "synthetic-role"}
+{"text": "Gorinamkali first climbed the ridge in June.", "entities": [], "split": "train", "pair": 181, "source": "synthetic-role"}
+{"text": "The team surveyed the slopes of Imula.", "entities": [{"text": "Imula", "start": 32, "end": 37, "label": "MOUNTAIN"}], "split": "train", "pair": 182, "source": "synthetic-role"}
+{"text": "The team interviewed Imula after the climb.", "entities": [], "split": "train", "pair": 182, "source": "synthetic-role"}
+{"text": "I sketched the outline of the mountain, Rossfallenspitz.", "entities": [{"text": "Rossfallenspitz", "start": 40, "end": 55, "label": "MOUNTAIN"}], "split": "train", "pair": 183, "source": "synthetic-role"}
+{"text": "I sketched the face of our guide, Rossfallenspitz.", "entities": [], "split": "train", "pair": 183, "source": "synthetic-role"}
+{"text": "The summit of Gora Ptysh is covered in snow.", "entities": [{"text": "Gora Ptysh", "start": 14, "end": 24, "label": "MOUNTAIN"}], "split": "train", "pair": 184, "source": "synthetic-role"}
+{"text": "The portrait of Gora Ptysh is on the wall.", "entities": [], "split": "train", "pair": 184, "source": "synthetic-role"}
+{"text": "We took a photo of the peak called Mta Bashiltau.", "entities": [{"text": "Mta Bashiltau", "start": 35, "end": 48, "label": "MOUNTAIN"}], "split": "train", "pair": 185, "source": "synthetic-role"}
+{"text": "We took a photo of the guide called Mta Bashiltau.", "entities": [], "split": "train", "pair": 185, "source": "synthetic-role"}
+{"text": "Our destination was a mountain named Titiroa.", "entities": [{"text": "Titiroa", "start": 37, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 186, "source": "synthetic-role"}
+{"text": "Our guide was a climber named Titiroa.", "entities": [], "split": "train", "pair": 186, "source": "synthetic-role"}
+{"text": "The village lies below the peak of Fil da Murtairac.", "entities": [{"text": "Fil da Murtairac", "start": 35, "end": 51, "label": "MOUNTAIN"}], "split": "train", "pair": 187, "source": "synthetic-role"}
+{"text": "The village elected Fil da Murtairac as mayor.", "entities": [], "split": "train", "pair": 187, "source": "synthetic-role"}
+{"text": "The expedition reached the top of Pizzo di Borgéno.", "entities": [{"text": "Pizzo di Borgéno", "start": 34, "end": 50, "label": "MOUNTAIN"}], "split": "train", "pair": 188, "source": "synthetic-role"}
+{"text": "The expedition hired Pizzo di Borgéno as a guide.", "entities": [], "split": "train", "pair": 188, "source": "synthetic-role"}
+{"text": "Großer Gamsstein was first climbed in June.", "entities": [{"text": "Großer Gamsstein", "start": 0, "end": 16, "label": "MOUNTAIN"}], "split": "train", "pair": 189, "source": "synthetic-role"}
+{"text": "Großer Gamsstein first climbed the ridge in June.", "entities": [], "split": "train", "pair": 189, "source": "synthetic-role"}
+{"text": "The team surveyed the slopes of Gora Karaty.", "entities": [{"text": "Gora Karaty", "start": 32, "end": 43, "label": "MOUNTAIN"}], "split": "train", "pair": 190, "source": "synthetic-role"}
+{"text": "The team interviewed Gora Karaty after the climb.", "entities": [], "split": "train", "pair": 190, "source": "synthetic-role"}
+{"text": "I sketched the outline of the mountain, Cerro Huamanjirca.", "entities": [{"text": "Cerro Huamanjirca", "start": 40, "end": 57, "label": "MOUNTAIN"}], "split": "train", "pair": 191, "source": "synthetic-role"}
+{"text": "I sketched the face of our guide, Cerro Huamanjirca.", "entities": [], "split": "train", "pair": 191, "source": "synthetic-role"}
+{"text": "The summit of Hnjótafjall is covered in snow.", "entities": [{"text": "Hnjótafjall", "start": 14, "end": 25, "label": "MOUNTAIN"}], "split": "train", "pair": 192, "source": "synthetic-role"}
+{"text": "The portrait of Hnjótafjall is on the wall.", "entities": [], "split": "train", "pair": 192, "source": "synthetic-role"}
+{"text": "We took a photo of the peak called Kunal Thumkā.", "entities": [{"text": "Kunal Thumkā", "start": 35, "end": 47, "label": "MOUNTAIN"}], "split": "train", "pair": 193, "source": "synthetic-role"}
+{"text": "We took a photo of the guide called Kunal Thumkā.", "entities": [], "split": "train", "pair": 193, "source": "synthetic-role"}
+{"text": "Our destination was a mountain named Cerro Campamento.", "entities": [{"text": "Cerro Campamento", "start": 37, "end": 53, "label": "MOUNTAIN"}], "split": "train", "pair": 194, "source": "synthetic-role"}
+{"text": "Our guide was a climber named Cerro Campamento.", "entities": [], "split": "train", "pair": 194, "source": "synthetic-role"}
+{"text": "The village lies below the peak of Mittel Allalin.", "entities": [{"text": "Mittel Allalin", "start": 35, "end": 49, "label": "MOUNTAIN"}], "split": "train", "pair": 195, "source": "synthetic-role"}
+{"text": "The village elected Mittel Allalin as mayor.", "entities": [], "split": "train", "pair": 195, "source": "synthetic-role"}
+{"text": "The expedition reached the top of Cerro Sombreadora.", "entities": [{"text": "Cerro Sombreadora", "start": 34, "end": 51, "label": "MOUNTAIN"}], "split": "train", "pair": 196, "source": "synthetic-role"}
+{"text": "The expedition hired Cerro Sombreadora as a guide.", "entities": [], "split": "train", "pair": 196, "source": "synthetic-role"}
+{"text": "Mont Cauille was first climbed in June.", "entities": [{"text": "Mont Cauille", "start": 0, "end": 12, "label": "MOUNTAIN"}], "split": "train", "pair": 197, "source": "synthetic-role"}
+{"text": "Mont Cauille first climbed the ridge in June.", "entities": [], "split": "train", "pair": 197, "source": "synthetic-role"}
+{"text": "The team surveyed the slopes of Mount Radiant.", "entities": [{"text": "Mount Radiant", "start": 32, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 198, "source": "synthetic-role"}
+{"text": "The team interviewed Mount Radiant after the climb.", "entities": [], "split": "train", "pair": 198, "source": "synthetic-role"}
+{"text": "I sketched the outline of the mountain, Unter Gabelhorn.", "entities": [{"text": "Unter Gabelhorn", "start": 40, "end": 55, "label": "MOUNTAIN"}], "split": "train", "pair": 199, "source": "synthetic-role"}
+{"text": "I sketched the face of our guide, Unter Gabelhorn.", "entities": [], "split": "train", "pair": 199, "source": "synthetic-role"}
+{"text": "The summit of Mta Didi Skhanachi is covered in snow.", "entities": [{"text": "Mta Didi Skhanachi", "start": 14, "end": 32, "label": "MOUNTAIN"}], "split": "train", "pair": 200, "source": "synthetic-role"}
+{"text": "The portrait of Mta Didi Skhanachi is on the wall.", "entities": [], "split": "train", "pair": 200, "source": "synthetic-role"}
+{"text": "We took a photo of the peak called Gora Vysokiy Gorb.", "entities": [{"text": "Gora Vysokiy Gorb", "start": 35, "end": 52, "label": "MOUNTAIN"}], "split": "train", "pair": 201, "source": "synthetic-role"}
+{"text": "We took a photo of the guide called Gora Vysokiy Gorb.", "entities": [], "split": "train", "pair": 201, "source": "synthetic-role"}
+{"text": "Our destination was a mountain named Langerkopf.", "entities": [{"text": "Langerkopf", "start": 37, "end": 47, "label": "MOUNTAIN"}], "split": "train", "pair": 202, "source": "synthetic-role"}
+{"text": "Our guide was a climber named Langerkopf.", "entities": [], "split": "train", "pair": 202, "source": "synthetic-role"}
+{"text": "The village lies below the peak of Stafnstungnafjall.", "entities": [{"text": "Stafnstungnafjall", "start": 35, "end": 52, "label": "MOUNTAIN"}], "split": "train", "pair": 203, "source": "synthetic-role"}
+{"text": "The village elected Stafnstungnafjall as mayor.", "entities": [], "split": "train", "pair": 203, "source": "synthetic-role"}
+{"text": "The expedition reached the top of Cerro Jacura.", "entities": [{"text": "Cerro Jacura", "start": 34, "end": 46, "label": "MOUNTAIN"}], "split": "train", "pair": 204, "source": "synthetic-role"}
+{"text": "The expedition hired Cerro Jacura as a guide.", "entities": [], "split": "train", "pair": 204, "source": "synthetic-role"}
+{"text": "Mount Northumberland was first climbed in June.", "entities": [{"text": "Mount Northumberland", "start": 0, "end": 20, "label": "MOUNTAIN"}], "split": "train", "pair": 205, "source": "synthetic-role"}
+{"text": "Mount Northumberland first climbed the ridge in June.", "entities": [], "split": "train", "pair": 205, "source": "synthetic-role"}
+{"text": "The team surveyed the slopes of Tilicho Peak.", "entities": [{"text": "Tilicho Peak", "start": 32, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 206, "source": "synthetic-role"}
+{"text": "The team interviewed Tilicho Peak after the climb.", "entities": [], "split": "train", "pair": 206, "source": "synthetic-role"}
+{"text": "I sketched the outline of the mountain, Mount Smith.", "entities": [{"text": "Mount Smith", "start": 40, "end": 51, "label": "MOUNTAIN"}], "split": "train", "pair": 207, "source": "synthetic-role"}
+{"text": "I sketched the face of our guide, Mount Smith.", "entities": [], "split": "train", "pair": 207, "source": "synthetic-role"}
+{"text": "The summit of Franz Josefs Höhe is covered in snow.", "entities": [{"text": "Franz Josefs Höhe", "start": 14, "end": 31, "label": "MOUNTAIN"}], "split": "train", "pair": 208, "source": "synthetic-role"}
+{"text": "The portrait of Franz Josefs Höhe is on the wall.", "entities": [], "split": "train", "pair": 208, "source": "synthetic-role"}
+{"text": "We took a photo of the peak called Holzjihorn.", "entities": [{"text": "Holzjihorn", "start": 35, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 209, "source": "synthetic-role"}
+{"text": "We took a photo of the guide called Holzjihorn.", "entities": [], "split": "train", "pair": 209, "source": "synthetic-role"}
+{"text": "Our destination was a mountain named Flanagan.", "entities": [{"text": "Flanagan", "start": 37, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 210, "source": "synthetic-role"}
+{"text": "Our guide was a climber named Flanagan.", "entities": [], "split": "train", "pair": 210, "source": "synthetic-role"}
+{"text": "The village lies below the peak of Mount Sunday.", "entities": [{"text": "Mount Sunday", "start": 35, "end": 47, "label": "MOUNTAIN"}], "split": "train", "pair": 211, "source": "synthetic-role"}
+{"text": "The village elected Mount Sunday as mayor.", "entities": [], "split": "train", "pair": 211, "source": "synthetic-role"}
+{"text": "The expedition reached the top of Füssener Jöchl.", "entities": [{"text": "Füssener Jöchl", "start": 34, "end": 48, "label": "MOUNTAIN"}], "split": "train", "pair": 212, "source": "synthetic-role"}
+{"text": "The expedition hired Füssener Jöchl as a guide.", "entities": [], "split": "train", "pair": 212, "source": "synthetic-role"}
+{"text": "Bichler Halt was first climbed in June.", "entities": [{"text": "Bichler Halt", "start": 0, "end": 12, "label": "MOUNTAIN"}], "split": "train", "pair": 213, "source": "synthetic-role"}
+{"text": "Bichler Halt first climbed the ridge in June.", "entities": [], "split": "train", "pair": 213, "source": "synthetic-role"}
+{"text": "The team surveyed the slopes of Gora Zuruld.", "entities": [{"text": "Gora Zuruld", "start": 32, "end": 43, "label": "MOUNTAIN"}], "split": "train", "pair": 214, "source": "synthetic-role"}
+{"text": "The team interviewed Gora Zuruld after the climb.", "entities": [], "split": "train", "pair": 214, "source": "synthetic-role"}
+{"text": "I sketched the outline of the mountain, Pizzo del Piatto.", "entities": [{"text": "Pizzo del Piatto", "start": 40, "end": 56, "label": "MOUNTAIN"}], "split": "train", "pair": 215, "source": "synthetic-role"}
+{"text": "I sketched the face of our guide, Pizzo del Piatto.", "entities": [], "split": "train", "pair": 215, "source": "synthetic-role"}
+{"text": "The summit of Hirschkopf is covered in snow.", "entities": [{"text": "Hirschkopf", "start": 14, "end": 24, "label": "MOUNTAIN"}], "split": "train", "pair": 216, "source": "synthetic-role"}
+{"text": "The portrait of Hirschkopf is on the wall.", "entities": [], "split": "train", "pair": 216, "source": "synthetic-role"}
+{"text": "We took a photo of the peak called Putā Himāl.", "entities": [{"text": "Putā Himāl", "start": 35, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 217, "source": "synthetic-role"}
+{"text": "We took a photo of the guide called Putā Himāl.", "entities": [], "split": "train", "pair": 217, "source": "synthetic-role"}
+{"text": "Our destination was a mountain named La Forteresse.", "entities": [{"text": "La Forteresse", "start": 37, "end": 50, "label": "MOUNTAIN"}], "split": "train", "pair": 218, "source": "synthetic-role"}
+{"text": "Our guide was a climber named La Forteresse.", "entities": [], "split": "train", "pair": 218, "source": "synthetic-role"}
+{"text": "The village lies below the peak of Lomacunini.", "entities": [{"text": "Lomacunini", "start": 35, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 219, "source": "synthetic-role"}
+{"text": "The village elected Lomacunini as mayor.", "entities": [], "split": "train", "pair": 219, "source": "synthetic-role"}
+{"text": "The expedition reached the top of Roti Steine.", "entities": [{"text": "Roti Steine", "start": 34, "end": 45, "label": "MOUNTAIN"}], "split": "train", "pair": 220, "source": "synthetic-role"}
+{"text": "The expedition hired Roti Steine as a guide.", "entities": [], "split": "train", "pair": 220, "source": "synthetic-role"}
+{"text": "Búrfell was first climbed in June.", "entities": [{"text": "Búrfell", "start": 0, "end": 7, "label": "MOUNTAIN"}], "split": "train", "pair": 221, "source": "synthetic-role"}
+{"text": "Búrfell first climbed the ridge in June.", "entities": [], "split": "train", "pair": 221, "source": "synthetic-role"}
+{"text": "The team surveyed the slopes of Parseier Spitze.", "entities": [{"text": "Parseier Spitze", "start": 32, "end": 47, "label": "MOUNTAIN"}], "split": "train", "pair": 222, "source": "synthetic-role"}
+{"text": "The team interviewed Parseier Spitze after the climb.", "entities": [], "split": "train", "pair": 222, "source": "synthetic-role"}
+{"text": "I sketched the outline of the mountain, Panepane.", "entities": [{"text": "Panepane", "start": 40, "end": 48, "label": "MOUNTAIN"}], "split": "train", "pair": 223, "source": "synthetic-role"}
+{"text": "I sketched the face of our guide, Panepane.", "entities": [], "split": "train", "pair": 223, "source": "synthetic-role"}
+{"text": "The summit of Hora Hostra Hora is covered in snow.", "entities": [{"text": "Hora Hostra Hora", "start": 14, "end": 30, "label": "MOUNTAIN"}], "split": "train", "pair": 224, "source": "synthetic-role"}
+{"text": "The portrait of Hora Hostra Hora is on the wall.", "entities": [], "split": "train", "pair": 224, "source": "synthetic-role"}
+{"text": "We took a photo of the peak called Mount Saint Cuthbert.", "entities": [{"text": "Mount Saint Cuthbert", "start": 35, "end": 55, "label": "MOUNTAIN"}], "split": "train", "pair": 225, "source": "synthetic-role"}
+{"text": "We took a photo of the guide called Mount Saint Cuthbert.", "entities": [], "split": "train", "pair": 225, "source": "synthetic-role"}
+{"text": "Our destination was a mountain named Te Heu Heu.", "entities": [{"text": "Te Heu Heu", "start": 37, "end": 47, "label": "MOUNTAIN"}], "split": "train", "pair": 226, "source": "synthetic-role"}
+{"text": "Our guide was a climber named Te Heu Heu.", "entities": [], "split": "train", "pair": 226, "source": "synthetic-role"}
+{"text": "The village lies below the peak of Gora Kicherana.", "entities": [{"text": "Gora Kicherana", "start": 35, "end": 49, "label": "MOUNTAIN"}], "split": "train", "pair": 227, "source": "synthetic-role"}
+{"text": "The village elected Gora Kicherana as mayor.", "entities": [], "split": "train", "pair": 227, "source": "synthetic-role"}
+{"text": "The expedition reached the top of Sāmdāplo.", "entities": [{"text": "Sāmdāplo", "start": 34, "end": 42, "label": "MOUNTAIN"}], "split": "train", "pair": 228, "source": "synthetic-role"}
+{"text": "The expedition hired Sāmdāplo as a guide.", "entities": [], "split": "train", "pair": 228, "source": "synthetic-role"}
+{"text": "Jhyārko Dhilā Lek was first climbed in June.", "entities": [{"text": "Jhyārko Dhilā Lek", "start": 0, "end": 17, "label": "MOUNTAIN"}], "split": "train", "pair": 229, "source": "synthetic-role"}
+{"text": "Jhyārko Dhilā Lek first climbed the ridge in June.", "entities": [], "split": "train", "pair": 229, "source": "synthetic-role"}
+{"text": "The team surveyed the slopes of Piz di Agnon.", "entities": [{"text": "Piz di Agnon", "start": 32, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 230, "source": "synthetic-role"}
+{"text": "The team interviewed Piz di Agnon after the climb.", "entities": [], "split": "train", "pair": 230, "source": "synthetic-role"}
+{"text": "I sketched the outline of the mountain, Parenky.", "entities": [{"text": "Parenky", "start": 40, "end": 47, "label": "MOUNTAIN"}], "split": "train", "pair": 231, "source": "synthetic-role"}
+{"text": "I sketched the face of our guide, Parenky.", "entities": [], "split": "train", "pair": 231, "source": "synthetic-role"}
+{"text": "The summit of Taccmara is covered in snow.", "entities": [{"text": "Taccmara", "start": 14, "end": 22, "label": "MOUNTAIN"}], "split": "train", "pair": 232, "source": "synthetic-role"}
+{"text": "The portrait of Taccmara is on the wall.", "entities": [], "split": "train", "pair": 232, "source": "synthetic-role"}
+{"text": "We took a photo of the peak called Chinchay.", "entities": [{"text": "Chinchay", "start": 35, "end": 43, "label": "MOUNTAIN"}], "split": "train", "pair": 233, "source": "synthetic-role"}
+{"text": "We took a photo of the guide called Chinchay.", "entities": [], "split": "train", "pair": 233, "source": "synthetic-role"}
+{"text": "Our destination was a mountain named Chapeau de Napoleon.", "entities": [{"text": "Chapeau de Napoleon", "start": 37, "end": 56, "label": "MOUNTAIN"}], "split": "train", "pair": 234, "source": "synthetic-role"}
+{"text": "Our guide was a climber named Chapeau de Napoleon.", "entities": [], "split": "train", "pair": 234, "source": "synthetic-role"}
+{"text": "The village lies below the peak of Háalda.", "entities": [{"text": "Háalda", "start": 35, "end": 41, "label": "MOUNTAIN"}], "split": "train", "pair": 235, "source": "synthetic-role"}
+{"text": "The village elected Háalda as mayor.", "entities": [], "split": "train", "pair": 235, "source": "synthetic-role"}
+{"text": "The expedition reached the top of Chikiani.", "entities": [{"text": "Chikiani", "start": 34, "end": 42, "label": "MOUNTAIN"}], "split": "train", "pair": 236, "source": "synthetic-role"}
+{"text": "The expedition hired Chikiani as a guide.", "entities": [], "split": "train", "pair": 236, "source": "synthetic-role"}
+{"text": "Hora Yasynivka was first climbed in June.", "entities": [{"text": "Hora Yasynivka", "start": 0, "end": 14, "label": "MOUNTAIN"}], "split": "train", "pair": 237, "source": "synthetic-role"}
+{"text": "Hora Yasynivka first climbed the ridge in June.", "entities": [], "split": "train", "pair": 237, "source": "synthetic-role"}
+{"text": "The team surveyed the slopes of Dhajjā Hālnā.", "entities": [{"text": "Dhajjā Hālnā", "start": 32, "end": 44, "label": "MOUNTAIN"}], "split": "train", "pair": 238, "source": "synthetic-role"}
+{"text": "The team interviewed Dhajjā Hālnā after the climb.", "entities": [], "split": "train", "pair": 238, "source": "synthetic-role"}
+{"text": "I sketched the outline of the mountain, Hora Chorna.", "entities": [{"text": "Hora Chorna", "start": 40, "end": 51, "label": "MOUNTAIN"}], "split": "train", "pair": 239, "source": "synthetic-role"}
+{"text": "I sketched the face of our guide, Hora Chorna.", "entities": [], "split": "train", "pair": 239, "source": "synthetic-role"}

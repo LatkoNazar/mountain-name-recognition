@@ -1,0 +1,314 @@
+[
+  {
+    "tokens": [
+      "The",
+      "Etna",
+      "volcano",
+      "erupted",
+      "again",
+      "."
+    ],
+    "gold": [
+      [
+        1,
+        2
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "tokens": [
+      "From",
+      "Hoverla",
+      "we",
+      "could",
+      "see",
+      "Svidovets",
+      "."
+    ],
+    "gold": [
+      [
+        1,
+        2
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "predicted": [
+      [
+        5,
+        6
+      ]
+    ]
+  },
+  {
+    "tokens": [
+      "The",
+      "climb",
+      "to",
+      "Moloda",
+      "Hora",
+      "took",
+      "more",
+      "than",
+      "three",
+      "hours",
+      "."
+    ],
+    "gold": [
+      [
+        3,
+        5
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "tokens": [
+      "We",
+      "could",
+      "see",
+      "the",
+      "Caucasus",
+      "range",
+      "from",
+      "afar",
+      "."
+    ],
+    "gold": [
+      [
+        4,
+        5
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "tokens": [
+      "On",
+      "Chornohora",
+      "grow",
+      "many",
+      "Carpathian",
+      "plants",
+      "."
+    ],
+    "gold": [
+      [
+        1,
+        2
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "tokens": [
+      "Tourists",
+      "admired",
+      "the",
+      "view",
+      "from",
+      "Marmarosh",
+      "."
+    ],
+    "gold": [
+      [
+        5,
+        6
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "tokens": [
+      "Mount",
+      "Nanga",
+      "Parbat",
+      "is",
+      "called",
+      "the",
+      "Killer",
+      "Mountain",
+      "."
+    ],
+    "gold": [
+      [
+        0,
+        3
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        3
+      ],
+      [
+        6,
+        8
+      ]
+    ]
+  },
+  {
+    "tokens": [
+      "In",
+      "the",
+      "Hindu",
+      "Kush",
+      "they",
+      "camped",
+      "for",
+      "a",
+      "week",
+      "."
+    ],
+    "gold": [
+      [
+        2,
+        4
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "tokens": [
+      "The",
+      "Cascade",
+      "Range",
+      "extends",
+      "from",
+      "British",
+      "Columbia",
+      "to",
+      "California",
+      "."
+    ],
+    "gold": [
+      [
+        1,
+        3
+      ]
+    ],
+    "predicted": [
+      [
+        1,
+        3
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        8,
+        9
+      ]
+    ]
+  },
+  {
+    "tokens": [
+      "The",
+      "Taurus",
+      "Mountains",
+      "stretch",
+      "across",
+      "southern",
+      "Turkey",
+      "."
+    ],
+    "gold": [
+      [
+        1,
+        3
+      ]
+    ],
+    "predicted": [
+      [
+        1,
+        3
+      ],
+      [
+        6,
+        7
+      ]
+    ]
+  },
+  {
+    "tokens": [
+      "Picnics",
+      "in",
+      "the",
+      "park",
+      "are",
+      "a",
+      "favorite",
+      "weekend",
+      "activity",
+      "."
+    ],
+    "gold": [],
+    "predicted": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "tokens": [
+      "Mount",
+      "McKinley",
+      ",",
+      "officially",
+      "known",
+      "as",
+      "Denali",
+      ",",
+      "is",
+      "the",
+      "highest",
+      "peak",
+      "in",
+      "North",
+      "America",
+      "."
+    ],
+    "gold": [
+      [
+        6,
+        7
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        2
+      ],
+      [
+        6,
+        7
+      ]
+    ]
+  },
+  {
+    "tokens": [
+      "The",
+      "Columbia",
+      "Icefield",
+      "is",
+      "located",
+      "in",
+      "the",
+      "Canadian",
+      "Rockies",
+      "."
+    ],
+    "gold": [
+      [
+        1,
+        3
+      ]
+    ],
+    "predicted": []
+  }
+]
