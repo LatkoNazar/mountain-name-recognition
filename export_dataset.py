@@ -143,15 +143,25 @@ def build(out):
         for r, pair in zip(rows, annotated_examples({}, rows), strict=True):
             add(split, f, r, pair, -1, [])
     assert list(map(len, parts.values())) == [10000, 926, 198, 180]
-    for name, rows in parts.items():
-        (out / (name + ".jsonl")).write_text(
-            "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows)
-        )
+    with (out / "mountain-ner.jsonl").open("w", encoding="utf-8") as stream:
+        for name, rows in parts.items():
+            for r in rows:
+                stream.write(
+                    json.dumps({"split": name, **r}, ensure_ascii=False) + "\n"
+                )
     verify(out)
 
 
 def verify(out):
-    rows = records(out / "train.jsonl") + records(out / "augmentation.jsonl")
+    from collections import Counter
+
+    rows = records(out / "mountain-ner.jsonl")
+    assert Counter(r["split"] for r in rows) == dict(
+        train=10000, augmentation=926, validation=198, supplementary=180
+    )
+    assert all(
+        bool(r["epochs"]) == (r["split"] in {"train", "augmentation"}) for r in rows
+    )
     with (D / "epoch_inputs.csv").open() as fp:
         checks = [r for r in csv.DictReader(fp) if r["dose"] == "0"]
     assert len(checks) == 4

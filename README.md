@@ -6,6 +6,8 @@ Ettin 68M extracts peaks and mountain ranges from English sentences. Each result
 
 [Paper](research/dose_v1/paper.md) · [Dataset](https://huggingface.co/datasets/LatkoNazar/mountain-name-recognition) · [Reproduction](research/final/README.md)
 
+All 11,304 sentences are in [one JSONL file](https://huggingface.co/datasets/LatkoNazar/mountain-name-recognition/resolve/main/data/mountain-ner.jsonl?download=true). The `split` column identifies each row’s purpose. Filter by `epochs` to recover the original training schedule. Run `python export_dataset.py out` to rebuild the file and check all four epoch hashes.
+
 ## Train and run
 
 Use Python 3.12. Training downloads the pinned Ettin base encoder and builds 10,000 sentences from the repository. Epochs 1 and 3 replace 827 sentences with variants. Weights are written to `models/ettin-voice-17/`. The video below shows the earlier CRF.

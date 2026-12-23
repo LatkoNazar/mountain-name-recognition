@@ -6,6 +6,8 @@ Ettin 68M знаходить назви вершин і хребтів в анг
 
 [Пейпер](research/dose_v1/paper.md) · [Датасет](https://huggingface.co/datasets/LatkoNazar/mountain-name-recognition) · [Відтворення](research/final/README.md)
 
+Усі 11 304 речення доступні [одним файлом JSONL](https://huggingface.co/datasets/LatkoNazar/mountain-name-recognition/resolve/main/data/mountain-ner.jsonl?download=true). Колонка `split` зберігає призначення рядка, а `epochs` визначає, у яких епохах він бере участь. Команда `python export_dataset.py out` відтворює файл і перевіряє контрольні суми чотирьох епох.
+
 ## Тренування
 
 Встанови Python 3.12. Перший запуск завантажить базовий Ettin. Скрипт збере 10 000 речень із файлів репозиторію та підставить варіанти для 827 речень у першій і третій епохах. Ваги збережуться в `models/ettin-voice-17/`. Відео нижче показує попередню CRF.
