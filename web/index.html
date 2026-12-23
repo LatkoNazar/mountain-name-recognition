@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mountain name recognition · Nazar Latko</title><link rel="stylesheet" href="style.css">
+<header><span>NAZAR LATKO &nbsp; / &nbsp; NLP</span><a href="https://github.com/LatkoNazar/mountain-name-recognition">Source &amp; study ↗</a></header>
+<h1>Mountain name recognition</h1>
+<p>Find peaks and ranges in English text. A compact sequence model runs in your browser. Your text stays on this device.</p>
+<label class="label" for="input">01 &nbsp; / &nbsp; ENGLISH TEXT</label>
+<textarea id="input" rows="3" maxlength="4000" spellcheck="false">We climbed Mount Everest and Mont Blanc.</textarea>
+<div class="bar"><button id="example">Next example →</button><button id="clear">Clear</button></div>
+<section><div class="bar"><span class="label">02 &nbsp; / &nbsp; PREDICTIONS</span><output id="count"></output></div>
+<div id="tagged"></div><details open><summary>Character offsets · end excluded</summary><pre id="result"></pre></details></section>
+<small>The model can miss unfamiliar names or confuse place names. Offsets count Unicode code points. Browser casing rules can differ from Python outside English.</small>
+<footer><span>CRF &nbsp; / &nbsp; BIO TAGGING</span><a href="https://github.com/LatkoNazar/mountain-name-recognition/blob/master/docs/report.pdf">Evaluation report ↗</a></footer>
+<script src="weights.js"></script><script src="decode.js"></script><script>
+const get=id=>document.getElementById(id), input=get('input');
+const examples=[input.value,'The Etna volcano erupted again.','We climbed Hoverla.','I read a book.'];
+let index=0;
+function run(){
+ const items=decode(input.value), chars=[...input.value], box=get('tagged');
+ box.replaceChildren();
+ let cursor=0;
+ for(const item of items){
+  const span=document.createElement('mark');span.textContent=item.text;
+  box.append(chars.slice(cursor,item.start).join(''),span);cursor=item.end;
+ }
+ box.append(chars.slice(cursor).join(''));
+ get('count').textContent=items.length+(items.length===1?' entity':' entities');
+ get('result').textContent=JSON.stringify(items,null,2);
+}
+input.oninput=run;
+get('clear').onclick=()=>{input.value='';run();input.focus()};
+get('example').onclick=()=>{input.value=examples[++index%examples.length];run()};
+run();
+</script></html>
