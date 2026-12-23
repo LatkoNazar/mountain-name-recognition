@@ -1,0 +1,9 @@
+-r requirements.txt
+datasets==4.3.0
+transformers==4.57.1
+scikit-learn
+torch>=2.6
+accelerate
+evaluate
+seqeval
+matplotlib

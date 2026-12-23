@@ -34,3 +34,4 @@ data/processed/my_tokenized_ner_dataset/
 # OS
 .DS_Store
 Thumbs.db
+.venv-check/
