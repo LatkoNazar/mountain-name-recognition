@@ -6,9 +6,9 @@
 
 [Підготовка даних](notebooks/dataset.ipynb) · [Приклад прогнозу](notebooks/demo.ipynb) · [Ваги](models/mountain.crfsuite) · [Звіт PDF](docs/report.pdf)
 
-[Завантажити MP4](https://raw.githubusercontent.com/LatkoNazar/mountain-name-recognition/master/demo/mountain-name-recognition.mp4) · 15 с · 1920 × 1080 · 30 кадрів/с · без звуку
+[Завантажити MP4](https://raw.githubusercontent.com/LatkoNazar/mountain-name-recognition/master/demo/mountain-name-recognition.mp4?v=dark1) · 15 с · 1920 × 1080 · 30 кадрів/с · без звуку
 
-https://github.com/user-attachments/assets/e83695ca-4827-4413-bda5-2424daf1665c
+https://github.com/user-attachments/assets/68978d39-560e-40e2-9f77-a069df444e53
 
 ## Що виміряли
 

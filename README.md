@@ -6,9 +6,9 @@ Find peaks and mountain ranges in English text. The model returns each mention a
 
 [Demo notebook](notebooks/demo.ipynb) · [Evaluation and next experiments (PDF)](docs/report.pdf) · [Weights](models/mountain.crfsuite)
 
-[Download MP4](https://raw.githubusercontent.com/LatkoNazar/mountain-name-recognition/master/demo/mountain-name-recognition.mp4) · 15 seconds · 1920 × 1080 · 30 FPS · silent
+[Download MP4](https://raw.githubusercontent.com/LatkoNazar/mountain-name-recognition/master/demo/mountain-name-recognition.mp4?v=dark1) · 15 seconds · 1920 × 1080 · 30 FPS · silent
 
-https://github.com/user-attachments/assets/e83695ca-4827-4413-bda5-2424daf1665c
+https://github.com/user-attachments/assets/68978d39-560e-40e2-9f77-a069df444e53
 
 ## How well does it generalize?
 
