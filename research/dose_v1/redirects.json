@@ -1,9 +1,0 @@
-[
-  {
-    "test": "natural",
-    "test_url": "https://en.wikivoyage.org/wiki/Mount_Kilimanjaro",
-    "train": "articles",
-    "train_url": "https://en.wikivoyage.org/wiki/Kilimanjaro_National_Park",
-    "revision": "5344350"
-  }
-]

@@ -1,174 +1,97 @@
-"""Rebuild the compact model and its entity-level test report."""
+"""Reproduce the four-epoch Ettin 68M fine-tune."""
 
-import json, hashlib, re
-from collections import Counter
-import pycrfsuite
-from inference import features, spans, MODEL, ROOT, TOKEN
+import argparse
+import json
+import random
+import time
+from pathlib import Path
 
+import torch
+from transformers import (
+    AutoModelForTokenClassification,
+    AutoTokenizer,
+    get_linear_schedule_with_warmup,
+)
 
-def corpus():
-    seen = {}
-    stats = Counter()
-    for file in ["raw/generated.txt", "processed/converted_train.txt"]:
-        data = (ROOT / "data" / file).read_text(encoding="utf-8-sig")
-        for block in re.split(r"\n\s*\n", data.strip()):
-            words, tags = [], []
-            for line in block.splitlines():
-                word, label = line.rsplit(None, 1)
-                if label not in ("O", "B-MOUNTAIN", "I-MOUNTAIN"):
-                    raise ValueError(line)
-                for i, token in enumerate(TOKEN.findall(word)):
-                    words.append(token)
-                    tags.append("I-MOUNTAIN" if i and label.startswith("B") else label)
-            key = " ".join(words).casefold()
-            stats["input"] += 1
-            if key in seen:
-                stats["duplicates"] += 1
-                if tags != seen[key][1]:
-                    stats["conflicts"] += 1
-                continue
-            seen[key] = (words, tags)
-    return seen, dict(stats)
+from src.bio import LABELS, MODEL
+from src.data import epoch, load
+from src.encoder import DEVICE, batches, encode
+
+SOURCE = "jhu-clsp/ettin-encoder-68m"
+REV = "ac19ae4bc51093b31c475665ac872a936d056cc2"
 
 
-def partition(key):
-    return (
-        "test"
-        if int(hashlib.sha256(key.encode()).hexdigest(), 16) % 5 == 0
-        else "train"
+def train(source, seed, out, bs=32):
+    epochs = 4
+    rows = load()
+    inputs = [epoch(rows, i) for i in range(1, 5)]
+    random.seed(seed)
+    torch.manual_seed(seed)
+    torch.set_num_threads(4)
+    opts = {"revision": REV} if source == SOURCE else {}
+    tok = AutoTokenizer.from_pretrained(source, add_prefix_space=True, **opts)
+    model = AutoModelForTokenClassification.from_pretrained(
+        source,
+        num_labels=3,
+        id2label=dict(enumerate(LABELS)),
+        label2id={v: i for i, v in enumerate(LABELS)},
+        attn_implementation="sdpa",
+        reference_compile=False,
+        **opts,
+    ).to(DEVICE)
+    encoded = encode(tok, inputs[1])
+    steps = (len(encoded) + bs - 1) // bs * epochs
+    optimizer = torch.optim.AdamW(
+        model.parameters(), lr=5e-5, weight_decay=0.01, fused=DEVICE == "cuda"
     )
-
-
-def names(words, tags):
-    return {" ".join(words[a:b]).casefold() for a, b in spans(tags)}
-
-
-def extra_training(data):
-    rows = (ROOT / "data/processed/extra_train.jsonl").read_text().splitlines()
-    yield from annotated_examples(data, map(json.loads, rows))
-
-
-def annotated_examples(data, rows):
-    seen = set(data)
-    for row in rows:
-        text = row["text"]
-        tokens = list(TOKEN.finditer(text))
-        words = [m.group() for m in tokens]
-        key = " ".join(words).casefold()
-        if key in seen:
-            raise ValueError(f"Duplicate training example: {text}")
-        seen.add(key)
-        tags = ["O"] * len(words)
-        for entity in row["entities"]:
-            a, b = entity["start"], entity["end"]
-            i = next(j for j, m in enumerate(tokens) if m.start() == a)
-            stop = next(j + 1 for j, m in enumerate(tokens) if m.end() == b)
-            if (
-                entity["label"] != "MOUNTAIN"
-                or text[a:b] != entity["text"]
-                or stop <= i
-                or any(t != "O" for t in tags[i:stop])
-            ):
-                raise ValueError(text)
-            tags[i:stop] = ["B-MOUNTAIN"] + ["I-MOUNTAIN"] * (stop - i - 1)
-        yield words, tags
-
-
-def train(augmented=False, natural=False):
-    augmented = augmented or natural
-    prefix = "augmented_" if augmented else ""
-    if natural:
-        prefix = "natural_"
-    model = MODEL.with_name(prefix + MODEL.name)
-    data, stats = corpus()
-    trainer = pycrfsuite.Trainer(verbose=False)
-    vocab = set()
-    for key, (words, tags) in data.items():
-        if partition(key) == "train":
-            trainer.append(features(words), tags)
-            vocab.update(names(words, tags))
-    extra = 0
-    if augmented:
-        for words, tags in extra_training(data):
-            trainer.append(features(words), tags)
-            vocab.update(names(words, tags))
-            extra += 1
-        stats["synthetic_added"] = extra
-        stats["input"] += extra
-    if natural:
-        rows = [
-            json.loads(line)
-            for line in (ROOT / "data/processed/natural.jsonl").read_text().splitlines()
-        ]
-        stats["natural_added"] = 0
-        for words, tags in annotated_examples(
-            data, (r for r in rows if r["split"] == "train")
-        ):
-            trainer.append(features(words), tags)
-            vocab.update(names(words, tags))
-            extra += 1
-            stats["input"] += 1
-            stats["natural_added"] += 1
-    trainer.set_params(
-        {
-            "c1": 0.05,
-            "c2": 0.08,
-            "max_iterations": 120,
-            "feature.possible_transitions": True,
-        }
-    )
-    MODEL.parent.mkdir(exist_ok=True)
-    trainer.train(str(model))
-    tagger = pycrfsuite.Tagger()
-    tagger.open(str(model))
-    tp = fp = fn = novel = found = 0
-    test = []
-    errors = []
-    for key, (words, tags) in data.items():
-        if partition(key) != "test":
-            continue
-        test.append(key)
-        gold = set(spans(tags))
-        predicted = set(spans(tagger.tag(features(words))))
-        tp += len(gold & predicted)
-        fp += len(predicted - gold)
-        fn += len(gold - predicted)
-        for a, b in gold:
-            if " ".join(words[a:b]).casefold() not in vocab:
-                novel += 1
-                found += int((a, b) in predicted)
-        if predicted != gold:
-            errors.append(
-                dict(tokens=words, gold=sorted(gold), predicted=sorted(predicted))
+    scheduler = get_linear_schedule_with_warmup(optimizer, steps // 10, steps)
+    amp = DEVICE == "cuda" and torch.cuda.is_bf16_supported()
+    report = {
+        "seed": seed,
+        "source": source,
+        "revision": opts.get("revision"),
+        "train": len(encoded),
+        "batch": bs,
+        "epochs": epochs,
+        "bf16": amp,
+        "loss": [],
+        "steps": steps,
+        "parameters": sum(p.numel() for p in model.parameters()),
+    }
+    print(report, flush=True)
+    start = time.perf_counter()
+    for ep in range(epochs):
+        model.train()
+        losses = []
+        epoch_data = encode(tok, inputs[ep]) if ep % 2 == 0 else encoded
+        for batch in batches(epoch_data, bs, tok, True):
+            optimizer.zero_grad(set_to_none=True)
+            with torch.autocast(DEVICE, enabled=amp, dtype=torch.bfloat16):
+                loss = model(**batch).loss
+            loss.backward()
+            torch.nn.utils.clip_grad_norm_(
+                model.parameters(), 1.0, error_if_nonfinite=True
             )
-    report = dict(
-        **stats,
-        train=len(data) - len(test) + extra,
-        test=len(test),
-        tp=tp,
-        fp=fp,
-        fn=fn,
-        precision=tp / (tp + fp),
-        recall=tp / (tp + fn),
-        f1=2 * tp / (2 * tp + fp + fn),
-        unseen_gold=novel,
-        unseen_correct=found,
-    )
-    for file, value in [("metrics", report), ("errors", errors)]:
-        (ROOT / "results" / f"{prefix}{file}.json").write_text(
-            json.dumps(value, ensure_ascii=False, indent=2) + "\n"
-        )
-    return report
+            optimizer.step()
+            scheduler.step()
+            losses.append(loss.detach())
+        report["loss"].append(torch.stack(losses).mean().item())
+        print(ep + 1, report["loss"][-1], time.perf_counter() - start, flush=True)
+    report["seconds"] = time.perf_counter() - start
+    if DEVICE == "cuda":
+        report["peak_allocated_MiB"] = torch.cuda.max_memory_allocated() / 2**20
+    model.save_pretrained(out)
+    tok.save_pretrained(out)
+
+    (out / "training.json").write_text(json.dumps(report, indent=2) + "\n")
 
 
 if __name__ == "__main__":
-    import argparse
-
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--augmented", action="store_true")
+    parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--natural",
-        action="store_true",
-        help="Use both synthetic and natural additions",
+        "--source", default=SOURCE, help="Pinned HF encoder or local copy"
     )
-    print(train(**vars(parser.parse_args())))
+    parser.add_argument("--output", type=Path, default=MODEL)
+    parser.add_argument("--seed", type=int, default=17)
+    args = parser.parse_args()
+    train(args.source, args.seed, args.output)
