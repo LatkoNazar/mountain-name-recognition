@@ -12,6 +12,16 @@ https://github.com/user-attachments/assets/1a7988fb-9a43-4197-9f11-a1d23fa61a41
 
 The video replays a prediction from the selected checkpoint. The cursor follows the words for readability. The encoder sees the whole passage at once. Gold marks the first token of a name, turquoise marks its continuation and gray marks other tokens.
 
+## Run without training
+
+Download the [fine-tuned Ettin 68M checkpoint](https://huggingface.co/LatkoNazar/mountain-ner-ettin-68m) from Hugging Face. From the repository root in a Python 3.12 environment, run
+
+```bash
+python -m pip install -r requirements.txt "huggingface_hub>=0.34,<1"
+hf download LatkoNazar/mountain-ner-ettin-68m --local-dir models/hf-ettin
+python inference.py --model models/hf-ettin "We climbed Mont Blanc and Mount Everest."
+```
+
 ## Train and run
 
 Use Python 3.12. The corpus is included. Training downloads the pinned [Ettin encoder](https://huggingface.co/jhu-clsp/ettin-encoder-68m) and writes the fine-tuned model to `models/ettin-voice-17/`. Inference runs offline after training.
