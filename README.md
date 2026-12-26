@@ -1,8 +1,8 @@
 **English** · [Українська](README.uk.md)
 
-# Mountain name recognition
+# Mountain name recognition with Ettin 68M
 
-Ettin 68M finds peaks and mountain ranges in English text. It returns each mention with its original spelling and character offsets, including repeated names.
+This named entity recognition (NER) model finds peaks and mountain ranges in English text. It returns each mention with its original spelling and character offsets, including repeated names.
 
 [Paper](PAPER.md) · [Dataset](https://huggingface.co/datasets/LatkoNazar/mountain-name-recognition) · [Download MP4](assets/ettin-68m.mp4) · 18 seconds · 1080p · silent
 
